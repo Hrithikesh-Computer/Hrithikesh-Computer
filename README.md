@@ -12,4 +12,4 @@ Most of my recent work has been on **Bob**, a multi-agent platform automating fi
 
 If you're working on similar problems — multi-agent consistency, RAG at enterprise scale, making probabilistic systems debuggable — I'd genuinely like to compare notes.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritikeshnimje-14998b1aa) · [![Gmail](https://img.shields.io/badge/Gmail-nimje.ritikesh%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:nimje.ritikesh@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nimje-ritikesh/) · [![Gmail](https://img.shields.io/badge/Gmail-nimje.ritikesh%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:nimje.ritikesh@gmail.com)
