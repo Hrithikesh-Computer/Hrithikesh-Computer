@@ -1,0 +1,8 @@
+flowchart LR
+    reasoning["Structured problem solving<br/>hard-problems-polya"]
+    algorithms["Contract-focused algorithm study<br/>median-two-sorted-arrays-polya"]
+    api["LLM API resilience proof of concept<br/>local; publication pending"]
+    agents["Agent reliability research<br/>production-agentic-ai"]
+    reasoning -->|"reasoning and verification"| algorithms
+    algorithms -->|"explicit contracts"| api
+    api -->|"adjacent reliability concerns"| agents
