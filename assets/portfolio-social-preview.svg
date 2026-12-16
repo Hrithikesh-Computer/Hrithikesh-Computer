@@ -1,14 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
-  <rect width="1280" height="640" fill="#0d1117"/>
-  <rect x="48" y="48" width="1184" height="544" rx="24" fill="#161b22" stroke="#30363d" stroke-width="2"/>
-  <text x="96" y="150" fill="#f0f6fc" font-family="Segoe UI, Arial" font-size="46" font-weight="700">Evidence-led AI engineering</text>
-  <text x="96" y="210" fill="#8b949e" font-family="Segoe UI, Arial" font-size="26">Explicit contracts · bounded systems · visible limits</text>
-  <line x1="96" y1="260" x2="1184" y2="260" stroke="#30363d" stroke-width="2"/>
-  <text x="96" y="330" fill="#58a6ff" font-family="Segoe UI, Arial" font-size="28" font-weight="700">Hard reasoning</text>
-  <text x="370" y="330" fill="#58a6ff" font-family="Segoe UI, Arial" font-size="28" font-weight="700">Reliable boundaries</text>
-  <text x="748" y="330" fill="#58a6ff" font-family="Segoe UI, Arial" font-size="28" font-weight="700">Agent evidence</text>
-  <line x1="300" y1="320" x2="350" y2="320" stroke="#8b949e" stroke-width="4"/>
-  <line x1="662" y1="320" x2="712" y2="320" stroke="#8b949e" stroke-width="4"/>
-  <text x="96" y="410" fill="#f0f6fc" font-family="Segoe UI, Arial" font-size="24">Tested independently · reviewed explicitly · not production-ready by assumption</text>
-  <text x="96" y="500" fill="#8b949e" font-family="Segoe UI, Arial" font-size="22">Hrithikesh-Computer portfolio</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400">
+  <rect width="1280" height="400" fill="#0d1117"/>
+  <g stroke="#30363d" stroke-width="1" opacity="0.7">
+    <path d="M48 80H1232 M48 160H1232 M48 240H1232 M48 320H1232"/>
+    <path d="M96 48V352 M320 48V352 M544 48V352 M768 48V352 M992 48V352 M1216 48V352"/>
+  </g>
+  <g fill="#58a6ff" opacity="0.9">
+    <circle cx="96" cy="240" r="7"/>
+    <circle cx="320" cy="160" r="7"/>
+    <circle cx="544" cy="240" r="7"/>
+    <circle cx="768" cy="120" r="7"/>
+    <circle cx="992" cy="240" r="7"/>
+  </g>
+  <g fill="none" stroke="#58a6ff" stroke-width="2" opacity="0.55">
+    <path d="M96 240L320 160L544 240L768 120L992 240"/>
+  </g>
+  <rect x="48" y="48" width="1184" height="304" rx="12" fill="none" stroke="#30363d" stroke-width="2"/>
+  <text x="96" y="118" fill="#8b949e" font-family="Segoe UI, Arial" font-size="18" font-weight="700" letter-spacing="4">INDEPENDENT RESEARCH NOTES · 001</text>
+  <text x="96" y="196" fill="#f0f6fc" font-family="Segoe UI, Arial" font-size="52" font-weight="700">Investigating Systems.</text>
+  <text x="96" y="258" fill="#58a6ff" font-family="Segoe UI, Arial" font-size="52" font-weight="700">Engineering Answers.</text>
+  <text x="96" y="312" fill="#c9d1d9" font-family="Segoe UI, Arial" font-size="20">APPLIED AI · SYSTEMS ENGINEERING · ALGORITHMS · RELIABILITY</text>
 </svg>

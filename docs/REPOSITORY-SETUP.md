@@ -43,10 +43,10 @@ Apply topics only where they accurately describe repository content.
 
 ## Social preview
 
-Create a 1280x640 PNG for the profile and a repository-specific preview only
-after the public repositories and their final titles are approved. The preview
-must not contain unsupported percentages, production-ready language, or visitor
-counters.
+Create repository-specific previews only after the public repositories and
+their final titles are approved. The profile banner is a 1280x400 editable SVG
+and checked-in PNG source. Previews must not contain unsupported percentages,
+production-ready language, or visitor counters.
 
 The checked-in [draft PNG](../assets/portfolio-social-preview.png) and
 [editable SVG](../assets/portfolio-social-preview.svg) are design sources only.
