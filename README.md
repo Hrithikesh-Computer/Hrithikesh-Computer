@@ -81,6 +81,16 @@ are labeled rather than converted into remote-CI proof.
 See the [combined evidence ledger](docs/EVIDENCE.md) for the claim/status
 snapshot and verification dates.
 
+## Portfolio repository health
+
+[![Portfolio repository health](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/actions/workflows/repository-health.yml/badge.svg?branch=main)](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/actions/workflows/repository-health.yml)
+
+A weekly check covers this profile and all four featured repositories. The
+overall result is healthy only when every repository has passing CI on its
+current default-branch commit and a passing security run from the last 14 days.
+Missing or stale checks show as `UNKNOWN` and do not count as healthy. See the
+[workflow runs and detailed reports](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/actions/workflows/repository-health.yml).
+
 ## Currently working on
 
 - Publishing the latest local evidence and workflow changes for
