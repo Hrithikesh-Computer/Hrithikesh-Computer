@@ -13,6 +13,10 @@ modes, and publish evidence so claims can be checked.
 | [llm-api-resilience](https://github.com/Hrithikesh-Computer/llm-api-resilience) | A proof of concept for isolating application code from provider formats and capability changes. | [![Security](https://github.com/Hrithikesh-Computer/llm-api-resilience/actions/workflows/security.yml/badge.svg)](https://github.com/Hrithikesh-Computer/llm-api-resilience/actions/workflows/security.yml) · [evidence](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/docs/EVIDENCE.md) |
 | [production-agentic-ai](https://github.com/Hrithikesh-Computer/production-agentic-ai) | Research handbook with bounded local reference slices for agent authority, approval, and recovery. | [![CI](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/workflows/ci.yml) · [evidence](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/EVIDENCE.md) |
 
+## Project boards
+
+- [Hard problems](https://github.com/users/Hrithikesh-Computer/projects/1) · [Median variants](https://github.com/users/Hrithikesh-Computer/projects/2) · [LLM API resilience](https://github.com/users/Hrithikesh-Computer/projects/3) · [Agentic AI research](https://github.com/users/Hrithikesh-Computer/projects/4)
+
 ## How I work
 
 - Define contracts and invariants before implementation.
