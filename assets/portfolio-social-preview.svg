@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <rect width="1280" height="640" fill="#0d1117"/>
+  <rect x="48" y="48" width="1184" height="544" rx="24" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="96" y="150" fill="#f0f6fc" font-family="Segoe UI, Arial" font-size="46" font-weight="700">Evidence-led AI engineering</text>
+  <text x="96" y="210" fill="#8b949e" font-family="Segoe UI, Arial" font-size="26">Explicit contracts · bounded systems · visible limits</text>
+  <line x1="96" y1="260" x2="1184" y2="260" stroke="#30363d" stroke-width="2"/>
+  <text x="96" y="330" fill="#58a6ff" font-family="Segoe UI, Arial" font-size="28" font-weight="700">Hard reasoning</text>
+  <text x="370" y="330" fill="#58a6ff" font-family="Segoe UI, Arial" font-size="28" font-weight="700">Reliable boundaries</text>
+  <text x="748" y="330" fill="#58a6ff" font-family="Segoe UI, Arial" font-size="28" font-weight="700">Agent evidence</text>
+  <line x1="300" y1="320" x2="350" y2="320" stroke="#8b949e" stroke-width="4"/>
+  <line x1="662" y1="320" x2="712" y2="320" stroke="#8b949e" stroke-width="4"/>
+  <text x="96" y="410" fill="#f0f6fc" font-family="Segoe UI, Arial" font-size="24">Tested independently · reviewed explicitly · not production-ready by assumption</text>
+  <text x="96" y="500" fill="#8b949e" font-family="Segoe UI, Arial" font-size="22">Hrithikesh-Computer portfolio</text>
+</svg>
