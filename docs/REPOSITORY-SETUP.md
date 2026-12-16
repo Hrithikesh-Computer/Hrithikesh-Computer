@@ -9,7 +9,7 @@ and remote changes.
 1. `hard-problems-polya`
 2. `median-two-sorted-arrays-polya`
 3. `llm-api-resilience`
-4. `production-agentic-ai`
+4. `agentic-ai-reliability-handbook`
 
 The LLM repository is now public, but its evidence ledger and workflows must
 not be represented as remotely verified until the latest local changes are
@@ -22,7 +22,7 @@ reviewed and pushed.
 | `hard-problems-polya` | Evidence-backed Pólya-style study of difficult algorithm problems |
 | `median-two-sorted-arrays-polya` | Contract-focused median and order-statistic algorithm variants |
 | `llm-api-resilience` | Public proof of concept for explicit LLM API boundaries and vendor isolation |
-| `production-agentic-ai` | Bounded local research on agent authority, reliability, and failure recovery |
+| `agentic-ai-reliability-handbook` | Research handbook and local reference slices for agent-system reliability |
 | `Hrithikesh-Computer` | Evidence-backed engineering portfolio for reliable AI systems |
 
 ## Suggested topics
@@ -61,12 +61,12 @@ publication state only after explicit approval.
 ```powershell
 gh repo edit Hrithikesh-Computer/hard-problems-polya --description "Evidence-backed Pólya-style study of difficult algorithm problems"
 gh repo edit Hrithikesh-Computer/median-two-sorted-arrays-polya --description "Contract-focused median and order-statistic algorithm variants"
-gh repo edit Hrithikesh-Computer/production-agentic-ai --description "Bounded local research on agent authority, reliability, and failure recovery"
+gh repo edit Hrithikesh-Computer/agentic-ai-reliability-handbook --description "Research handbook and local reference slices for agent-system reliability"
 gh repo edit Hrithikesh-Computer/Hrithikesh-Computer --description "Evidence-backed engineering portfolio for reliable AI systems"
 
 gh repo edit Hrithikesh-Computer/hard-problems-polya --add-topic algorithms --add-topic problem-solving --add-topic python
 gh repo edit Hrithikesh-Computer/median-two-sorted-arrays-polya --add-topic algorithms --add-topic python --add-topic software-architecture
-gh repo edit Hrithikesh-Computer/production-agentic-ai --add-topic agentic-ai --add-topic llm --add-topic reliability --add-topic security
+gh repo edit Hrithikesh-Computer/agentic-ai-reliability-handbook --add-topic agentic-ai --add-topic llm --add-topic reliability --add-topic security
 ```
 
 Pinning repositories is a profile UI operation and must be confirmed by the

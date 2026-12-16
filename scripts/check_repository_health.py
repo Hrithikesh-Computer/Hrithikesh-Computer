@@ -57,7 +57,7 @@ REPOSITORIES = (
         ".github/workflows/security.yml",
     ),
     Repository(
-        "production-agentic-ai",
+        "agentic-ai-reliability-handbook",
         ".github/workflows/ci.yml",
         ".github/workflows/security.yml",
     ),

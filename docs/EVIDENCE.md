@@ -19,7 +19,7 @@ below are local verification results; no remote scheduled run is claimed.
 | hard-problems-polya | Structured problem-solving and automated repository checks | [ledger](https://github.com/Hrithikesh-Computer/hard-problems-polya/blob/main/docs/EVIDENCE.md) | L1 | 2026-12-16 |
 | median-two-sorted-arrays-polya | Contract-focused algorithm variants and differential tests | [ledger](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/blob/main/docs/EVIDENCE.md) | L1 | 2026-12-16 |
 | llm-api-resilience | Public repository with bounded local LLM API boundary evidence | [public repository](https://github.com/Hrithikesh-Computer/llm-api-resilience) | L1 | 2026-12-16 local |
-| production-agentic-ai | Bounded local agent-system reliability evidence; no deployed system claimed | [ledger](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/EVIDENCE.md) | L2 | 2026-12-16 |
+| agentic-ai-reliability-handbook | Bounded local agent-system reliability evidence; no deployed system claimed | [ledger](https://github.com/Hrithikesh-Computer/agentic-ai-reliability-handbook/blob/main/docs/EVIDENCE.md) | L2 | 2026-12-16 |
 
 ## Latest automated checks
 
@@ -28,7 +28,7 @@ below are local verification results; no remote scheduled run is claimed.
 | hard-problems-polya | 203 passed in 15.21s | 82.69% statement coverage | PASS | PASS | 2026-12-16 |
 | median-two-sorted-arrays-polya | 71 passed in 0.59s | not configured (pytest-cov unavailable) | PASS | PASS | 2026-12-16 |
 | llm-api-resilience | 44 passed in 0.42s | not configured (pytest-cov unavailable) | PASS | PASS | 2026-12-16 local |
-| production-agentic-ai | 311 passed, 8 xfailed, 111 warnings in 61.25s (0:01:01) | 90.17% statement coverage | PASS | PASS | 2026-12-16 |
+| agentic-ai-reliability-handbook | 311 passed, 8 xfailed, 111 warnings in 61.25s (0:01:01) | 90.17% statement coverage | PASS | PASS | 2026-12-16 |
 
 Public ledger aggregation refreshed: 2026-12-16.
 <!-- evidence-snapshot:end -->
