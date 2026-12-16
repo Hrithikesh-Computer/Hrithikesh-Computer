@@ -5,6 +5,7 @@ from datetime import datetime, timedelta, timezone
 
 from scripts.check_repository_health import (
     CheckResult,
+    REPOSITORIES,
     RepositoryResult,
     classify_workflow,
     overall_state,
@@ -92,6 +93,13 @@ class OverallStateTests(unittest.TestCase):
             CheckResult("FAIL", "failed"),
         )
         self.assertEqual(overall_state((result,)), "FAIL")
+
+    def test_profile_repository_has_real_ci_and_security_workflows(self) -> None:
+        profile = REPOSITORIES[0]
+
+        self.assertEqual(profile.name, "Hrithikesh-Computer")
+        self.assertEqual(profile.ci_workflow, ".github/workflows/ci.yml")
+        self.assertEqual(profile.security_workflow, ".github/workflows/security.yml")
 
 
 if __name__ == "__main__":

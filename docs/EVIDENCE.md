@@ -7,30 +7,28 @@ a representative non-production environment. It does not imply production
 readiness. `llm-api-resilience` is public, but its live branch has no evidence
 ledger and the latest local changes are not remotely verified.
 
-The public rows are refreshed from repositories' local or default-branch
-ledgers by `make evidence`. The LLM repository is public, but its live branch
-has no evidence ledger and no configured workflow; the row uses local evidence
-and is labeled accordingly. Since this work has not been pushed, the dates
-below are local verification results; no remote scheduled run is claimed.
+The rows are refreshed from each repository's public default-branch ledger by
+`make evidence`. A non-default local checkout is not substituted for public
+evidence. Local test results and remote workflow status are separate claims.
 
 <!-- evidence-snapshot:start -->
 | Project | Portfolio claim | Evidence | Maturity | Last verified |
 |---|---|---|---:|---|
 | hard-problems-polya | Structured problem-solving and automated repository checks | [ledger](https://github.com/Hrithikesh-Computer/hard-problems-polya/blob/main/docs/EVIDENCE.md) | L1 | 2026-12-16 |
 | median-two-sorted-arrays-polya | Contract-focused algorithm variants and differential tests | [ledger](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/blob/main/docs/EVIDENCE.md) | L1 | 2026-12-16 |
-| llm-api-resilience | Public repository with bounded local LLM API boundary evidence | [public repository](https://github.com/Hrithikesh-Computer/llm-api-resilience) | L1 | 2026-12-16 local |
-| production-agentic-ai | Bounded local agent-system reliability evidence; no deployed system claimed | [ledger](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/EVIDENCE.md) | L2 | 2026-12-16 |
+| llm-api-resilience | Public repository with bounded local LLM API boundary evidence | [ledger](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/docs/EVIDENCE.md) | L1 | 2026-12-16 |
+| production-agentic-ai | Bounded local agent-system reliability evidence; no deployed system claimed | [ledger](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/EVIDENCE.md) | L2 | 2026-12-17 |
 
 ## Latest automated checks
 
 | Project | Tests | Coverage | Ruff | Dependency audit | Last verified |
 |---|---|---|---|---|---|
 | hard-problems-polya | 203 passed in 15.21s | 82.69% statement coverage | PASS | PASS | 2026-12-16 |
-| median-two-sorted-arrays-polya | 71 passed in 0.59s | not configured (pytest-cov unavailable) | PASS | PASS | 2026-12-16 |
-| llm-api-resilience | 44 passed in 0.42s | not configured (pytest-cov unavailable) | PASS | PASS | 2026-12-16 local |
-| production-agentic-ai | 311 passed, 8 xfailed, 111 warnings in 61.25s (0:01:01) | 90.17% statement coverage | PASS | PASS | 2026-12-16 |
+| median-two-sorted-arrays-polya | 71 passed in 1.00s | not configured (pytest-cov unavailable) | PASS | PASS | 2026-12-16 |
+| llm-api-resilience | 44 passed in 0.35s | not configured (pytest-cov unavailable) | PASS | PASS | 2026-12-16 |
+| production-agentic-ai | 315 passed, 8 xfailed, 111 warnings in 59.14s | 79.28% statement coverage | PASS | PASS (Python 3.14) | 2026-12-17 |
 
-Public ledger aggregation refreshed: 2026-12-16.
+Public ledger aggregation refreshed: 2026-12-17.
 <!-- evidence-snapshot:end -->
 
 ## Portfolio architecture claim

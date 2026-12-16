@@ -40,7 +40,11 @@ class RepositoryResult:
 
 
 REPOSITORIES = (
-    Repository("Hrithikesh-Computer", None, None),
+    Repository(
+        "Hrithikesh-Computer",
+        ".github/workflows/ci.yml",
+        ".github/workflows/security.yml",
+    ),
     Repository(
         "hard-problems-polya",
         ".github/workflows/python-tests.yml",
@@ -152,13 +156,6 @@ def classify_workflow(
 
 
 def repository_result(repository: Repository, now: datetime) -> RepositoryResult:
-    if repository.ci_workflow is None and repository.security_workflow is None:
-        return RepositoryResult(
-            repository.name,
-            classify_workflow(None, [], head_sha="", now=now),
-            classify_workflow(None, [], head_sha="", now=now),
-        )
-
     base_url = f"{API_ROOT}/repos/{OWNER}/{repository.name}"
     metadata = fetch_json(base_url)
     branch = metadata["default_branch"]
@@ -240,10 +237,8 @@ def render_report(results: tuple[RepositoryResult, ...], checked_at: datetime) -
                 "- `llm-api-resilience` uses its Security workflow for both columns; "
                 "that workflow also runs tests and quality checks."
             ),
-            (
-                "- The profile repository currently has no CI or Security workflow, "
-                "so those checks remain `UNKNOWN` until configured."
-            ),
+            "- The profile repository is checked like the project repositories; "
+            "its own CI and Security workflows must pass on the current default-branch commit.",
             "",
         ]
     )

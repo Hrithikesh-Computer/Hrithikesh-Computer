@@ -2,7 +2,6 @@ from __future__ import annotations
 
 import json
 import re
-import subprocess
 from datetime import date
 from pathlib import Path
 from urllib.parse import quote
@@ -48,17 +47,6 @@ def latest_default_branch(repo: str) -> str:
 
 
 def source_ledger(repo: str) -> tuple[str, str]:
-    local_repo = Path(__file__).resolve().parents[2] / repo
-    local_ledger = local_repo / LEDGER
-    if local_ledger.is_file():
-        branch_result = subprocess.run(
-            ["git", "-C", str(local_repo), "branch", "--show-current"],
-            capture_output=True,
-            check=True,
-            text=True,
-        )
-        return local_ledger.read_text(encoding="utf-8"), branch_result.stdout.strip()
-
     branch = latest_default_branch(repo)
     branch_path = quote(branch, safe="")
     source = f"https://raw.githubusercontent.com/{ORG}/{repo}/{branch_path}/{LEDGER}"
@@ -90,32 +78,6 @@ def public_project_rows() -> tuple[list[str], list[str]]:
     status_rows = []
     for project in PROJECTS:
         repo = project["repo"]
-        if repo == "llm-api-resilience":
-            ledger, branch = source_ledger(repo)
-            statuses = evidence_rows(ledger)
-            verified_dates = [
-                value[1]
-                for value in statuses.values()
-                if re.fullmatch(r"\d{4}-\d{2}-\d{2}", value[1])
-            ]
-            last_verified = max(verified_dates) if verified_dates else "Not reported"
-            claim_rows.append(
-                f"| {repo} | {project['claim']} | [public repository](https://github.com/{ORG}/{repo}) | "
-                f"{project['maturity']} | {last_verified} local |"
-            )
-            status_rows.append(
-                "| "
-                + " | ".join(
-                    [
-                        repo,
-                        *(markdown_cell(statuses[name][0]) for name in ("Tests", "Coverage", "Ruff", "Dependency audit")),
-                        f"{last_verified} local",
-                    ]
-                )
-                + " |"
-            )
-            continue
-
         ledger, branch = source_ledger(repo)
         statuses = evidence_rows(ledger)
         verified_dates = [

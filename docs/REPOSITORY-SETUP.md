@@ -11,9 +11,9 @@ and remote changes.
 3. `llm-api-resilience`
 4. `production-agentic-ai`
 
-The LLM repository is now public, but its evidence ledger and workflows must
-not be represented as remotely verified until the latest local changes are
-reviewed and pushed.
+The LLM repository is public. Evidence from a local non-default branch must
+not be represented as evidence for the public default branch until those
+changes are reviewed, pushed, and pass their own remote workflows.
 
 ## Consistent descriptions
 
