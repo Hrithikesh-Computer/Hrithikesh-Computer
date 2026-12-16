@@ -29,7 +29,7 @@ PROJECTS = (
         "maturity": "L1",
     },
     {
-        "repo": "agentic-ai-reliability-handbook",
+        "repo": "production-agentic-ai",
         "claim": "Bounded local agent-system reliability evidence; no deployed system claimed",
         "maturity": "L2",
     },
