@@ -1,11 +1,8 @@
-# Ritikesh Nimje
+# Ritikesh Nimje · [Hrithikesh-Computer](https://github.com/Hrithikesh-Computer)
 
-*GitHub: [Hrithikesh-Computer](https://github.com/Hrithikesh-Computer)*
-
-I build small, tested systems with explicit contracts—from hard algorithms to
-reliable AI boundaries. My projects make assumptions, failure modes, and
-verification visible. I’m interested in dependable engineering, not claims
-that outrun the evidence.
+I build small, tested systems for reliable AI and difficult algorithms.
+Across four independent projects, I make contracts explicit, test failure
+modes, and publish evidence so claims can be checked.
 
 ## Featured projects
 
