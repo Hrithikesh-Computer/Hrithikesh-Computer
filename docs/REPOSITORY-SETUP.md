@@ -19,7 +19,7 @@ changes are reviewed, pushed, and pass their own remote workflows.
 
 | Repository | Suggested description |
 |---|---|
-| `hard-problems-polya` | Evidence-backed Pólya-style study of difficult algorithm problems |
+| `hard-problems-polya` | Evidence-based problem solving with reference implementations, differential testing, correctness arguments, and Pólya's methodology. |
 | `median-two-sorted-arrays-polya` | Contract-focused median and order-statistic algorithm variants |
 | `llm-api-resilience` | Public proof of concept for explicit LLM API boundaries and vendor isolation |
 | `production-agentic-ai` | Bounded local research on agent authority, reliability, and failure recovery |

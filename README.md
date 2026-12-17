@@ -62,7 +62,7 @@ not a production-ready client or a live-provider compatibility study.
 
 [Repository](https://github.com/Hrithikesh-Computer/llm-api-resilience) ·
 [Evidence](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/docs/EVIDENCE.md) ·
-[Decision records](https://github.com/Hrithikesh-Computer/llm-api-resilience/tree/docs/llm-readme/docs/adr)
+[Decision records](https://github.com/Hrithikesh-Computer/llm-api-resilience/tree/main/docs/adr)
 
 ### Algorithms & Correctness
 
@@ -74,8 +74,8 @@ input, access, weighting, update, and approximation contracts.
 [Repository](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya) ·
 [Evidence](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/blob/main/docs/EVIDENCE.md)
 
-Current local snapshot: 86 passed, 0 failed, 0 skipped, 0 xfailed; 94.53%
-statement coverage; Windows, Python 3.14.7; measured 2026-12-17.
+Current CI snapshot: 86 passed, 0 failed, 0 skipped, 0 xfailed; 94.62%
+statement coverage on Python 3.12 and 3.13; verified 2026-12-17.
 
 [**hard-problems-polya**](https://github.com/Hrithikesh-Computer/hard-problems-polya)
 

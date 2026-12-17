@@ -28,10 +28,10 @@ The following results are copied from each repository's evidence ledger on its c
 
 | Project | Source branch | Ledger-reported tests | Ledger-reported coverage | Ruff | Dependency audit | Ledger date |
 |---|---|---|---|---|---|---|
-| hard-problems-polya | main | 207 passed in 11.85s | 83.74% statement coverage | PASS | not configured (pip-audit unavailable) | 2026-12-17 |
-| median-two-sorted-arrays-polya | main | 74 passed in 0.59s | 94.36% statement coverage | PASS | PASS | 2026-12-17 |
-| llm-api-resilience | main | 60 passed in 1.04s | 95.67% statement coverage | PASS | not configured (pip-audit unavailable) | 2026-12-17 |
-| production-agentic-ai | main | 325 passed, 1 xfailed, 129 warnings in 62.40s (0:01:02) | 77.97% statement coverage | PASS | not configured (pip-audit unavailable) | 2026-12-17 |
+| hard-problems-polya | main | 230 passed in 11.30s | 83.89% local statement coverage | PASS | not configured (pip-audit unavailable) | 2026-12-17 |
+| median-two-sorted-arrays-polya | main | 86 passed in 0.98s | 94.53% local statement coverage | PASS | PASS | 2026-12-17 |
+| llm-api-resilience | main | 234 passed in 0.76s | not measured locally | PASS | PASS | 2026-12-17 |
+| production-agentic-ai | main | 352 passed, 1 xfailed in 57.19s | not measured in the latest local rerun | PASS | not configured (pip-audit unavailable) | 2026-12-17 |
 
 Public ledger aggregation refreshed: 2026-12-17.
 <!-- evidence-snapshot:end -->
@@ -48,10 +48,10 @@ below come from the linked GitHub Actions runs.
 
 | Repository | Default branch head (commit time UTC) | Current workflow run on that SHA | Remote CI evidence |
 |---|---|---|---|
-| production-agentic-ai | `c1f2a1b83f7fe95ff7ddb531acfc183162d0bcd5` (2026-12-16 22:05:33) | [CI #49916578707](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/49916578707), success; completed 2026-12-16 22:23:31 UTC. [Security #49916578734](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/49916578734) also succeeded. | Python 3.14 test job: 325 passed, 1 xfailed, 119 warnings; configured coverage of `envelope`, `reassembler`, and `ndjson_stream` was 92.37%, above its 90% gate. Python 3.10 test job also succeeded. Dependency audit passed on Python 3.14 and was skipped on 3.10. |
-| hard-problems-polya | `718478d8d7242cfcbc97ce93804f0d2695a2ec4a` (2026-12-16 22:06:46) | [Python Tests #49916822258](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/49916822258), success; completed 2026-12-16 22:09:45 UTC. | Python 3.12, 3.13, and 3.14 test jobs and supporting Kaggle, package, type, lint, and dependency jobs succeeded. Overall coverage: 83.86% on Python 3.12/3.13 and 83.74% on 3.14; coverage-gate jobs succeeded. The exposed logs did not provide an independently readable aggregate test count. |
-| median-two-sorted-arrays-polya | `0ebc8a18f2dd2b4dc424b8ae3ce0afeabc3a0bf6` (2026-12-16 22:08:17) | [Tests #49917125988](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/49917125988), success; completed 2026-12-16 22:08:59 UTC. [Security #49917125786](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/49917125786) also succeeded. | Python 3.12: 74 passed, 94.44% coverage. Python 3.13: 74 passed, 94.44% coverage. Both jobs passed the 80% gate and wheel smoke test. |
-| llm-api-resilience | `5306214760c78fdc2f1b65996867c53b507983f9` (2026-12-16 22:09:03) | [Security #49917271266](https://github.com/Hrithikesh-Computer/llm-api-resilience/actions/runs/49917271266), success; completed 2026-12-16 22:10:12 UTC. | The quality-and-audit job reported 60 passed. CodeQL, SBOM, and secret-scan jobs also succeeded. No coverage measurement is configured or reported by this run. |
+| production-agentic-ai | `377ed79094141419faeda230c28999092e59aec6` (2026-12-17 12:17:50 UTC) | [CI #50051041450](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50051041450), success. [Security #50051041490](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50051041490), success. | Python test matrix succeeded, including the Python 3.14 job. Ruff, mypy, dependency audit, CodeQL, and security checks passed on the configured latest run. |
+| hard-problems-polya | `1e0a588f68068d7c4507a1c5ad3d479fc2f0c56c` (2026-12-17 10:42:53 UTC) | [Python Tests #50034324414](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50034324414), success. [CodeQL #50034324525](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50034324525), success. | Python test matrix and supporting lint, package, type, coverage, and security jobs succeeded on the configured run. |
+| median-two-sorted-arrays-polya | `7373bf331fd6e7e0ebfecf211068e3c6b590dc46` (2026-12-17 12:11:40 UTC) | [Tests #50049940704](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/50049940704), success. | Python 3.12 and 3.13 test jobs passed with 86 tests and 94.62% statement coverage; formatting, lint, coverage gate, and wheel smoke checks passed. |
+| llm-api-resilience | `f77184391aacbdb94ef6caaf672d86d675d4481d` (2026-12-17 11:48:07 UTC) | [Security #50046355892](https://github.com/Hrithikesh-Computer/llm-api-resilience/actions/runs/50046355892), success. | The merged Anthropic adapter and shared provider-contract suite passed 234 tests. Ruff, mypy, dependency audit, CodeQL, secret scanning, and SBOM jobs succeeded. No live-provider compatibility claim is made. |
 
 These are remote workflow results, not local test runs. A passing workflow
 indicates its configured steps passed on that commit; it does not establish
@@ -68,7 +68,7 @@ Coverage is listed only where the local command emitted a coverage report.
 |---|---|---|---|---|
 | hard-problems-polya | `prep/pypi-package` at `8df46474b0250dec9e1d807b3f14d7160037c65d` | Windows, Python 3.14.6 | `python -m pytest --cov=. --cov-report=term-missing -rA` — 207 passed in 11.05s, exit 0; started 2026-12-16 23:20:44 UTC | 83.74% statement coverage |
 | median-two-sorted-arrays-polya | HEAD `4184d0cf44d63e66542b424e6f9a8a46a5f9e719` with uncommitted README/test edits | Windows, Python 3.14.7 | `.\.venv\Scripts\python.exe -m pytest --cov=median_variants_polya --cov-report=term-missing --cov-fail-under=80` — 86 passed in 0.98s, exit 0; no failures, skips, or xfails; measured 2026-12-17 | 94.53% statement coverage |
-| llm-api-resilience | `docs/llm-readme` at `6bff708c0410a95f44cb0e740ee7d26462df9796` | Windows, Python 3.14.6 | `uv run --locked --extra test python -m pytest` — 60 passed in 0.47s, exit 0; started 2026-12-16 23:17:00 UTC | Not measured: pytest-cov was not installed in this locked test environment, and no coverage report was produced |
+| llm-api-resilience | `docs/llm-readme` at `6bff708c0410a95f44cb0e740ee7d26462df9796` | Windows, Python 3.14.6 | `uv run --locked --extra test python -m pytest` — 234 passed in 0.76s, exit 0; started 2026-12-17 | Not measured: pytest-cov was not installed in this locked test environment, and no coverage report was produced |
 | production-agentic-ai | `docs/production-handbook-refresh` at `8c75e004fc55f596d11780d37f68f468271967a6` | Windows, Python 3.14.7 | `uv run --no-project --no-sync python -m pytest --cov=. --cov-report=term-missing -q` — 325 passed, 1 xfailed, 126 warnings in 57.76s, exit 0; started 2026-12-16 23:19:11 UTC | 79% as rounded in the terminal coverage report |
 
 The source ledgers on `main` currently report their own local snapshots in the
@@ -86,23 +86,24 @@ repository's configured import mode.
 
 ### Claims not independently verified
 
-- The hard-problems source ledger's generated status reports 207 passed and
-  83.74%, while its verification paragraph reports 230 passed on local base
-  SHA `8df46474b0250dec9e1d807b3f14d7160037c65d` with uncommitted changes. This
-  discrepancy is unresolved; neither local number is asserted as the remote
-  CI test count. CI logs independently show 83.86% on Python 3.12/3.13 and
-  83.74% on 3.14.
-- The median source ledger reports 74 passed and 94.36% as local evidence
-  without a run SHA or command. CI independently reports 74 passed and 94.44%
-  on both Python jobs. The separate 86 passed / 94.53% local result belongs
-  to dirty checkout `4184d0cf44d63e66542b424e6f9a8a46a5f9e719`, not remote CI.
-- The LLM source ledger reports 60 passed and 95.67% as local evidence
-  without a run SHA or command. CI independently confirms 60 passed but has
-  no coverage report; 95.67% is not a remote CI coverage figure.
-- The production source ledger reports 325 passed, 1 xfailed, 129 warnings,
-  and 77.97% locally without an associated run SHA. CI reports 325 passed,
-  1 xfailed, 119 warnings, and 92.37% for its configured coverage scope.
-  These are distinct local and CI measurements and must not be combined.
+- The hard-problems source ledger now reports 230 passed and 83.89% from the
+  dated local verification record at commit
+  `8df46474b0250dec9e1d807b3f14d7160037c65d`.
+  This is separate from the historical 207-test / 83.74% source-ledger row
+  and is not asserted as the remote CI aggregate test count.
+- The median source ledger's older 74-test snapshot and 94.36% local coverage
+  are historical source-ledger values. They are superseded for portfolio
+  display by the 86-test / 94.62% remote CI run at
+  `7373bf331fd6e7e0ebfecf211068e3c6b590dc46`.
+- The older LLM source-ledger 60-test snapshot is historical. The merged
+  Anthropic adapter and shared contract suite were verified as 234 passing
+  tests by Security run #8 at
+  `f77184391aacbdb94ef6caaf672d86d675d4481d`. This run still does not establish
+  live-provider compatibility or a measured coverage value.
+- The production source ledger's 325-test snapshot is historical. The latest
+  clean local rerun reports 352 passed and 1 xfailed. Its latest default-branch
+  CI run #50051041450 passed the configured Python matrix. Local test and CI
+  coverage measurements remain separate and must not be combined.
 
 ## Portfolio architecture claim
 
