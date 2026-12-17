@@ -137,3 +137,10 @@ external validation.
   assumptions stop holding.
 - **Honest boundaries** — Separate implemented, tested, demonstrated,
   conceptual, and unverified work.
+
+---
+
+## Contact
+
+- [GitHub](https://github.com/Hrithikesh-Computer)
+- [Portfolio repository](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer)

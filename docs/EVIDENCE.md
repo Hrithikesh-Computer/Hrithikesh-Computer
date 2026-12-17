@@ -48,7 +48,8 @@ below come from the linked GitHub Actions runs.
 
 | Repository | Default branch head (commit time UTC) | Current workflow run on that SHA | Remote CI evidence |
 |---|---|---|---|
-| production-agentic-ai | `377ed79094141419faeda230c28999092e59aec6` (2026-12-17 12:17:50 UTC) | [CI #50051041450](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50051041450), success. [Security #50051041490](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50051041490), success. | Python test matrix succeeded, including the Python 3.14 job. Ruff, mypy, dependency audit, CodeQL, and security checks passed on the configured latest run. |
+| production-agentic-ai | `377ed79094141419faeda230c28999092e59aec6` (2026-12-17 12:17:50 UTC) | [CI #50051041450](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50051041450), failure. [Security #50051041490](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50051041490), success. | Four Python jobs passed; the Python 3.14 job failed at `Run mutation checks`. |
+| production-agentic-ai | `bd69cc41cff0c8a76ae3ab52cd8c88ae9a51cddc` (2026-12-17 12:36:44 UTC) | [CI #50054484798](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50054484798), failure. [Security #50054484789](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50054484789), success. | Four Python matrix jobs passed; Python 3.14 again failed only at `Run mutation checks`. |
 | hard-problems-polya | `1e0a588f68068d7c4507a1c5ad3d479fc2f0c56c` (2026-12-17 10:42:53 UTC) | [Python Tests #50034324414](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50034324414), success. [CodeQL #50034324525](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50034324525), success. | Python test matrix and supporting lint, package, type, coverage, and security jobs succeeded on the configured run. |
 | median-two-sorted-arrays-polya | `7373bf331fd6e7e0ebfecf211068e3c6b590dc46` (2026-12-17 12:11:40 UTC) | [Tests #50049940704](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/50049940704), success. | Python 3.12 and 3.13 test jobs passed with 86 tests and 94.62% statement coverage; formatting, lint, coverage gate, and wheel smoke checks passed. |
 | llm-api-resilience | `f77184391aacbdb94ef6caaf672d86d675d4481d` (2026-12-17 11:48:07 UTC) | [Security #50046355892](https://github.com/Hrithikesh-Computer/llm-api-resilience/actions/runs/50046355892), success. | The merged Anthropic adapter and shared provider-contract suite passed 234 tests. Ruff, mypy, dependency audit, CodeQL, secret scanning, and SBOM jobs succeeded. No live-provider compatibility claim is made. |
@@ -100,10 +101,11 @@ repository's configured import mode.
   tests by Security run #8 at
   `f77184391aacbdb94ef6caaf672d86d675d4481d`. This run still does not establish
   live-provider compatibility or a measured coverage value.
-- The production source ledger's 325-test snapshot is historical. The latest
-  clean local rerun reports 352 passed and 1 xfailed. Its latest default-branch
-  CI run #50051041450 passed the configured Python matrix. Local test and CI
-  coverage measurements remain separate and must not be combined.
+- The production source ledger's 325-test and 347-test snapshots are historical.
+  A clean local rerun reports 352 passed and 1 xfailed. CI run #50051041450
+  failed at the Python 3.14 mutation-check step after four of five matrix jobs
+  passed. Run #73 is tracked separately until the 3.14 result completes; local
+  test counts and coverage scopes must not be combined.
 
 ## Portfolio architecture claim
 
