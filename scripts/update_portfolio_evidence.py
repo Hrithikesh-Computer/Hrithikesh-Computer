@@ -95,6 +95,7 @@ def public_project_rows() -> tuple[list[str], list[str]]:
             + " | ".join(
                 [
                     repo,
+                    branch,
                     *(markdown_cell(statuses[name][0]) for name in ("Tests", "Coverage", "Ruff", "Dependency audit")),
                     last_verified,
                 ]
@@ -115,9 +116,13 @@ def main() -> None:
         + "\n"
         + "\n".join(claim_rows)
         + "\n\n"
-        + "## Latest automated checks\n\n"
-        + "| Project | Tests | Coverage | Ruff | Dependency audit | Last verified |"
-        + "\n|---|---|---|---|---|---|"
+        + "## Source-ledger check snapshots\n\n"
+        + "The following results are copied from each repository's evidence ledger on its current default branch. "
+        + "Those ledger rows do not include the exact command, runtime, or source commit SHA, so they are recorded "
+        + "as published local snapshots, not independently reproducible results or proof of a remote CI run. "
+        + "See the dated verification record below for SHA-pinned CI status and local reruns.\n\n"
+        + "| Project | Source branch | Ledger-reported tests | Ledger-reported coverage | Ruff | Dependency audit | Ledger date |"
+        + "\n|---|---|---|---|---|---|---|"
         + "\n"
         + "\n".join(status_rows)
         + f"\n\nPublic ledger aggregation refreshed: {date.today().isoformat()}."

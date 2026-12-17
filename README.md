@@ -2,126 +2,138 @@
 
 ![Investigating Systems. Engineering Answers.](assets/portfolio-social-preview.png)
 
-### Investigating Systems. Engineering Answers.
 **Independent Researcher · Systems Engineering · Applied AI**
 
-I am interested in understanding how complex systems work, why they fail,
-and how they can be made more reliable.
+I investigate complex engineering problems, build bounded reference
+architectures, and evaluate reliability, agentic systems, LLM infrastructure,
+and correctness. My work turns technical questions into documented
+experiments, reproducible checks, and explicit evidence about what remains
+unknown or unverified.
 
-My work explores problems across software engineering, distributed systems,
-algorithms, and applied AI. I approach engineering as an investigative
-process: question assumptions, study the constraints, compare alternatives,
-build reference implementations, test failure cases, and document what the
-evidence supports.
-
-I don't just build things. I investigate the ideas, assumptions, and
-engineering decisions behind them.
-
-[Explore the research index](docs/research-index.md) for notes, experiments,
-decision records, and the evidence boundaries behind this work.
+[Read the research index](docs/research-index.md) ·
+[Review the evidence ledger](docs/EVIDENCE.md)
 
 ---
 
-## Research Interests
+## Research & Engineering Focus
 
-| Area | Questions I Investigate |
-|---|---|
-| **Agentic AI Systems** | How should agents coordinate, delegate, recover, and remain within defined authority? |
-| **Context & Memory Engineering** | What should an intelligent system retain, retrieve, update, or discard? |
-| **LLM Infrastructure** | How can applications remain reliable across changing providers, capabilities, and interfaces? |
-| **Systems Architecture** | How do boundaries, contracts, and state transitions influence system behavior? |
-| **Algorithms & Correctness** | Under which assumptions does an algorithm work, and how can correctness be established? |
-| **Reliability & Evaluation** | How can we distinguish apparent success from demonstrated reliable behavior? |
+- **Agentic systems** — Authority, approval workflows, context boundaries,
+  recovery, observability, and failure modes.
+- **LLM infrastructure** — Provider-independent interfaces, capability
+  negotiation, transport boundaries, normalized failures, and offline tests.
+- **Systems reliability** — Contracts, state transitions, trust boundaries,
+  degradation, and evidence-based validation.
+- **Algorithms & correctness** — Partition methods, order statistics,
+  invariants, differential testing, and proof trade-offs.
+
+These areas are investigated separately. The projects below are not one
+deployed runtime or a claim of production experience.
 
 ---
 
-## Selected Research & Engineering Work
+## Selected Work
 
-### 01 · Agentic AI Systems
+### Agentic Systems & Reliability
+
 [**production-agentic-ai**](https://github.com/Hrithikesh-Computer/production-agentic-ai)
 
-Research handbook and bounded reference implementations for agent authority,
-approval workflows, context boundaries, recovery, observability, and
-system reliability.
+A research-oriented handbook and local reference workspace for agent authority,
+approval boundaries, context management, recovery, observability, and
+responsible system design.
 
-[Repository](https://github.com/Hrithikesh-Computer/production-agentic-ai) · [Evidence](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/EVIDENCE.md)
+The repository includes bounded local implementations and synthetic
+experiments. It does not provide a production agent runtime, live model
+integration, live CRM integration, or customer-outcome evidence.
 
-### 02 · LLM Infrastructure & Resilience
+[Repository](https://github.com/Hrithikesh-Computer/production-agentic-ai) ·
+[Evidence](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/EVIDENCE.md) ·
+[Architecture decisions](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/architecture/02-decisions/README.md)
+
+### LLM Infrastructure
+
 [**llm-api-resilience**](https://github.com/Hrithikesh-Computer/llm-api-resilience)
 
 A proof of concept for isolating application code from provider-specific
-formats and changing LLM capabilities.
+wire formats and changing model capabilities.
 
-Investigations include provider abstraction, capability negotiation,
-transport boundaries, normalized errors, offline testing, and resilience.
+The project examines canonical interfaces, capability profiles, transport
+boundaries, normalized errors, and deterministic offline evaluation. It is
+not a production-ready client or a live-provider compatibility study.
 
-[Repository](https://github.com/Hrithikesh-Computer/llm-api-resilience) · [Decision records](https://github.com/Hrithikesh-Computer/llm-api-resilience/tree/docs/llm-readme/docs/adr)
+[Repository](https://github.com/Hrithikesh-Computer/llm-api-resilience) ·
+[Evidence](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/docs/EVIDENCE.md) ·
+[Decision records](https://github.com/Hrithikesh-Computer/llm-api-resilience/tree/docs/llm-readme/docs/adr)
 
-### 03 · Mathematical Problem Solving
-[**hard-problems-polya**](https://github.com/Hrithikesh-Computer/hard-problems-polya)
+### Algorithms & Correctness
 
-An evidence-driven problem-solving environment inspired by George Pólya's
-*How to Solve It*. The objective is to understand the problem, establish
-correctness, and independently verify the solution.
-
-[Repository](https://github.com/Hrithikesh-Computer/hard-problems-polya) · [Evidence](https://github.com/Hrithikesh-Computer/hard-problems-polya/blob/main/docs/EVIDENCE.md)
-
-### 04 · Algorithmic Correctness
 [**median-two-sorted-arrays-polya**](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya)
 
-An investigation into median and order-statistic algorithms under different
-input contracts and assumptions, including partition-based selection,
-reference implementations, differential testing, and correctness boundaries.
+An investigation of median and order-statistic algorithms under different
+input, access, weighting, update, and approximation contracts.
 
-[Repository](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya) · [Evidence](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/blob/main/docs/EVIDENCE.md)
+[Repository](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya) ·
+[Evidence](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/blob/main/docs/EVIDENCE.md)
 
----
+Current local snapshot: 86 passed, 0 failed, 0 skipped, 0 xfailed; 94.53%
+statement coverage; Windows, Python 3.14.7; measured 2026-12-17.
 
-## How I Investigate Problems
+[**hard-problems-polya**](https://github.com/Hrithikesh-Computer/hard-problems-polya)
 
-1. **Question** — Identify the actual problem and challenge existing assumptions.
-2. **Understand** — Study the domain, constraints, prior approaches, and failure conditions.
-3. **Hypothesize** — Explain observed behavior or propose an alternative approach.
-4. **Experiment** — Build small implementations, compare alternatives, and test edge cases.
-5. **Verify** — Use proofs, tests, references, and reproducible evidence where appropriate.
-6. **Document** — Publish findings, limitations, unresolved questions, and lessons learned.
+A Pólya-based problem-solving environment that uses notes, simpler references,
+differential tests, correctness arguments, and independent re-solving to
+evaluate algorithmic work.
 
-Not every investigation produces a successful implementation. Understanding
-why an approach fails is also a useful result.
-
-The [research index](docs/research-index.md) tracks investigation status,
-negative findings, decision records, and a reproducibility checklist.
-
-## Engineering Principles
-
-- **Evidence over opinion** — Claims should be traceable to observable results.
-- **Understanding over imitation** — Reproducing an approach is not understanding it.
-- **Explicit contracts over assumptions** — Make responsibilities and constraints visible.
-- **Reliability over novelty** — A new approach should justify its complexity.
-- **Failure analysis over happy-path testing** — Study what happens when assumptions stop holding.
-- **Intellectual honesty over impressive claims** — Separate implemented, tested, demonstrated, and unverified work.
-
-## Architecture of the Portfolio
-
-These repositories are independent projects, not one integrated runtime. The
-[portfolio diagram](docs/portfolio-ecosystem.mmd) describes a conceptual
-narrative from problem-solving practice through contract study to reliability
-research; it does not represent runtime dependencies or a deployed data
-pipeline.
-
-The [portfolio evidence ledger](docs/EVIDENCE.md) maps public claims to
-evidence and explicitly records their maturity and limits.
+[Repository](https://github.com/Hrithikesh-Computer/hard-problems-polya) ·
+[Evidence](https://github.com/Hrithikesh-Computer/hard-problems-polya/blob/main/docs/EVIDENCE.md)
 
 ---
 
-## Beyond Computer Science
+## How I Work
 
-My curiosity also extends to philosophy, mathematics, systems thinking,
-and science. Ideas from one discipline often provide useful perspectives
-on problems in another.
+1. **Frame the question** — Identify the actual problem, assumptions,
+   constraints, and failure conditions.
+2. **Study the system** — Compare alternatives and map trust boundaries,
+   state, interfaces, and responsibilities.
+3. **Build a bounded reference** — Implement the smallest useful artifact
+   that can test a specific claim.
+4. **Experiment and verify** — Use deterministic boundaries, differential
+   tests, negative findings, proofs, or reproducible measurements where
+   applicable.
+5. **Document the evidence** — Record results, limitations, unresolved
+   questions, and decisions without converting an experiment into a broader
+   production claim.
 
-## Research Philosophy
+Understanding a failed approach is a useful result when it is tied to a
+clear method and evidence boundary.
 
-> Don't stop at making something work. Understand why it works, discover where it breaks, and establish what the evidence actually proves.
+---
 
-**Curiosity starts the investigation. Evidence shapes the conclusion. Engineering makes the idea tangible.**
+## Evidence & Navigation
+
+The [portfolio evidence ledger](docs/EVIDENCE.md) consolidates claim-to-evidence
+links and maturity levels across the repositories. It distinguishes local
+tests and bounded experiments from deployment, production readiness, and
+external validation.
+
+- [Research index](docs/research-index.md) — questions, status, negative
+  findings, and reproducibility conventions
+- [Portfolio architecture](docs/portfolio-ecosystem.mmd) — conceptual
+  relationships; not a runtime or data pipeline
+- [Repository setup](docs/REPOSITORY-SETUP.md) — pending public repository
+  metadata and approval-required settings
+- [Architecture decision archive](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/architecture/02-decisions/README.md)
+- [Engineering principles](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/engineering-principles.md)
+
+---
+
+## Principles
+
+- **Evidence over opinion** — Trace claims to observable results.
+- **Explicit contracts over assumptions** — Make responsibilities and
+  constraints visible.
+- **Reliability over novelty** — Justify complexity through a real
+  engineering need.
+- **Failure analysis over happy-path testing** — Study what happens when
+  assumptions stop holding.
+- **Honest boundaries** — Separate implemented, tested, demonstrated,
+  conceptual, and unverified work.
