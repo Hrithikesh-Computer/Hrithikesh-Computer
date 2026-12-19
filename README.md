@@ -7,8 +7,8 @@
 I build GenAI applications and investigate the engineering systems around them: agent workflows, tool and authority boundaries, model-provider interfaces, observability, recovery, and reliability. My public work combines bounded implementations, engineering research, reproducible checks, and explicit evidence about what is—and is not—validated.
 
 [Portfolio website](https://my-portfolio-a9ec7.web.app) ·
-[LinkedIn](https://www.linkedin.com/in/nimje-ritikesh/) ·
 [GitHub](https://github.com/Hrithikesh-Computer) ·
+[LinkedIn](https://www.linkedin.com/in/nimje-ritikesh/) ·
 [Research index](docs/research-index.md) ·
 [Portfolio evidence ledger](docs/EVIDENCE.md)
 
@@ -92,6 +92,7 @@ I prefer explicit contracts over implicit assumptions, failure analysis over hap
 - [Portfolio evidence ledger](docs/EVIDENCE.md) — claim-to-evidence links and verification provenance.
 - [Portfolio ecosystem diagram](docs/portfolio-ecosystem.mmd) — conceptual relationships, not a shared runtime.
 - [Portfolio review and improvement plan](docs/PORTFOLIO_REVIEW.md) — current gaps, verified CI snapshot, and follow-up work.
+- [Sanitized case-study template](docs/CASE_STUDY_TEMPLATE.md) — structure for a publishable case study without confidential details.
 - [Repository setup checklist](docs/REPOSITORY-SETUP.md) — metadata and account-level settings that require manual review.
 
 ## Contact
