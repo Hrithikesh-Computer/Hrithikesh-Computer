@@ -32,7 +32,9 @@ The projects below are independent repositories and reference environments. They
 
 An engineering research workspace for agent authority, approval boundaries, response delivery, streaming, recovery, and failure semantics. It includes bounded Python reference implementations, local CRM approval/audit simulations, synthetic experiments, tests, and architecture decision records.
 
-**Explore:** [Reading guide](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/reading-guide.md) · [Architecture decisions](https://github.com/Hrithikesh-Computer/production-agentic-ai/tree/main/architecture/02-decisions) · [Evidence](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/EVIDENCE.md)
+**Try:** [Interactive CRM approval simulator](https://hrithikesh-computer.github.io/production-agentic-ai/) (synthetic, browser-only scenarios)
+
+**Explore:** [Showcase](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/SHOWCASE.md) · [Reading guide](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/reading-guide.md) · [Architecture decisions](https://github.com/Hrithikesh-Computer/production-agentic-ai/tree/main/architecture/02-decisions) · [Evidence](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/EVIDENCE.md)
 
 **Boundary:** These are separate local evidence slices, not a deployed end-to-end agent, live CRM integration, live model integration, or customer-outcome study.
 
