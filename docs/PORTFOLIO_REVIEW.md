@@ -28,33 +28,33 @@ The latest account inventory contained 12 repositories: six public and six priva
 
 ## Verified default-branch workflow snapshot
 
-Checked against GitHub Actions on 2026-12-19. Each result is scoped to the linked run and commit; a passing workflow proves only that its configured jobs passed.
+Refreshed against GitHub Actions on 2026-12-19. The table records the latest observed successful main-branch workflow runs at review time. A passing workflow proves only that its configured jobs passed; it does not establish production validation.
 
-| Repository | Inspected `main` commit | Workflow | Result at review time |
-|---|---|---|---|
-| `production-agentic-ai` | `8e8061cb26882b385413ecdbe740dc0c92c95b42` | [CI #50495043617](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50495043617) | In progress |
-| `production-agentic-ai` | same | [Security #50495043605](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50495043605) · [Docs deploy #50495043711](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50495043711) | Both passed |
-| `github-research-visibility` | `ecdf59c7ccc9f9265840050420bc977f8c7a642b` | [Python CI #50495149850](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50495149850) | Passed |
-| `llm-api-resilience` | `d0d4fea808abcd0f869175bbaf3236c7650edca5` | [Security #50495203475](https://github.com/Hrithikesh-Computer/llm-api-resilience/actions/runs/50495203475) | Passed |
-| `hard-problems-polya` | `479f9044614d258f359adaba4d87e97b2f8e6025` | [Python Tests #50495095761](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50495095761) | In progress |
-| `hard-problems-polya` | same | [Security #50495095769](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50495095769) · [CodeQL #50495095768](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50495095768) | Both passed |
-| `median-two-sorted-arrays-polya` | `584a2b079a2c5b2f68bfd658c7d37ce0ec8f636f` | [Tests #50495249068](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/50495249068) | Passed |
-| `median-two-sorted-arrays-polya` | same | [Security #50495249027](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/50495249027) | In progress |
-| Profile repository | `d9573c2977be879ca6cb80ad3cdfd6b24722a9f4` | [CI #50494930191](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/actions/runs/50494930191) · [Security #50494930168](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/actions/runs/50494930168) | Both passed |
+| Repository | Main commit | Workflow result |
+|---|---|---|
+| `production-agentic-ai` | `db119db2` | [CI passed](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50499997102) · [Security passed](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50499997104) |
+| `github-research-visibility` | `9dd991ab` | [Python CI passed](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50499899971) |
+| `llm-api-resilience` | `73a28915` | [Security passed](https://github.com/Hrithikesh-Computer/llm-api-resilience/actions/runs/50499982515) |
+| `median-two-sorted-arrays-polya` | `584a2b07` | [Tests passed](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/50495249068) · [Security passed](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/50495249027) |
+| `hard-problems-polya` | `d5dc4d0d` | [Python Tests passed](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50509547123) · [Security passed](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50509547071) · [CodeQL passed](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50509547206) |
+| Profile repository | `f93c6e90` | [CI passed](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/actions/runs/50510264431) · [Security passed](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/actions/runs/50510264372) |
+| Portfolio frontend | `004cb5eb` | [Firebase Hosting deployment passed](https://github.com/Hrithikesh-Computer/my-portfolio-website/actions/runs/50509712395) |
+| Portfolio contact backend | `54082d3f` | [Validation workflow passed](https://github.com/Hrithikesh-Computer/my-portfolio-website-backend/actions/runs/50485574716) |
 
-The snapshot includes the latest merged documentation updates. The Production Agentic AI reviewer walkthrough is still under review in [PR #19](https://github.com/Hrithikesh-Computer/production-agentic-ai/pull/19), so it is not described as a merged capability yet.
+These are repository-specific workflow results. They do not verify live Firestore rules, contact-form delivery, rate limiting, account-level profile settings, or social-platform profile content.
 
 ### Publication status — do not overstate
 
-The successful explicit publish run [#50460389936](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50460389936) predates the merge of the configuration-driven validation fix (commit `e14bedd88047b245f92fa6b8b0d45f14d6ed5307`). Therefore it does not verify the post-fix publication path. The post-fix CI and production-readiness PR gates passed, and scheduled draft generation passed. A fresh manual publish run remains a separate, owner-approved action because it can change public Pages content.
+The current living-portfolio draft workflow on `main` passed at commit `e14bedd8` ([run #50488256212](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50488256212)). Draft generation is not publication. A fresh public Pages publication remains a separate owner-approved action because it changes public content; do not infer that it has run from CI or draft-generation success.
 
 ## Current pull-request state
 
-A fresh scan of the five featured public repositories on 19 December 2026 found no open Dependabot pull requests. The previously listed dependency-update PRs have therefore been removed from this active-work list rather than carried forward as stale warnings.
+Refreshed on 19 December 2026:
 
-One documentation change remains open: [Production Agentic AI PR #19](https://github.com/Hrithikesh-Computer/production-agentic-ai/pull/19), which adds a guided CRM evidence walkthrough. It is mergeable, but its CI was still running at the time of this review. No production behavior or model integration is claimed by that documentation change.
-
-The profile changes in this review are already represented on the current profile `main` by the merged [PR #3](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/pull/3). The present branch is being rebased conceptually against that newer content and retains only the remaining setup-checklist consistency work.
+- [Production Agentic AI PR #19](https://github.com/Hrithikesh-Computer/production-agentic-ai/pull/19) is merged. The merge commit is `d011a786`; the documentation deployment succeeded ([run #50496865417](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50496865417)). Subsequent CI and security checks on `main` also passed.
+- No open pull requests were found in `production-agentic-ai`, `github-research-visibility`, `llm-api-resilience`, or `median-two-sorted-arrays-polya`.
+- Three Dependabot pull requests remain open in `hard-problems-polya`: [#18](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/18), [#17](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/17), and [#13](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/13). They require individual diff, compatibility, and CI review before merging.
+- The profile README and its profile-review documentation are on the current `main` branch. Account-level bio, website, repository pins, and social fields are separate settings and are not verified by repository commits.
 
 ## LinkedIn and professional positioning
 
