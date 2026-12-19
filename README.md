@@ -110,3 +110,27 @@ I prefer explicit contracts over implicit assumptions, failure analysis over hap
 - [X](https://x.com/NimjeRitikesh)
 - [Portfolio website](https://my-portfolio-a9ec7.web.app)
 - [GitHub](https://github.com/Hrithikesh-Computer)
+
+
+## GitHub profile and repository metadata
+
+**Canonical positioning:** GenAI Developer | Agentic AI Systems | LLM Infrastructure | Systems Reliability.
+
+I build enterprise GenAI capabilities and investigate orchestration, grounded retrieval, context and tool boundaries, observability, recovery, and reliability. Public repositories are independent research and reference projects, not employer code or one deployed platform.
+
+### Recommended five pinned repositories
+
+1. [production-agentic-ai](https://github.com/Hrithikesh-Computer/production-agentic-ai) — agent authority, approval, recovery, and reliability.
+2. [github-research-visibility](https://github.com/Hrithikesh-Computer/github-research-visibility) — evidence-led engineering intelligence and publishing automation.
+3. [llm-api-resilience](https://github.com/Hrithikesh-Computer/llm-api-resilience) — canonical LLM interfaces and bounded provider adapters.
+4. [median-two-sorted-arrays-polya](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya) — contract-focused algorithm correctness.
+5. [hard-problems-polya](https://github.com/Hrithikesh-Computer/hard-problems-polya) — broader Pólya-based problem-solving practice.
+
+### Account settings to verify
+
+- Suggested bio: `GenAI Developer building agentic AI systems; researching LLM infrastructure, reliability, and correctness.`
+- Website: [portfolio](https://my-portfolio-a9ec7.web.app/).
+- Social profiles: [LinkedIn](https://www.linkedin.com/in/nimje-ritikesh/) · [X](https://x.com/NimjeRitikesh).
+- Suggested repository topics and descriptions are maintained in [the profile setup guide](docs/REPOSITORY-SETUP.md).
+
+Repository pins, account bio, website and social fields are account-level GitHub settings; this README does not claim they have been changed.
