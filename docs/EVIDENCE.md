@@ -33,8 +33,23 @@ The following results are copied from each repository's evidence ledger on its c
 | llm-api-resilience | main | 234 passed in 0.76s | not measured locally | PASS | PASS | 2026-12-17 |
 | production-agentic-ai | main | 352 passed, 1 xfailed in 57.19s | not measured in the latest local rerun | PASS | not configured (pip-audit unavailable) | 2026-12-17 |
 
-Public ledger aggregation refreshed: 2026-12-17.
+Public ledger aggregation source snapshots last refreshed: 2026-12-17. Remote workflow verification refreshed: 2026-12-19. The local source-ledger test and coverage figures above remain historical source-reported snapshots, not new measurements.
 <!-- evidence-snapshot:end -->
+
+## Cross-repository verification — collected 2026-12-19 UTC
+
+The following default-branch heads and GitHub Actions results were rechecked on 2026-12-19. Workflow success applies only to the exact commit shown; it does not establish production readiness, live provider compatibility, or external business impact.
+
+| Repository | Inspected default-branch commit | Workflow results |
+|---|---|---|
+| `production-agentic-ai` | `614eb1a7c72e13404c843253849e8db6945b65ee` | [CI #50485841892](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50485841892), [Security #50485841676](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50485841676), [documentation deployment #50485841715](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50485841715) — success |
+| `github-research-visibility` | `e14bedd88047b245f92fa6b8b0d45f14d6ed5307` | [Python CI #50484377022](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50484377022) — success |
+| `llm-api-resilience` | `40298052a7a7fda8ce3e6f11b9dab6b39dab16ea` | [Security #50492183129](https://github.com/Hrithikesh-Computer/llm-api-resilience/actions/runs/50492183129) — success |
+| `hard-problems-polya` | `6675e33e738b68865f652b98cfae091958c8ecbc` | [Python Tests #50493497128](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50493497128), [Security #50493497185](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50493497185), [CodeQL #50493497210](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50493497210) — success |
+| `median-two-sorted-arrays-polya` | `a29fdf794de02432bf38b15b93600e4a7fb069dd` | [Tests #50492144903](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/50492144903), [Security #50492144878](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/50492144878) — success |
+| `Hrithikesh-Computer` profile | `ad85c80c7db9fe5fd0c06d60d6c5c5ffed44f5ab` | [CI #50481550125](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/actions/runs/50481550125), [Security #50481550342](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/actions/runs/50481550342) — success |
+
+The earlier Production Agentic AI Markdown-link failure is historical and superseded by the successful CI run above. The local source-ledger snapshots retain their original dates because no new local test execution was performed as part of this remote metadata review.
 
 ## Cross-repository verification — collected 2026-12-17 UTC
 
