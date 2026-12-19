@@ -1,82 +1,81 @@
 # Repository setup checklist
 
-The following settings require GitHub UI or API changes. They have not been
-applied and must not be run until the repository owner approves publication
-and remote changes.
+This checklist separates repository metadata ideas from account-level GitHub settings. It records recommended public positioning; it does not claim that pins, topics, descriptions, or social-preview settings have been applied.
 
-## Story order
+## Public portfolio hierarchy
 
-Use the same hierarchy in the profile README, GitHub pins, website project section, and portfolio review:
+Use the same order in the profile README, GitHub pins, portfolio website, and review document:
 
 1. `production-agentic-ai` — agent authority, recovery, and reliability engineering.
-2. `github-research-visibility` — evidence-led automation and human-reviewed publishing.
+2. `github-research-visibility` — evidence-led engineering intelligence and human-reviewed publishing.
 3. `llm-api-resilience` — provider-independent LLM API boundary proof of concept.
 4. `median-two-sorted-arrays-polya` — algorithm contracts and differential validation.
 5. `hard-problems-polya` — structured problem-solving methodology.
 
-Keep the profile repository itself as the landing page. Private prototypes remain supporting material and are not part of the public pin order.
+The `Hrithikesh-Computer` profile repository is the landing page rather than one of the five featured project pins. Keep private prototypes and private operational state out of the public showcase.
 
-The LLM repository is public. Evidence from a local non-default branch must
-not be represented as evidence for the public default branch until those
-changes are reviewed, pushed, and pass their own remote workflows.
-
-## Consistent descriptions
+## Consistent repository descriptions
 
 | Repository | Suggested description |
 |---|---|
-| `production-agentic-ai` | Bounded local research on agent authority, reliability, and failure recovery. |
-| `github-research-visibility` | Evidence-led GitHub engineering intelligence and human-reviewed publishing automation. |
-| `hard-problems-polya` | Evidence-based problem solving with reference implementations, differential testing, correctness arguments, and Pólya's methodology. |
-| `median-two-sorted-arrays-polya` | Contract-focused median and order-statistic algorithm variants |
-| `github-research-visibility` | Evidence-led engineering intelligence and human-reviewed publishing system |
-| `llm-api-resilience` | Public proof of concept for explicit LLM API boundaries and vendor isolation |
+| `production-agentic-ai` | Bounded local research on agent authority, approval, recovery, response delivery, and reliability. |
+| `github-research-visibility` | Evidence-led GitHub engineering intelligence and human-reviewed portfolio and content publishing automation. |
+| `llm-api-resilience` | Proof of concept for canonical LLM API contracts, capability-gated adapters, and bounded transport. |
+| `median-two-sorted-arrays-polya` | Contract-focused median and order-statistic algorithm variants with differential tests. |
+| `hard-problems-polya` | Pólya-style problem solving with reference implementations, correctness arguments, and differential testing. |
+| `Hrithikesh-Computer` | Evidence-backed engineering portfolio for reliable AI systems. |
 
-| `Hrithikesh-Computer` | Evidence-backed engineering portfolio for reliable AI systems |
+These are wording suggestions, not verified repository metadata. Check the existing descriptions before applying any changes.
 
 ## Suggested topics
 
-Use a small, consistent topic set rather than a keyword wall:
+Use a small, accurate set rather than a keyword wall:
 
-- `algorithms`
-- `problem-solving`
-- `python`
-- `llm`
-- `reliability`
-- `security`
-- `agentic-ai`
-- `software-architecture`
-- `evidence`
+- `agentic-ai`, `llm`, `reliability`, `software-architecture`, `observability`
+- `python`, `security`, `evidence`
+- `algorithms`, `problem-solving` for the two Pólya repositories
 
-Apply topics only where they accurately describe repository content.
+Apply only topics that describe the repository's actual contents.
+
+## LinkedIn and profile consistency
+
+The profile README links to the canonical LinkedIn profile:
+
+https://www.linkedin.com/in/nimje-ritikesh/
+
+Suggested account bio:
+
+`GenAI Developer | Agentic AI Systems | LLM Infrastructure | Systems Reliability`
+
+Portfolio website:
+
+https://my-portfolio-a9ec7.web.app
+
+The public README already includes LinkedIn, GitHub, and portfolio links. Account-level profile bio, website field, social link display, and the five pinned repositories must still be checked in GitHub profile settings; README ordering does not prove pin ordering.
 
 ## Social preview
 
-Create repository-specific previews only after the public repositories and
-their final titles are approved. The profile banner is a 1280x400 editable SVG
-and checked-in PNG source. Previews must not contain unsupported percentages,
-production-ready language, or visitor counters.
+Create repository-specific previews only after the public project descriptions and final titles are approved. The profile banner is a 1280x400 editable SVG with a checked-in PNG source. Previews must not contain unsupported percentages, production-ready language, visitor counters, or confidential employer/customer information.
 
-The checked-in [draft PNG](../assets/portfolio-social-preview.png) and
-[editable SVG](../assets/portfolio-social-preview.svg) are design sources only.
-Upload and social-preview settings remain approval-required GitHub UI/API
-actions.
+The checked-in [draft PNG](../assets/portfolio-social-preview.png) and [editable SVG](../assets/portfolio-social-preview.svg) are design sources only. Upload and social-preview settings remain account/repository UI actions.
 
-## Approval-required GitHub CLI commands
+## Review-before-apply commands
 
-The commands below are a reference, not a request to execute them. Repository descriptions and topics are metadata changes; review them before applying. Pin ordering remains an account-level profile action.
-
-The profile's canonical LinkedIn URL is https://www.linkedin.com/in/nimje-ritikesh/. The profile README links to it; the account-level social-link settings should be checked manually.
+The commands below are examples for a later approved metadata pass. They have not been executed.
 
 ```powershell
-gh repo edit Hrithikesh-Computer/hard-problems-polya --description "Evidence-backed Pólya-style study of difficult algorithm problems"
-gh repo edit Hrithikesh-Computer/median-two-sorted-arrays-polya --description "Contract-focused median and order-statistic algorithm variants"
-gh repo edit Hrithikesh-Computer/production-agentic-ai --description "Bounded local research on agent authority, reliability, and failure recovery"
+gh repo edit Hrithikesh-Computer/production-agentic-ai --description "Bounded local research on agent authority, approval, recovery, response delivery, and reliability"
+gh repo edit Hrithikesh-Computer/github-research-visibility --description "Evidence-led GitHub engineering intelligence and human-reviewed portfolio and content publishing automation"
+gh repo edit Hrithikesh-Computer/llm-api-resilience --description "Proof of concept for canonical LLM API contracts, capability-gated adapters, and bounded transport"
+gh repo edit Hrithikesh-Computer/median-two-sorted-arrays-polya --description "Contract-focused median and order-statistic algorithm variants with differential tests"
+gh repo edit Hrithikesh-Computer/hard-problems-polya --description "Pólya-style problem solving with reference implementations, correctness arguments, and differential testing"
 gh repo edit Hrithikesh-Computer/Hrithikesh-Computer --description "Evidence-backed engineering portfolio for reliable AI systems"
 
-gh repo edit Hrithikesh-Computer/hard-problems-polya --add-topic algorithms --add-topic problem-solving --add-topic python
-gh repo edit Hrithikesh-Computer/median-two-sorted-arrays-polya --add-topic algorithms --add-topic python --add-topic software-architecture
 gh repo edit Hrithikesh-Computer/production-agentic-ai --add-topic agentic-ai --add-topic llm --add-topic reliability --add-topic security
+gh repo edit Hrithikesh-Computer/github-research-visibility --add-topic python --add-topic evidence --add-topic automation
+gh repo edit Hrithikesh-Computer/llm-api-resilience --add-topic llm --add-topic python --add-topic reliability
+gh repo edit Hrithikesh-Computer/median-two-sorted-arrays-polya --add-topic algorithms --add-topic python --add-topic problem-solving
+gh repo edit Hrithikesh-Computer/hard-problems-polya --add-topic algorithms --add-topic python --add-topic problem-solving
 ```
 
-Pinning repositories is a profile UI operation and must be confirmed by the
-owner; do not infer that local README order proves GitHub pin order.
+Repository descriptions and topics are public metadata changes and should be reviewed before execution. Pinning repositories and editing account bio, website, and social links are separate profile-level actions and must be verified directly in GitHub.
