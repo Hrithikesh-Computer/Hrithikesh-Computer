@@ -47,6 +47,14 @@ These are repository-specific workflow results. They do not verify live Firestor
 
 The current living-portfolio draft workflow on `main` passed at commit `e14bedd8` ([run #50488256212](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50488256212)). Draft generation is not publication. A fresh public Pages publication remains a separate owner-approved action because it changes public content; do not infer that it has run from CI or draft-generation success.
 
+## Firebase security remediation — pull request opened
+
+- [Portfolio frontend PR #4](https://github.com/Hrithikesh-Computer/my-portfolio-website/pull/4) proposes default-deny Firestore rules with public reads only under `portfolio_apps/{appId}/**`, disables unauthenticated browser-side blog creation, and configures `firebase.json` to include the rules file.
+- The PR is open and its Firebase Hosting preview workflow was queued at the time of this review. It has **not** been merged or deployed.
+- The rule scope must be checked against the deployed Firestore data model before merge. Admin SDK writes bypass Firestore client rules; this change does not affect server-side Admin SDK operations.
+- After merge, deploy rules separately and test both public reads and denied anonymous writes. Do not claim Firebase is fully secured until those deployed checks pass.
+- The contact endpoint still has no shared rate limiter. A durable rate limiter requires a reviewed storage/edge design; an in-memory counter would not be sufficient across function instances.
+
 ## Current pull-request state
 
 Refreshed on 19 December 2026:
