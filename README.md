@@ -2,13 +2,14 @@
 
 ![Investigating Systems. Engineering Answers.](assets/portfolio-social-preview.png)
 
-**GenAI Developer · Agentic AI Systems · LLM Infrastructure · Systems Reliability**
+**GenAI Developer | Agentic AI Systems | LLM Infrastructure | Systems Reliability**
 
 I build GenAI applications and investigate the engineering systems around them: agent workflows, tool and authority boundaries, model-provider interfaces, observability, recovery, and reliability. My public work combines bounded implementations, engineering research, reproducible checks, and explicit evidence about what is—and is not—validated.
 
 [Portfolio website](https://my-portfolio-a9ec7.web.app) ·
 [GitHub](https://github.com/Hrithikesh-Computer) ·
 [LinkedIn](https://www.linkedin.com/in/nimje-ritikesh/) ·
+[X](https://x.com/NimjeRitikesh) ·
 [Research index](docs/research-index.md) ·
 [Portfolio evidence ledger](docs/EVIDENCE.md)
 
@@ -32,6 +33,14 @@ I build GenAI applications and investigate the engineering systems around them: 
 - **Correctness engineering** — Invariants, algorithm contracts, differential testing, and proof-oriented problem solving.
 
 The projects below are independent repositories and reference environments. They do not share a deployed runtime, and local tests or synthetic experiments are not presented as production validation.
+
+---
+
+## Professional experience
+
+I currently work as a GenAI Developer at 9NEXUS, building enterprise GenAI capabilities across agent workflows, retrieval, context management, backend services, and observability. Previously, I worked on backend and integration systems at Zinnia in life-insurance and financial-services technology.
+
+This professional work is distinct from the public reference repositories below. The repositories contain independently reviewable research and demonstrations, not employer code or a deployed copy of those systems.
 
 ---
 
@@ -98,5 +107,6 @@ I prefer explicit contracts over implicit assumptions, failure analysis over hap
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/nimje-ritikesh/)
+- [X](https://x.com/NimjeRitikesh)
 - [Portfolio website](https://my-portfolio-a9ec7.web.app)
 - [GitHub](https://github.com/Hrithikesh-Computer)
