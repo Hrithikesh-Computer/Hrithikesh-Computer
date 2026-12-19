@@ -1,6 +1,6 @@
 # GitHub Portfolio Review and Improvement Plan
 
-**Review date:** 2026-12-19  
+**Review date:** 2026-12-19 (refreshed after latest default-branch checks)  
 **Account:** [Hrithikesh-Computer](https://github.com/Hrithikesh-Computer)  
 **Purpose:** Make the portfolio easier to evaluate while preserving evidence boundaries and repository scope.
 
@@ -26,21 +26,20 @@ The profile README has been revised to follow this hierarchy. Pinned repositorie
 
 The following statuses were read from GitHub Actions on 2026-12-19. They are workflow outcomes, not claims about deployment or production behavior.
 
-| Repository | Latest inspected default-branch workflow | Observed result | Follow-up |
+| Repository | Inspected default-branch commit | Current workflow result (19 Dec 2026) | Interpretation |
 |---|---|---|---|
-| `production-agentic-ai` | [CI run #50063158242](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50063158242) | Failed in every Python matrix job at **Check Markdown links**; subsequent checks were skipped. | Fix the local Markdown-link findings, then rerun the full matrix. |
-| `production-agentic-ai` | [Security run #50063158338](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50063158338) | Success | Keep separate from CI status. |
-| `github-research-visibility` | [Python CI #50467432991](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50467432991) | Success | Preserve the current validation gate. |
-| `github-research-visibility` | [Portfolio publish #50460389936](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50460389936) | Success | This records a successful explicit publish workflow, not automatic approval. |
-| `llm-api-resilience` | [Security #50063224179](https://github.com/Hrithikesh-Computer/llm-api-resilience/actions/runs/50063224179) | Success | Live-provider compatibility remains unverified. |
-| `hard-problems-polya` | [Python Tests #50063310776](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50063310776) | Success | Retain evidence-led status reporting. |
-| `median-two-sorted-arrays-polya` | [Tests #50062938250](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/50062938250) | Success | Keep test and coverage figures tied to exact commits. |
+| `production-agentic-ai` | `614eb1a7c72e13404c843253849e8db6945b65ee` | [CI #50485841892](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50485841892), [Security #50485841676](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50485841676), and [documentation deployment #50485841715](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50485841715) succeeded. | The earlier Markdown-link failure is no longer the current state. |
+| `github-research-visibility` | `e14bedd88047b245f92fa6b8b0d45f14d6ed5307` | [Python CI #50484377022](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50484377022) succeeded. | Workflow success does not imply article approval or publication. |
+| `llm-api-resilience` | `40298052a7a7fda8ce3e6f11b9dab6b39dab16ea` | [Security #50492183129](https://github.com/Hrithikesh-Computer/llm-api-resilience/actions/runs/50492183129) succeeded. | No live-provider compatibility claim. |
+| `hard-problems-polya` | `6675e33e738b68865f652b98cfae091958c8ecbc` | [Python Tests #50493497128](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50493497128), [Security #50493497185](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50493497185), and [CodeQL #50493497210](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50493497210) succeeded. | Keep source-reported local metrics separate from remote CI. |
+| `median-two-sorted-arrays-polya` | `a29fdf794de02432bf38b15b93600e4a7fb069dd` | [Tests #50492144903](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/50492144903) and [Security #50492144878](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/50492144878) succeeded. | Preserve commit-specific verification. |
+| `Hrithikesh-Computer` profile | `ad85c80c7db9fe5fd0c06d60d6c5c5ffed44f5ab` | [CI #50481550125](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/actions/runs/50481550125) and [Security #50481550342](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/actions/runs/50481550342) succeeded. | Profile README and documentation checks are green. |
 
 ### Production Agentic AI CI finding
 
-The latest inspected default-branch run fails at the local Markdown-link validation step on all five configured Python versions (3.11–3.15). Lint passes first; the remaining checks are skipped after the link check fails. This supersedes the older December 17 note that focused on the Python 3.14 mutation-check step. Do not describe the current CI as failing only on Python 3.14.
+The prior Markdown-link validation failure recorded in the older review is superseded. The latest inspected default-branch commit, `614eb1a7c72e13404c843253849e8db6945b65ee`, has successful CI, Security, and documentation-deployment runs on 19 December 2026. Retain the older failure only as historical context; do not present it as an open defect.
 
-The current workflow is [`.github/workflows/ci.yml`](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/.github/workflows/ci.yml); the checker is [`scripts/check_markdown_links.py`](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/scripts/check_markdown_links.py). The job-step summary identifies the failing step, but the exact broken targets still need to be obtained from the job log or reproduced locally before changing references. Do not disable the checker or weaken its validation to make CI green.
+The CI workflow remains [`.github/workflows/ci.yml`](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/.github/workflows/ci.yml). Any future failure should be diagnosed from the exact commit and job log without weakening the configured checks.
 
 ## Work plan
 
@@ -51,16 +50,14 @@ The current workflow is [`.github/workflows/ci.yml`](https://github.com/Hrithike
 - [x] Add GitHub Research Visibility as a featured project.
 - [x] Link directly to the guide section explaining where generated articles are reviewed.
 - [x] Add the known portfolio website link.
-- [ ] Add the LinkedIn link after confirming the canonical profile URL.
+- [x] Add the confirmed LinkedIn URL to the profile README.
 - [ ] Pin the five repositories in the order above.
 - [ ] Review the account bio, website field, and public contact settings in GitHub profile settings.
 
 ### P0 — CI integrity
 
-- [ ] Reproduce the Production Agentic AI Markdown-link checker failure from the exact failing commit.
-- [ ] Fix broken local paths or heading fragments without weakening the checker.
-- [ ] Run the full CI matrix and security workflow on the proposed change.
-- [ ] Update the repository evidence ledger only after the new hosted workflow result is available.
+- [x] Recheck the newer Production Agentic AI default-branch CI, Security, and documentation-deployment runs; all three succeeded on the inspected commit.
+- [ ] Keep future evidence updates SHA-pinned and separate from local test snapshots.
 
 ### P1 — Project demonstrations
 
@@ -98,7 +95,7 @@ The available repository operations can update repository files and open pull re
 2. Pin the five repositories in the hierarchy above.
 3. Set the profile bio to: `GenAI Developer | Agentic AI Systems | LLM Infrastructure | Systems Reliability`.
 4. Set the website field to [my-portfolio-a9ec7.web.app](https://my-portfolio-a9ec7.web.app).
-5. Add the canonical LinkedIn URL if desired.
+5. The canonical LinkedIn URL is now present in the profile README; pin ordering and account-level bio/website settings still require a manual check.
 
 ## Acceptance criteria
 
