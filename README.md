@@ -7,6 +7,7 @@
 I build GenAI applications and investigate the engineering systems around them: agent workflows, tool and authority boundaries, model-provider interfaces, observability, recovery, and reliability. My public work combines bounded implementations, engineering research, reproducible checks, and explicit evidence about what is—and is not—validated.
 
 [Portfolio website](https://my-portfolio-a9ec7.web.app) ·
+[LinkedIn](https://www.linkedin.com/in/nimje-ritikesh/) ·
 [GitHub](https://github.com/Hrithikesh-Computer) ·
 [Research index](docs/research-index.md) ·
 [Portfolio evidence ledger](docs/EVIDENCE.md)
@@ -95,5 +96,6 @@ I prefer explicit contracts over implicit assumptions, failure analysis over hap
 
 ## Contact
 
+- [LinkedIn](https://www.linkedin.com/in/nimje-ritikesh/)
 - [Portfolio website](https://my-portfolio-a9ec7.web.app)
 - [GitHub](https://github.com/Hrithikesh-Computer)
