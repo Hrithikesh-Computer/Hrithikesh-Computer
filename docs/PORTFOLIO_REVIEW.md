@@ -2,17 +2,17 @@
 
 **Review date:** 2026-12-19  
 **Account:** [Hrithikesh-Computer](https://github.com/Hrithikesh-Computer)  
-**Purpose:** Make the portfolio easier to evaluate while preserving evidence boundaries and repository scope.
+**Purpose:** Keep the public portfolio accurate, discoverable, and evidence-led.
 
 ## Executive assessment
 
 The portfolio has a coherent technical direction: agentic-system reliability, LLM infrastructure, evidence-led automation, and correctness engineering. Its strongest differentiator is the combination of bounded implementation work, explicit limitations, architecture decisions, and reproducible verification.
 
-The main gaps are discoverability, demonstration quality, consistency of verification provenance, and representative external validation. The remedy is not to create more repositories. It is to make the strongest existing work easier to inspect and to validate one integrated system in a representative environment.
+The main positioning gap is the difference between professional enterprise AI experience and the public reference projects. Keep that distinction explicit: private employer work is not represented as public code, and the public repositories are independent research/reference environments rather than one deployed runtime.
 
 ## Portfolio hierarchy
 
-Use this order in the profile README and pinned repositories:
+Recommended profile README and pinned repository order:
 
 1. `production-agentic-ai` — agent authority, recovery, and reliability engineering.
 2. `github-research-visibility` — evidence-led automation and human-reviewed publishing.
@@ -20,91 +20,100 @@ Use this order in the profile README and pinned repositories:
 4. `median-two-sorted-arrays-polya` — algorithm contracts and differential validation.
 5. `hard-problems-polya` — structured problem-solving methodology.
 
-The profile README has been revised to follow this hierarchy. Pinned repositories and account-level bio/website settings still require a manual GitHub profile review.
+The profile README now follows this order and includes the canonical LinkedIn URL. Repository pinning and account-level profile settings still require a manual GitHub profile review.
 
-## Verified repository and CI snapshot
+## Public and private visibility
 
-The following statuses were read from GitHub Actions on 2026-12-19. They are workflow outcomes, not claims about deployment or production behavior.
+The latest account inventory contained 12 repositories: six public and six private. The public profile should feature only the public repositories and safe, approved descriptions. Keep private application repositories, private operational state, credentials, customer data, and employer-specific implementation details private. Do not make a repository public merely to increase the apparent project count.
 
-| Repository | Latest inspected default-branch workflow | Observed result | Follow-up |
+## Verified default-branch workflow snapshot
+
+Checked against GitHub Actions on 2026-12-19. Each result is scoped to the linked run and commit; a passing workflow proves only that its configured jobs passed.
+
+| Repository | Run | Result | Interpretation |
 |---|---|---|---|
-| `production-agentic-ai` | [CI run #50063158242](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50063158242) | Failed in every Python matrix job at **Check Markdown links**; subsequent checks were skipped. | Fix the local Markdown-link findings, then rerun the full matrix. |
-| `production-agentic-ai` | [Security run #50063158338](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50063158338) | Success | Keep separate from CI status. |
-| `github-research-visibility` | [Python CI #50467432991](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50467432991) | Success | Preserve the current validation gate. |
-| `github-research-visibility` | [Portfolio publish #50460389936](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50460389936) | Success | This records a successful explicit publish workflow, not automatic approval. |
-| `llm-api-resilience` | [Security #50063224179](https://github.com/Hrithikesh-Computer/llm-api-resilience/actions/runs/50063224179) | Success | Live-provider compatibility remains unverified. |
-| `hard-problems-polya` | [Python Tests #50063310776](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50063310776) | Success | Retain evidence-led status reporting. |
-| `median-two-sorted-arrays-polya` | [Tests #50062938250](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/50062938250) | Success | Keep test and coverage figures tied to exact commits. |
+| `production-agentic-ai` | [CI #50485841892](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50485841892) | Success | The latest inspected main CI run passed after the evidence-ledger refresh. |
+| `production-agentic-ai` | [Security #50485841676](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50485841676) | Success | Security workflow passed on the same merge commit. |
+| `production-agentic-ai` | [Docs deploy #50485841715](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50485841715) | Success | Documentation Pages deployment succeeded. |
+| `github-research-visibility` | [Python CI #50484377022](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50484377022) | Success | CI passed on the configuration-driven publication-validation merge. |
+| `github-research-visibility` | [Living portfolio draft #50488256212](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50488256212) | Success | Scheduled draft generation succeeded; this is not a public publish. |
+| `github-research-visibility` | [Ingestion #50484249838](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50484249838) | Success | Scheduled public-repository ingestion succeeded. |
+| `github-research-visibility` | [Evidence analysis #50478661033](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50478661033) | Success | Scheduled evidence analysis succeeded. |
+| `github-research-visibility` | [Knowledge graph #50482347799](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50482347799) | Success | Scheduled knowledge graph workflow succeeded. |
+| `github-research-visibility` | [Daily PDFs #50475252371](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50475252371) | Success | Report generation succeeded; artifact workflow, not public publishing. |
+| `llm-api-resilience` | [Security #50484323363](https://github.com/Hrithikesh-Computer/llm-api-resilience/actions/runs/50484323363) | Success | Security workflow passed on the release-gate merge. No tagged PyPI release was tested. |
+| `hard-problems-polya` | [Python Tests #50063310776](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50063310776) | Success | Default-branch test workflow passed on its recorded commit. |
+| `hard-problems-polya` | [Security #50063310916](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50063310916) · [CodeQL #50063311063](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50063311063) | Success | Both supporting workflows passed. |
+| `median-two-sorted-arrays-polya` | [Tests #50062938250](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/50062938250) · [Security #50062938225](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/50062938225) | Success | Both workflows passed on their recorded commit. |
+| Profile repository | [CI #50481550125](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/actions/runs/50481550125) · [Security #50481550342](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/actions/runs/50481550342) | Success | Both workflows passed before this documentation PR. |
 
-### Production Agentic AI CI finding
+### Publication status — do not overstate
 
-The latest inspected default-branch run fails at the local Markdown-link validation step on all five configured Python versions (3.11–3.15). Lint passes first; the remaining checks are skipped after the link check fails. This supersedes the older December 17 note that focused on the Python 3.14 mutation-check step. Do not describe the current CI as failing only on Python 3.14.
+The successful explicit publish run [#50460389936](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50460389936) predates the merge of the configuration-driven validation fix (commit `e14bedd88047b245f92fa6b8b0d45f14d6ed5307`). Therefore it does not verify the post-fix publication path. The post-fix CI and production-readiness PR gates passed, and scheduled draft generation passed. A fresh manual publish run remains a separate, owner-approved action because it can change public Pages content.
 
-The current workflow is [`.github/workflows/ci.yml`](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/.github/workflows/ci.yml); the checker is [`scripts/check_markdown_links.py`](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/scripts/check_markdown_links.py). The job-step summary identifies the failing step, but the exact broken targets still need to be obtained from the job log or reproduced locally before changing references. Do not disable the checker or weaken its validation to make CI green.
+## Open dependency updates
 
-## Work plan
+The following PRs were open at review time. A rebase was requested from Dependabot so that checks run against current main; none is merged by this review.
 
-### P0 — Profile discoverability
+| Repository | PR | Current issue / action |
+|---|---|---|
+| `production-agentic-ai` | [#9](https://github.com/Hrithikesh-Computer/production-agentic-ai/pull/9) | Old branch failed mutation checks. Rebase and inspect current matrix before merge. |
+| `hard-problems-polya` | [#18](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/18) | Old test run failed to import `polya_tools`; rebase and verify current packaging/install step. |
+| `hard-problems-polya` | [#17](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/17) | Old test run failed to import `polya_tools`; review package discovery and optional dependency changes after rebase. |
+| `hard-problems-polya` | [#13](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/13) | Old test run failed to import `polya_tools`; verify package configuration is retained. |
+| `hard-problems-polya` | [#3](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/3) | Checkout action update had passing Python, CodeQL, and Security checks on its recorded commit; rebase requested for current-main confirmation. |
+| `median-two-sorted-arrays-polya` | [#1](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/pull/1) | Checkout action update had passing tests and security on its recorded commit; rebase requested for current-main confirmation. |
+| `llm-api-resilience` | [#1](https://github.com/Hrithikesh-Computer/llm-api-resilience/pull/1) | Checkout action update had Security success; no full test workflow was observed for that PR. Rebase requested. |
 
-- [x] Reframe the profile headline around GenAI development and AI systems engineering.
-- [x] Put the strongest engineering projects first.
-- [x] Add GitHub Research Visibility as a featured project.
-- [x] Link directly to the guide section explaining where generated articles are reviewed.
-- [x] Add the known portfolio website link.
-- [ ] Add the LinkedIn link after confirming the canonical profile URL.
-- [ ] Pin the five repositories in the order above.
-- [ ] Review the account bio, website field, and public contact settings in GitHub profile settings.
+Do not weaken test assertions, package discovery, mutation checks, or security gates to force a green result. Merge only after fresh checks pass and the dependency changes are compatible.
 
-### P0 — CI integrity
+## LinkedIn and professional positioning
 
-- [ ] Reproduce the Production Agentic AI Markdown-link checker failure from the exact failing commit.
-- [ ] Fix broken local paths or heading fragments without weakening the checker.
-- [ ] Run the full CI matrix and security workflow on the proposed change.
-- [ ] Update the repository evidence ledger only after the new hosted workflow result is available.
+The public LinkedIn snapshot and portfolio communicate a consistent direction around enterprise agentic AI, LangGraph, RAG, tool orchestration, observability, and reliability. Keep the profile headline aligned with the public GitHub evidence:
 
-### P1 — Project demonstrations
+`GenAI Developer | Enterprise Agentic AI | LangGraph, RAG & LLM Infrastructure | Observability & Reliability`
 
-- [ ] Production Agentic AI: add a concise visual walkthrough of the local CRM approval/recovery simulation, clearly labeled as local SQLite evidence.
-- [ ] GitHub Research Visibility: show the end-to-end pipeline and representative generated article, evidence ledger, review record, and public output. Keep private state and secrets out of screenshots.
-- [ ] LLM API Resilience: add a compact provider-adapter contract demonstration and preserve the explicit no-live-compatibility boundary.
-- [ ] Median Algorithms: add one clear partition/invariant diagram linked to the base contract.
-- [ ] Hard Problems Pólya: surface one completed investigation from problem statement through proof, tests, and independent re-solve.
+Use outcome metrics only when they are approved for disclosure and traceable to a source. Useful categories include latency percentiles, workflow completion time, evaluation quality, retrieval quality, human-review rate, cost, and adoption. Do not publish employer/customer identifiers, proprietary prompts, internal diagrams, private data, or unsupported performance claims.
 
-### P1 — Evidence provenance
+Technical posts should label mathematical examples as illustrative when they rely on independence assumptions. For example, multiplying four stage reliabilities of 0.95 assumes independent stages; it is not automatically a measured end-to-end system accuracy. Same-model self-checking should not be described as independent verification or a guarantee of correctness.
 
-Every public verification claim should identify, where applicable:
+## Prioritized work plan
 
-- Repository and exact commit SHA.
-- Branch and workflow run URL.
-- Runtime / operating system.
-- Exact command.
-- Test count and outcome.
-- Coverage scope and whether it was measured locally or in CI.
-- Known exclusions, skips, xfails, and limitations.
+### P0 — Discoverability and accuracy
+- [x] Add canonical LinkedIn URL to the profile README.
+- [x] Add LinkedIn to the Contact section.
+- [x] Refresh stale CI status claims and link them to specific runs.
+- [x] Document the public/private visibility boundary.
+- [ ] Manually pin the five featured repositories in the order above.
+- [ ] Manually confirm GitHub account bio and website fields.
 
-Never combine local coverage from one checkout with remote CI test counts from another commit as if they were one run.
+### P1 — Evidence quality and case study
+- [x] Add a sanitized case-study template.
+- [ ] Prepare one enterprise agentic-AI case study using only details approved for public disclosure.
+- [ ] Add measured before/after outcomes only if independently supported and approved.
+- [ ] Keep public reference-project evidence separate from employer work.
 
-### P2 — Representative validation
+### P1 — Workflow verification
+- [ ] After owner approval, dispatch the publication workflow on current main and inspect the deployed output.
+- [ ] Re-check Dependabot PRs after rebase; merge only those with passing current checks.
+- [ ] Verify the checkout v7 compatibility and security implications on current main.
 
-Choose one integrated agentic workflow and validate it end-to-end in a non-production environment. The target should include a real model provider, controlled tool execution, explicit human approval, state persistence, tracing, evaluation, failure injection, and a reproducible deployment path.
-
-This is future work, not a current portfolio capability. Do not add a new repository until the implementation scope and success criteria are clear.
+### P2 — Representative non-production validation
+Choose one integrated agentic workflow and validate it in a non-production environment with a real model provider, controlled tool execution, explicit human approval, state persistence, tracing, evaluation, failure injection, and a reproducible deployment path. This remains future work, not a current portfolio capability.
 
 ## Manual GitHub account actions
 
-The available repository operations can update repository files and open pull requests, but account-level profile controls are not changed by editing the profile README. After the profile README change is reviewed:
+Repository file changes do not update account-level settings. After this PR is reviewed:
 
 1. Open [GitHub profile](https://github.com/Hrithikesh-Computer).
 2. Pin the five repositories in the hierarchy above.
 3. Set the profile bio to: `GenAI Developer | Agentic AI Systems | LLM Infrastructure | Systems Reliability`.
 4. Set the website field to [my-portfolio-a9ec7.web.app](https://my-portfolio-a9ec7.web.app).
-5. Add the canonical LinkedIn URL if desired.
 
 ## Acceptance criteria
 
-- The profile communicates current professional direction in its first screen.
+- The first screen communicates current professional direction and links to LinkedIn and the portfolio.
 - The three strongest engineering projects are discoverable within one click.
 - Each project landing page explains what can be run, what evidence exists, and what is not implemented.
-- Every CI status claim links to a dated, commit-specific workflow run.
+- CI claims link to dated workflow runs and are not conflated with production validation.
 - No private state, credentials, generated unapproved article, or unsupported production claim is exposed.
-- The Production Agentic AI CI matrix and security workflow pass after the Markdown-link defect is corrected.
