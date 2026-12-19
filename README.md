@@ -11,6 +11,16 @@ I build GenAI applications and investigate the engineering systems around them: 
 [Research index](docs/research-index.md) ·
 [Portfolio evidence ledger](docs/EVIDENCE.md)
 
+## Start here
+
+| Explore | What you will find |
+|---|---|
+| [Interactive CRM approval simulator](https://hrithikesh-computer.github.io/production-agentic-ai/) | Five synthetic scenarios covering approval, rejection, revoked authority, stale records, and audit-store recovery. |
+| [Agentic AI engineering showcase](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/SHOWCASE.md) | Walkthroughs, implementation links, tests, contracts, and evidence boundaries. |
+| [GitHub Research Visibility guide](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/END_TO_END_USER_GUIDE.md) | How repository evidence becomes reviewed, source-linked portfolio and article drafts. |
+
+*The simulator is a browser-only demonstration using synthetic data; it does not connect to a live CRM.*
+
 ---
 
 ## Engineering focus
