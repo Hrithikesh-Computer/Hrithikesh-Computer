@@ -18,7 +18,7 @@ I build GenAI applications and investigate the engineering systems around them: 
 
 | Explore | What you will find |
 |---|---|
-| [Interactive CRM approval simulator](https://hrithikesh-computer.github.io/production-agentic-ai/) | Five synthetic scenarios covering approval, rejection, revoked authority, stale records, and audit-store recovery. |
+| [Interactive CRM approval simulator](https://hrithikesh-computer.github.io/github-research-visibility/production-agentic-ai/) | Five synthetic scenarios covering approval, rejection, revoked authority, stale records, and audit-store recovery. |
 | [Agentic AI engineering showcase](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/SHOWCASE.md) | Walkthroughs, implementation links, tests, contracts, and evidence boundaries. |
 | [GitHub Research Visibility guide](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/END_TO_END_USER_GUIDE.md) | How repository evidence becomes reviewed, source-linked portfolio and article drafts. |
 
@@ -53,7 +53,7 @@ This professional work is distinct from the public reference repositories below.
 
 An engineering research workspace for agent authority, approval boundaries, response delivery, streaming, recovery, and failure semantics. It includes bounded Python reference implementations, local CRM approval/audit simulations, synthetic experiments, tests, and architecture decision records.
 
-**Try:** [Interactive CRM approval simulator](https://hrithikesh-computer.github.io/production-agentic-ai/) (synthetic, browser-only scenarios)
+**Try:** [Interactive CRM approval simulator](https://hrithikesh-computer.github.io/github-research-visibility/production-agentic-ai/) (synthetic, browser-only scenarios)
 
 **Explore:** [Showcase](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/SHOWCASE.md) · [Reading guide](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/reading-guide.md) · [Architecture decisions](https://github.com/Hrithikesh-Computer/production-agentic-ai/tree/main/architecture/02-decisions) · [Evidence](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/EVIDENCE.md)
 
@@ -109,7 +109,7 @@ I prefer explicit contracts over implicit assumptions, failure analysis over hap
 ## Explore the engineering portfolio
 
 - **[Live portfolio](https://my-portfolio-a9ec7.web.app/)** — professional experience, selected work, skills, and connected public research.
-- **[GitHub Pages showcase](https://hrithikesh-computer.github.io/)** — static project index, research connections, and reviewed technical writing (available after the next approved Pages publication).
+- **[GitHub Pages showcase](https://hrithikesh-computer.github.io/github-research-visibility/)** — static project index, research connections, and reviewed technical writing.
 - **[Public repositories](https://github.com/Hrithikesh-Computer?tab=repositories)** — inspect source, tests, decisions, and evidence at each canonical project.
 - **[Research index](docs/research-index.md)** · **[Evidence ledger](docs/EVIDENCE.md)** · **[Portfolio review](docs/PORTFOLIO_REVIEW.md)**
 
