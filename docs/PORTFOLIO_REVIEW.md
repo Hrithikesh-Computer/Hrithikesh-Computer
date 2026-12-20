@@ -31,9 +31,7 @@ Keep private application repositories and operational state private. Do not incr
 
 ### Portfolio backend security wording
 
-The portfolio frontend README previously stated that the contact endpoint had no shared rate limiter. That statement is stale relative to the backend repository's current README, which documents a Firestore-backed transactional rate limiter with a five-request, 15-minute fixed window and HMAC pseudonymization of request IPs.
-
-The frontend README has been corrected to describe the documented backend implementation while preserving the operational caveat: source documentation does not prove that deployed secrets, Firestore TTL, IAM permissions, and live behavior are configured and verified. See [backend implementation documentation](https://github.com/Hrithikesh-Computer/my-portfolio-website-backend/blob/main/README.md).
+The portfolio frontend documentation was aligned with the documented contact-service design. Operational details and source links for private application components are intentionally omitted from this public review. The important caveat remains: source documentation does not prove that deployed secrets, Firestore TTL, IAM permissions, and live behavior are configured and verified.
 
 ### Portfolio writing links
 
@@ -70,41 +68,24 @@ The following reflects the GitHub checks observed on 2026-12-19. It is a dated s
 | Repository | Observed default-branch result |
 |---|---|
 | `my-portfolio-website` | Firebase Hosting build/deployment passed. |
-| `my-portfolio-website-backend` | A default-branch validation run passed; separate open dependency PRs have mixed checks. |
 | `production-agentic-ai` | CI and Security passed. |
 | `github-research-visibility` | CI and scheduled ingestion passed. |
 | `llm-api-resilience` | Security workflow passed. |
 | `median-two-sorted-arrays-polya` | Tests and Security passed. |
 | `hard-problems-polya` | Main tests, Security, and CodeQL passed. |
 | `Hrithikesh-Computer` | CI and Security passed. |
-| `Client_Side_Interview_Assistant` | Latest observed workflow passed. |
-| `RAG_Sanskrit_Ritikesh_Nimje` | Latest observed workflow passed. |
-| `fall_incident_analyser` | Latest observed workflow passed. |
-| `github-research-visibility-state` | Latest observed workflow passed. |
 
 A passing configured workflow establishes only that its configured jobs passed. Some repositories have narrower workflow coverage than others.
 
 ### Open pull requests observed on 2026-12-19
 
-Nine open PRs were found in the account-wide search:
+Three open public PRs were observed in `hard-problems-polya` at that review point. Private application PRs and their branch-level dependency or security findings are intentionally excluded from this public document. Recheck GitHub before relying on this historical snapshot.
 
-- Six in [my-portfolio-website-backend](https://github.com/Hrithikesh-Computer/my-portfolio-website-backend/pulls): #15, #13, #10, #8, #5, and #4.
-- Three in [hard-problems-polya](https://github.com/Hrithikesh-Computer/hard-problems-polya/pulls): #18, #17, and #13.
-
-No open PRs were found in the other repositories in that account-wide search. Recheck GitHub before relying on this historical snapshot.
-
-Known branch-specific issues from that review:
-- Backend #15: `@eslint/js@10` peer dependency mismatch with ESLint 8 in the branch.
-- Backend #10: ESLint 10 removed the configured `valid-jsdoc` rule; the branch lint job failed.
-- Backend #4 and #5: production dependency audit reported 25 vulnerabilities on those PR commits (1 low, 11 moderate, 8 high, 5 critical). This was a PR-branch result, not proof of the same findings on current main.
-- `hard-problems-polya` #13 and #18: fast checks failed because the tracker freshness check found overdue reviews; Ruff formatting passed.
-- `hard-problems-polya` #17: an earlier branch run failed with `ModuleNotFoundError: polya_tools`; inspect the current branch and rerun before drawing conclusions.
-
-Do not merge dependency PRs solely because they are open or automated. Review compatibility, lockfile consistency, security impact, and current branch checks.
+For public dependency PRs, do not merge solely because an automated update is available. Review compatibility, lockfile consistency, security impact, tracker freshness, and current branch checks.
 
 ## Outstanding verification — not claimed complete
 
-- [ ] Verify the live contact function's configured secrets, Firestore TTL, service-account permissions, and controlled 429/503 behavior.
+- [ ] Verify the live contact function's configured secrets, Firestore TTL, service-account permissions, and controlled 429/503 behavior without publishing private source paths, configuration values, or operational identifiers.
 - [ ] Verify public Firestore reads and denied anonymous writes against deployed rules.
 - [ ] Verify the live portfolio's rendered pages, responsive behavior, and Firestore-sourced content.
 - [ ] Replace general LinkedIn profile links on individual writing cards with verified canonical article URLs.
@@ -134,7 +115,7 @@ This section supersedes the 2026-12-19 workflow and open-PR snapshot above where
 
 ### Repository inventory and integration
 
-The accessible account inventory contains 13 repositories: 7 public and 6 private. The public project registry contains the 7 public projects only. Private application repositories and the private research-visibility state repository remain outside the public catalog and public ingestion allowlist.
+The accessible account inventory contained 13 repositories at review time: 7 public and 6 private. The public project registry contains the 7 public projects only. Private application repositories and operational-state repositories remain outside the public catalog and public ingestion allowlist. Their names, source links, and operational details are intentionally not reproduced here.
 
 All eight ecosystem-integration PRs are merged: GitHub Research Visibility #68, profile #8, portfolio #7, Production Agentic AI #20, Hard Problems Pólya #25, Median Study #6, Research Prerequisites #1, and LLM API Resilience #6. The portfolio's separate documentation PR #8 is currently open; it is not the previously merged feature PR #7.
 
