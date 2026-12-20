@@ -1,10 +1,20 @@
-flowchart LR
-    reasoning["Pólya problem-solving method<br/>hard-problems-polya"]
-    contracts["Contract-focused algorithm study<br/>median-two-sorted-arrays-polya"]
-    reliability["LLM API boundary proof of concept<br/>llm-api-resilience<br/>public repository"]
-    agents["Agent-system reliability research<br/>production-agentic-ai"]
-    reasoning -.->|"reasoning and verification"| contracts
-    contracts -.->|"explicit contracts"| reliability
-    reliability -.->|"reliability questions"| agents
-    note["Conceptual portfolio narrative only.<br/>Four independent repositories;<br/>no integrated runtime or data pipeline."]
-    contracts -.-> note
+flowchart TB
+    methods["Research methods and evidence practice<br/>research-prerequisites"]
+    subgraph technical["Independent technical research repositories"]
+        agents["Agent authority, approvals and recovery<br/>production-agentic-ai"]
+        llm["Provider interfaces and transport contracts<br/>llm-api-resilience"]
+        problems["Pólya problem-solving workflow<br/>hard-problems-polya"]
+        median["Focused median and order-statistic study<br/>median-two-sorted-arrays-polya"]
+    end
+    visibility["Public registry, typed relationship graph<br/>and human-reviewed evidence workflow<br/>github-research-visibility"]
+    portfolio["Public profile and portfolio presentation<br/>Hrithikesh-Computer"]
+    methods -.->|"methodology and evidence discipline"| agents
+    methods -.->|"experimental design and contract testing"| llm
+    methods -.->|"research practice"| problems
+    problems -.->|"focused study of one problem"| median
+    agents <-->|"complementary orchestration and provider boundaries"| llm
+    visibility -.->|"catalogues public project metadata;<br/>does not own source evidence"| technical
+    portfolio -.->|"presents reviewed summaries"| technical
+    portfolio -->|"links to registry and operating guide"| visibility
+    note["Conceptual relationships only.<br/>Repositories remain independent; no shared runtime,<br/>automatic production integration, or common deployment."]
+    portfolio -.-> note

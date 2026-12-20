@@ -9,7 +9,7 @@ the repository evidence currently present, not production readiness or peer
 review.
 
 Project paths, implementation boundaries, and decision-record locations below
-were checked against each project's `main` branch on 2026-12-17. The dated
+were checked against each project's `main` branch on 2026-12-20. The dated
 default-branch commit SHAs and remote CI results, kept separate from local test
 snapshots, are recorded in the [portfolio evidence ledger](EVIDENCE.md).
 
@@ -35,6 +35,24 @@ classification implies external acceptance, production use, or generalization.
 | **RN-004** | [Provider-independent LLM interfaces](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/README.md) | Proof of concept | The canonical client, capability policy, HTTP transport, and offline adapter tests are implemented on `main`. Live provider compatibility, retries, fallback, and production reliability are outside the POC. Start with the [architecture](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/docs/architecture.mmd), [transport implementation](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/src/llm_resilience/transport.py), [offline evaluation](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/docs/evaluations.md), and [evidence ledger](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/docs/EVIDENCE.md). |
 | **RN-005** | [Evidence-based algorithm problem solving](https://github.com/Hrithikesh-Computer/hard-problems-polya/blob/main/README.md) | Implemented reference project | The repository implements a Pólya workflow, differential validation, tracking, and generated evidence checks. The [evidence ledger](https://github.com/Hrithikesh-Computer/hard-problems-polya/blob/main/docs/EVIDENCE.md), [tracker](https://github.com/Hrithikesh-Computer/hard-problems-polya/blob/main/tracker.md), and [problem template](https://github.com/Hrithikesh-Computer/hard-problems-polya/blob/main/TEMPLATE.md) document its limits. |
 | **RN-006** | [Median and order-statistic contract variants](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/blob/main/README.md) | Implemented reference project | Partition and variant implementations, differential tests, and contract documentation are available on `main`. The [base contract](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/blob/main/README.md#base-contract), [transfer map](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/blob/main/docs/transfer-map.md), and [evidence ledger](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/blob/main/docs/EVIDENCE.md) define the verification boundary. |
+
+
+## Portfolio and Evidence Infrastructure
+
+These projects support navigation and evidence curation across the research
+portfolio. They are included here as enabling infrastructure, not as
+independent claims about the technical results of the source projects.
+
+| Project | Classification | Scope and evidence |
+|---|---|---|
+| [Research Prerequisites](https://github.com/Hrithikesh-Computer/research-prerequisites) | Reference guide | Domain-agnostic research design, evidence appraisal, reproducibility, data management, and responsible practice. It is a learning and self-assessment resource, not a certification or validation of other projects. |
+| [GitHub Research Visibility](https://github.com/Hrithikesh-Computer/github-research-visibility) | Engineering-intelligence workflow | Maintains the public project registry, typed relationship graph, source-linked evidence workflow, and human-reviewed portfolio/content drafts. Public repository activity is not proof of correctness, deployment, performance, or business impact; generated material remains subject to human approval. |
+| [Engineering Portfolio](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer) | Portfolio index | Provides public navigation to selected projects, this research index, and the portfolio evidence ledger. It is a presentation layer, not a source of technical implementation evidence. |
+
+The [ecosystem integration guide](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/ECOSYSTEM_INTEGRATION.md)
+is the canonical source for project identifiers, typed relationships,
+data ownership, and synchronization boundaries. This index intentionally
+summarizes rather than duplicates that registry.
 
 ## Engineering Decision Archives
 
