@@ -20,6 +20,24 @@ This ledger records public-repository claims and links to their supporting artif
 | `median-two-sorted-arrays-polya` | Contract-focused algorithm variants with differential testing. | [Repository](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya) · [Tests workflow](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/workflows/tests.yml) | CI test evidence on the run's recorded commit; do not transfer counts to a different commit. |
 | `hard-problems-polya` | Structured problem-solving using invariants, proof arguments, differential tests, and independent re-solving. | [Repository](https://github.com/Hrithikesh-Computer/hard-problems-polya) · [Python Tests workflow](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/workflows/python-tests.yml) | CI test evidence on the run's recorded commit; do not transfer counts to a different commit. |
 
+
+## Fresh default-branch verification — 2026-12-20
+
+This is the latest inspected public default-branch snapshot. Each workflow link identifies its own run and commit; where multiple workflows ran on different commits, the table does not imply a single all-green pipeline on one SHA. These results establish only the configured checks, not production readiness, live-provider compatibility, or customer outcomes.
+
+| Public repository | Latest inspected `main` commit | Observed workflow evidence |
+|---|---|---|
+| `production-agentic-ai` | `159492883ba1d31afc52576924fc192a6e2c589c` | [CI #50610337647](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50610337647), [Security #50610337646](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50610337646), and [documentation deploy #50610337633](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/50610337633) passed on this SHA. |
+| `github-research-visibility` | `63605886a627e62cd98131826b897c35a4c3bc3f` | [Python CI #50613871808](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50613871808) passed on this SHA. [Cross-repository quality gate #50613326308](https://github.com/Hrithikesh-Computer/github-research-visibility/actions/runs/50613326308) passed on the immediately preceding main commit `46f05a32237dc3c2689fb35532c83da7ebf399c8`; it is not represented as having run on the newer SHA. |
+| `research-prerequisites` | `8c44d16b9fe6833f76b5e03dfc074cf36d71eb31` | [Documentation checks #50598473936](https://github.com/Hrithikesh-Computer/research-prerequisites/actions/runs/50598473936) passed on this SHA. |
+| `llm-api-resilience` | `cae06432f5e3f5cf9341c0ffecce4ce30f21f641` | [Security #50598535640](https://github.com/Hrithikesh-Computer/llm-api-resilience/actions/runs/50598535640) passed on this SHA. |
+| `hard-problems-polya` | `7416dafb61b484de190be98f55b5130ced463b20` | [Python Tests #50603777348](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50603777348), [Security #50603777323](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50603777323), and [CodeQL #50612107662](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/runs/50612107662) passed on this SHA. |
+| `median-two-sorted-arrays-polya` | `e9ef467977fa07f67b98fece2802f8bfa0357c6d` | [Tests #50598291206](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/50598291206) and [Security #50598291191](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/runs/50598291191) passed on this SHA. |
+| `Hrithikesh-Computer` profile | `acd9ffd88dcf8e83a4acaaa93d3579aba09dde36` | [CI #50611601223](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/actions/runs/50611601223) and [Security #50611601230](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/actions/runs/50611601230) passed on this SHA. |
+
+The five documentation PRs reviewed separately on 20 December also reached passing PR checks: profile #14, LLM API Resilience #7, Research Prerequisites #2, GitHub Research Visibility #76, and profile #15. PR-branch checks are not substitutes for default-branch verification and the PRs remain subject to review and merge.
+
+
 ## Default-branch workflow verification — 2026-12-19 (latest inspected commits)
 
 The runs below were queried against each repository's latest observed default-branch commit on 19 December 2026. Statuses marked **in progress** had not completed at the time of this snapshot. The linked SHA scopes every claim; a successful workflow does not establish production readiness, deployment of application code, or live-provider compatibility.
