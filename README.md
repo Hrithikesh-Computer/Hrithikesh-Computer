@@ -110,3 +110,20 @@ I prefer explicit contracts over implicit assumptions, failure analysis over hap
 - [X](https://x.com/NimjeRitikesh)
 - [Portfolio website](https://my-portfolio-a9ec7.web.app)
 - [GitHub](https://github.com/Hrithikesh-Computer)
+
+## Research and project map
+
+The repositories form a connected research portfolio, not a single deployed platform. Each project retains its own source code, tests, decisions, and evidence ledger; the links below describe documented intellectual and workflow relationships only.
+
+| Portfolio layer | Canonical project | Role in the ecosystem |
+|---|---|---|
+| Research foundations | [research-prerequisites](https://github.com/Hrithikesh-Computer/research-prerequisites) | Domain-agnostic methods, ethics, reproducibility, and research practice used across investigations. |
+| Agentic systems | [production-agentic-ai](https://github.com/Hrithikesh-Computer/production-agentic-ai) | Agent authority, approvals, state, response delivery, recovery, and reliability research. |
+| LLM infrastructure | [llm-api-resilience](https://github.com/Hrithikesh-Computer/llm-api-resilience) | Provider boundary, capability policy, transport contracts, and offline adapter verification. |
+| Problem-solving method | [hard-problems-polya](https://github.com/Hrithikesh-Computer/hard-problems-polya) | General Pólya-inspired problem-solving workflow and evidence discipline. |
+| Focused correctness study | [median-two-sorted-arrays-polya](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya) | Detailed median/order-statistic study connected to the broader problem-solving method. |
+| Evidence and knowledge layer | [github-research-visibility](https://github.com/Hrithikesh-Computer/github-research-visibility) | Curates public repository activity into source-linked engineering records and human-reviewed content drafts. |
+
+**How the connections work:** research-prerequisites supplies research practice; the engineering and algorithm repositories remain independent sources of implementation evidence; GitHub Research Visibility maps approved public evidence across projects; this profile and the portfolio website present reviewed summaries. No shared runtime or automatic claim of production readiness is implied.
+
+For the maintained project catalog, relationship graph, data ownership, and five-phase integration contract, see the [ecosystem integration guide](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/ECOSYSTEM_INTEGRATION.md).
