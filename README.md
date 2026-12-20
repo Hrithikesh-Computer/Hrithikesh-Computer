@@ -105,6 +105,16 @@ I prefer explicit contracts over implicit assumptions, failure analysis over hap
 - [Sanitized case-study template](docs/CASE_STUDY_TEMPLATE.md) — structure for a publishable case study without confidential details.
 - [Repository setup checklist](docs/REPOSITORY-SETUP.md) — metadata and account-level settings that require manual review.
 
+
+## Explore the engineering portfolio
+
+- **[Live portfolio](https://my-portfolio-a9ec7.web.app/)** — professional experience, selected work, skills, and connected public research.
+- **[GitHub Pages showcase](https://hrithikesh-computer.github.io/)** — static project index, research connections, and reviewed technical writing (available after the next approved Pages publication).
+- **[Public repositories](https://github.com/Hrithikesh-Computer?tab=repositories)** — inspect source, tests, decisions, and evidence at each canonical project.
+- **[Research index](docs/research-index.md)** · **[Evidence ledger](docs/EVIDENCE.md)** · **[Portfolio review](docs/PORTFOLIO_REVIEW.md)**
+
+The portfolio surfaces are complementary: the website is the professional overview, this README is the GitHub entry point, and each project repository remains authoritative for its implementation and evidence. Private repositories and operational state are not part of the public showcase.
+
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/nimje-ritikesh/)
