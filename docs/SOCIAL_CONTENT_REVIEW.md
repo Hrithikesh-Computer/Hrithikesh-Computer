@@ -65,3 +65,24 @@ The publicly indexed LinkedIn profile currently describes a named enterprise pla
 Before repeating any of those details on the portfolio, GitHub, X, talks, or a case study, confirm that the platform name, architecture, workflow count, usage scale, vendor/model names, and claimed impact are approved for external disclosure by the employer. Do not assume that because a detail is already visible on a personal LinkedIn profile it is automatically approved for broader republication. The portfolio intentionally keeps the enterprise description higher-level until that approval is clear.
 
 The public profile also lists three LinkedIn articles by title, but the portfolio's current data does not have independently verified canonical URLs for all three. Keep the neutral “Find in LinkedIn activity” link label until each exact article URL is opened and confirmed.
+
+
+## Public LinkedIn URLs verified in this pass
+
+The following activity items were discoverable as direct post URLs and can be linked without sending visitors to the generic profile:
+
+- [How should production agents manage growing context?](https://www.linkedin.com/posts/nimje-ritikesh_how-should-production-agents-manage-growing-activity-7498597716541894656-P05U)
+- [AI Architecture Matters: Building Reliable Systems Under Production Conditions](https://www.linkedin.com/posts/ritikesh-nimje-14998b1aa_most-ai-failures-arent-model-failures-theyre-activity-7427207610820575233-asop)
+- [Quantum Enigmas credential announcement](https://www.linkedin.com/posts/ritikesh-nimje-14998b1aa_quantum-enigmas-was-issued-by-ibm-skillsbuild-activity-7329928394714828800-s9ne)
+
+The three items under “Articles by Ritikesh” on the LinkedIn profile are separate article entries. Their exact article destination URLs were not exposed by the public index in this pass. Do not substitute similarly titled activity posts or fabricate LinkedIn article URLs. The portfolio's “Find in LinkedIn activity” wording remains the accurate fallback until each article is opened and copied from LinkedIn.
+
+## Additional technical-content findings from the indexed activity
+
+- **Agent consistency:** the public post explicitly calls 0.95^4 an optimistic ceiling and asserts correlated drift necessarily makes the curve plummet faster. The correction draft now explains that marginal 95% figures alone do not determine joint correctness; the product requires an independence or conditional-probability assumption.
+- **Self-verification:** the public post gives a universal conditional-probability equation without defining the validator or error population. The correction draft replaces this with validator-coverage language.
+- **Query expansion:** the public post claims exponential degradation of the relevant-to-total ratio and a universal requirement for equal-or-greater constraints. The correction draft reframes this as an empirical retrieval-quality question that must be evaluated using precision/recall and the actual candidate-generation/filtering strategy.
+- **Retrieval routing:** the public post says the implementation maintains a probability distribution and updates it with evidence. Preserve this wording only if the actual implementation computes or estimates such a distribution; if it uses gates, metadata rules, or heuristic scores, describe it as context-conditioned routing instead.
+- **Memory decay:** the public post says the probability of retrieval drops to zero and that context bloat vanished after the architecture shift. Those are stronger than a design analogy unless supported by measured traces and an explicit decay model. Prefer “relevance weighting” and quantify any measured token/cost/context effect.
+
+The profile's three article titles were confirmed in the indexed LinkedIn profile, but this review does not claim the full article text was inspected. The X account remains unverified; search results did not reliably establish that any similarly named account belonged to the supplied handle.
