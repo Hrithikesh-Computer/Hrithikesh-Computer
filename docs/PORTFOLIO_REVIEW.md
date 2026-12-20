@@ -136,7 +136,7 @@ These are workflow results, not production reliability or security certification
 
 ### Open public pull requests observed on 2026-12-20
 
-- [my-portfolio-website #8](https://github.com/Hrithikesh-Computer/my-portfolio-website/pull/8) — documentation of the canonical public registry integration.
+- Portfolio registry integration was documented in the private application repository; the public-facing summary intentionally omits its source link.
 - [hard-problems-polya #18](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/18) — development-tools dependency group.
 - [hard-problems-polya #17](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/17) — scientific-computing dependency group.
 - [hard-problems-polya #13](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/13) — pytest-cov update.
