@@ -35,3 +35,25 @@ The portfolio includes several LinkedIn article entries whose current destinatio
 - [ ] Confirm X bio, banner, pinned post, and recent posts.
 - [ ] Confirm portfolio article links resolve to the intended content.
 - [ ] Recheck all public claims against employer disclosure rules.
+
+
+## Specific mathematical-claim corrections identified on LinkedIn
+
+The public activity snapshot includes two posts that should be corrected or explicitly qualified before being reused in a portfolio, talk, or future post:
+
+### Agent consistency / multiplicative alignment
+
+The post uses four sequential stages at 95% accuracy each and computes (0.95^4 \approx 81\%). This is a valid illustrative calculation only under a simplified model in which each stage has a 95% conditional probability of preserving correctness given all prior stages were correct (or under suitable independence assumptions). If errors are correlated, the product is not generally valid. A safer replacement:
+
+> As a simplified illustration, if four stages each preserve correctness with an independent 95% probability, the probability that all four preserve correctness is (0.95^4 \approx 81\%). Real pipelines may have correlated errors, so this is not a measured accuracy estimate. Shared contracts and deterministic checks can reduce some drift, but their effect must be evaluated against representative cases.
+
+Avoid calling 81% an “optimistic ceiling” without defining the stochastic model and showing why it is a ceiling.
+
+### Output formatting / self-verification
+
+The post states (P(\text{Validation Fail} \mid \text{Generation Fail}) = 0). That is not a general probability identity. External deterministic validation may detect some classes of generation error, but its detection probability depends on the validator's coverage and the error distribution. A safer replacement:
+
+> When generation and validation rely on the same model and the same assumptions, their errors can be correlated, making self-review a weak independent check. External deterministic validation can detect errors covered by explicit rules, but it does not guarantee correctness. Validation quality must be measured against a defined error set.
+
+The current wording “cannot fully verify a system from entirely within itself” is a philosophical analogy, not a mathematical theorem established by the displayed equation. Keep that distinction explicit.
+
