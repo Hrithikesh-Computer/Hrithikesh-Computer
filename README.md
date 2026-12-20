@@ -7,7 +7,8 @@
 I build GenAI applications and investigate the engineering systems around them: agent workflows, tool and authority boundaries, model-provider interfaces, observability, recovery, and reliability. My public work combines bounded implementations, engineering research, reproducible checks, and explicit evidence about what is—and is not—validated.
 
 [Portfolio website](https://my-portfolio-a9ec7.web.app) ·
-[GitHub](https://github.com/Hrithikesh-Computer) ·
+[GitHub profile](https://github.com/Hrithikesh-Computer) ·
+[Profile repository](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer) ·
 [LinkedIn](https://www.linkedin.com/in/nimje-ritikesh/) ·
 [X](https://x.com/NimjeRitikesh) ·
 [Research index](docs/research-index.md) ·
