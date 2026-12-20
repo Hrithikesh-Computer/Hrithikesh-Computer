@@ -22,8 +22,9 @@ Public reference repositories are not a deployed copy of employer systems and do
 1. [production-agentic-ai](https://github.com/Hrithikesh-Computer/production-agentic-ai) — agent authority, approval, recovery, response delivery, and reliability research.
 2. [github-research-visibility](https://github.com/Hrithikesh-Computer/github-research-visibility) — source-linked engineering intelligence and human-reviewed content workflows.
 3. [llm-api-resilience](https://github.com/Hrithikesh-Computer/llm-api-resilience) — canonical LLM contracts, capability-gated adapters, and bounded transport proof of concept.
-4. [median-two-sorted-arrays-polya](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya) — algorithm contracts, invariants, and differential validation.
-5. [hard-problems-polya](https://github.com/Hrithikesh-Computer/hard-problems-polya) — structured problem-solving methodology.
+4. [hard-problems-polya](https://github.com/Hrithikesh-Computer/hard-problems-polya) — structured problem-solving methodology.
+5. [median-two-sorted-arrays-polya](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya) — focused algorithm contracts, invariants, and differential validation.
+6. [research-prerequisites](https://github.com/Hrithikesh-Computer/research-prerequisites) — domain-agnostic research methods, evidence appraisal, and reproducibility.
 
 Keep private application repositories and operational state private. Do not increase public project count by exposing private work.
 
