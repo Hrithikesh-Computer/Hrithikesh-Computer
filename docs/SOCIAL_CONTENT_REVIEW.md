@@ -8,7 +8,7 @@ The public profile and indexed activity broadly support the portfolio's position
 
 Before reusing older mathematical examples, qualify their assumptions:
 
-- A product such as `0.95^4` assumes independent stage outcomes. Do not label it measured end-to-end reliability unless the stages, dependence assumptions, and measurement method support that claim.
+- A product such as `0.95^4` is justified if stage successes are independent, or if each stage has a 95% conditional success probability given that all earlier stages succeeded. Four marginal 95% accuracy figures alone do not determine the joint probability. Do not label the result measured end-to-end reliability without representative measurements.
 - Do not present `P(Validation Fail | Generation Fail) = 0` as a general law. Deterministic validation can detect some errors; it cannot guarantee correctness. Same-model self-review is not independent verification.
 
 For future posts, use: concrete problem → system boundary → observed evidence → trade-off → remaining uncertainty. Prefer linking the exact repository issue, experiment, or design note.
