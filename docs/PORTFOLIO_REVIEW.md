@@ -127,3 +127,48 @@ Keep this consistent across GitHub and the portfolio. A LinkedIn variant may add
 - CI success is not described as production validation.
 - Employer work remains separate from independent public research.
 - No private state, credentials, customer information, unapproved generated content, or unsupported performance claims are exposed.
+
+## Fresh recheck — 2026-12-20
+
+This section supersedes the 2026-12-19 workflow and open-PR snapshot above where they differ. It records the latest account-level GitHub API inspection, not a claim that every private application has been manually penetration-tested or every public link has been browser-checked.
+
+### Repository inventory and integration
+
+The accessible account inventory contains 13 repositories: 7 public and 6 private. The public project registry contains the 7 public projects only. Private application repositories and the private research-visibility state repository remain outside the public catalog and public ingestion allowlist.
+
+All eight ecosystem-integration PRs are merged: GitHub Research Visibility #68, profile #8, portfolio #7, Production Agentic AI #20, Hard Problems Pólya #25, Median Study #6, Research Prerequisites #1, and LLM API Resilience #6. The portfolio's separate documentation PR #8 is currently open; it is not the previously merged feature PR #7.
+
+### Latest observed public default-branch workflows
+
+| Repository | Latest observed result on 2026-12-20 |
+|---|---|
+| `production-agentic-ai` | Security passed; main CI was still running at the time of inspection. |
+| `github-research-visibility` | Python CI and ecosystem registry validation passed. |
+| `research-prerequisites` | Documentation checks passed. |
+| `llm-api-resilience` | Security passed. |
+| `hard-problems-polya` | Python Tests, Security, and CodeQL passed. |
+| `median-two-sorted-arrays-polya` | Tests and Security passed. |
+| `Hrithikesh-Computer` | CI and Security passed. |
+| `my-portfolio-website` | Firebase Hosting production deployment passed; a newer preview build also passed. |
+
+These are workflow results, not production reliability or security certification. Production Agentic AI CI must be rechecked before treating the public baseline as fully green.
+
+### Open public pull requests observed on 2026-12-20
+
+- [my-portfolio-website #8](https://github.com/Hrithikesh-Computer/my-portfolio-website/pull/8) — documentation of the canonical public registry integration.
+- [hard-problems-polya #18](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/18) — development-tools dependency group.
+- [hard-problems-polya #17](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/17) — scientific-computing dependency group.
+- [hard-problems-polya #13](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/13) — pytest-cov update.
+
+Review these PRs against their current head commits and complete checks before merging. Do not infer their current readiness from historical workflow results.
+
+### Immediate remaining verification
+
+- [ ] Recheck Production Agentic AI main CI and investigate any failure.
+- [ ] Review the four open public PRs above; merge only after current checks and dependency compatibility pass.
+- [ ] Browser-check the live portfolio's registry fetch, rendered ecosystem cards, responsive layout, and fallback state.
+- [ ] Verify the portfolio contact backend's deployed configuration and behavior separately from its source documentation.
+- [ ] Replace LinkedIn writing-card destinations only with canonical URLs verified from the actual posts.
+- [ ] Inspect X profile presentation directly before claiming cross-platform consistency.
+- [ ] Keep private repositories and operational state excluded from public metadata and ingestion.
+
