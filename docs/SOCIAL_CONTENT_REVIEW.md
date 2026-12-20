@@ -57,3 +57,11 @@ The post states (P(\text{Validation Fail} \mid \text{Generation Fail}) = 0). Tha
 
 The current wording “cannot fully verify a system from entirely within itself” is a philosophical analogy, not a mathematical theorem established by the displayed equation. Keep that distinction explicit.
 
+
+## Employer-disclosure review
+
+The publicly indexed LinkedIn profile currently describes a named enterprise platform, its regulated risk/compliance use case, a set of assessment workflows, an approximate internal-user count, and a specific technology stack. Those details are stronger and more specific than the sanitized summary on the GitHub profile.
+
+Before repeating any of those details on the portfolio, GitHub, X, talks, or a case study, confirm that the platform name, architecture, workflow count, usage scale, vendor/model names, and claimed impact are approved for external disclosure by the employer. Do not assume that because a detail is already visible on a personal LinkedIn profile it is automatically approved for broader republication. The portfolio intentionally keeps the enterprise description higher-level until that approval is clear.
+
+The public profile also lists three LinkedIn articles by title, but the portfolio's current data does not have independently verified canonical URLs for all three. Keep the neutral “Find in LinkedIn activity” link label until each exact article URL is opened and confirmed.
