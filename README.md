@@ -2,9 +2,19 @@
 
 ![Investigating Systems. Engineering Answers.](assets/portfolio-social-preview.png)
 
-**GenAI Developer | Agentic AI Systems | LLM Infrastructure | Systems Reliability**
+**Production AI Systems Engineer**  
+*Designing reliable, observable and controllable AI systems.*
 
-I build GenAI applications and investigate the engineering systems around them: agent workflows, tool and authority boundaries, model-provider interfaces, observability, recovery, and reliability. My public work combines bounded implementations, engineering research, reproducible checks, and explicit evidence about what is—and is not—validated.
+I work on the engineering foundations that make AI systems dependable: agentic orchestration, LLM infrastructure, explicit control and authority boundaries, observability, recovery, evaluation, and evidence-led automation. My public projects combine bounded implementations, engineering research, reproducible checks, and clear statements about what is—and is not—validated.
+
+**Technical pillars**
+
+1. **Agentic systems and orchestration** — Workflow design, tool execution, authority boundaries, human approval, state management, and recovery.
+2. **LLM infrastructure and provider abstraction** — Canonical interfaces, capability policies, transport boundaries, request/response contracts, and provider failure handling.
+3. **Reliability, observability and evaluation** — Tracing, bounded resources, fault injection, reproducible tests, evaluation methodology, and operational evidence.
+4. **Research intelligence and engineering automation** — Source-linked engineering knowledge, cross-project intelligence, evidence curation, and human-reviewed automation.
+
+Correctness engineering—contracts, invariants, differential testing, and proof-oriented problem solving—supports all four pillars.
 
 [Portfolio website](https://my-portfolio-a9ec7.web.app) ·
 [GitHub profile](https://github.com/Hrithikesh-Computer) ·
@@ -26,12 +36,11 @@ I build GenAI applications and investigate the engineering systems around them: 
 
 ---
 
-## Engineering focus
+## Engineering approach
 
-- **Agentic AI systems** — Orchestration, authority, human approval, state transitions, tool boundaries, recovery, and evaluation.
-- **LLM infrastructure** — Provider interfaces, capability policies, transport boundaries, request/response contracts, and failure handling.
-- **Production reliability** — Observability, bounded resources, reproducibility, fault injection, and operational evidence.
-- **Correctness engineering** — Invariants, algorithm contracts, differential testing, and proof-oriented problem solving.
+I organize my work around four connected technical pillars: agentic systems and orchestration; LLM infrastructure and provider abstraction; reliability, observability and evaluation; and research intelligence and engineering automation.
+
+Across these areas, I prioritize explicit contracts, bounded behavior, testable failure modes, reproducible evidence, and clear operational boundaries. Correctness engineering—especially invariants, differential testing, and proof-oriented problem solving—underpins the work.
 
 The projects below are independent repositories and reference environments. They do not share a deployed runtime, and local tests or synthetic experiments are not presented as production validation.
 
