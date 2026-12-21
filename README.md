@@ -54,6 +54,10 @@ This professional work is distinct from the public reference repositories below.
 
 ---
 
+## Four-pillar technical portfolio
+
+See the [four-pillar case-study index](docs/FOUR_PILLAR_PORTFOLIO.md) for the engineering questions, implementation evidence, evaluation links, and limitations behind each pillar.
+
 ## Selected engineering work
 
 ### 1. Agentic AI reliability research
