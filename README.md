@@ -105,6 +105,8 @@ A proof of concept for isolating application code from provider-specific request
 
 ## Evidence and engineering standards
 
+- [Four-pillar portfolio and technical case studies](docs/FOUR_PILLAR_PORTFOLIO.md) — evidence-linked map of the four engineering pillars and their implementation boundaries.
+
 I prefer explicit contracts over implicit assumptions, failure analysis over happy-path-only testing, and evidence over unsupported claims.
 
 - [Research index](docs/research-index.md) — investigations, status, negative findings, and open questions.
