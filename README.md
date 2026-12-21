@@ -72,17 +72,7 @@ An engineering research workspace for agent authority, approval boundaries, resp
 
 **Boundary:** These are separate local evidence slices, not a deployed end-to-end agent, live CRM integration, live model integration, or customer-outcome study.
 
-### 2. GitHub Research Visibility
-
-[**github-research-visibility**](https://github.com/Hrithikesh-Computer/github-research-visibility)
-
-An evidence-led engineering intelligence and publishing system. It ingests configured public GitHub activity, creates source-linked engineering records, builds a cross-repository knowledge layer, and prepares portfolio, article, and media drafts for human review.
-
-**Explore:** [End-to-end operating guide](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/END_TO_END_USER_GUIDE.md) · [Where to review generated articles](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/END_TO_END_USER_GUIDE.md#where-to-review-the-generated-articles) · [Content authoring workflow](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/content-author-context-workflow.md)
-
-**Boundary:** Generated content remains review-only until exact-revision human approval. Public publishing is a separate, explicitly dispatched workflow; private operational state is kept in a separate private repository.
-
-### 3. LLM API resilience
+### 2. LLM infrastructure and provider abstraction
 
 [**llm-api-resilience**](https://github.com/Hrithikesh-Computer/llm-api-resilience)
 
@@ -91,6 +81,16 @@ A proof of concept for isolating application code from provider-specific request
 **Explore:** [Architecture](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/docs/architecture.mmd) · [Decision records](https://github.com/Hrithikesh-Computer/llm-api-resilience/tree/main/docs/adr) · [Evidence](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/docs/EVIDENCE.md)
 
 **Boundary:** Offline adapter tests do not establish live provider compatibility, model quality, automatic retries, fallback behavior, or production reliability.
+
+### 3. Research intelligence and engineering automation
+
+[**github-research-visibility**](https://github.com/Hrithikesh-Computer/github-research-visibility)
+
+An evidence-led engineering intelligence and publishing system. It ingests configured public GitHub activity, creates source-linked engineering records, builds a cross-repository knowledge layer, and prepares portfolio, article, and media drafts for human review.
+
+**Explore:** [End-to-end operating guide](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/END_TO_END_USER_GUIDE.md) · [Where to review generated articles](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/END_TO_END_USER_GUIDE.md#where-to-review-the-generated-articles) · [Content authoring workflow](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/content-author-context-workflow.md)
+
+**Boundary:** Generated content remains review-only until exact-revision human approval. Public publishing is a separate, explicitly dispatched workflow; private operational state is kept in a separate private repository.
 
 ### 4. Correctness and problem-solving research
 
