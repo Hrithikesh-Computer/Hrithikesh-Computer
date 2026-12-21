@@ -72,6 +72,14 @@ This document is the portfolio's navigation and case-study index. It connects ea
 
 [hard-problems-polya](https://github.com/Hrithikesh-Computer/hard-problems-polya) and [median-two-sorted-arrays-polya](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya) support the four pillars through problem decomposition, invariants, correctness arguments and differential testing. They are supporting correctness studies, not substitutes for AI-systems implementation evidence.
 
+## Integrated runnable reference
+
+[**Four-Pillar Production AI Systems Reference**](https://github.com/Hrithikesh-Computer/production-agentic-ai/tree/main/examples/four-pillar-reference)
+
+A local integration exercise composes the provider adapter, synthetic authority evaluator, approval gate, execution-time revocation check, low-cardinality instrumentation, and deterministic tests. It provides three reproducible scenarios: dry-run, approved synthetic execution, and revoked-authority denial.
+
+**Evidence boundary:** the provider is a deterministic fake; the mutation is in-memory; telemetry uses a recording tracer. No live model, CRM, identity provider, OTLP collector, or production system is contacted. The integration demonstrates local composability, not a deployed platform.
+
 ## How to evaluate this portfolio
 
 1. Start with the linked showcase or README for each project.
