@@ -27,19 +27,19 @@ Correctness engineering—contracts, invariants, differential testing, and proof
 
 ## Live applications
 
-| Application | Access | Status |
+| Application | Live app | Status |
 |---|---|---|
-| **Possibility Explorer** | [Open live Streamlit app](https://possibility-explorer.streamlit.app/) | Hosted application |
+| **Possibility Explorer** | [Open app](https://possibility-explorer.streamlit.app/) | Hosted application |
+| **LLM Provider Resilience Lab** | [Open app](https://llm-provider-resilience-lab.streamlit.app/) | Hosted application |
+| **Research Intelligence Dashboard** | [Open app](https://research-intelligence-lab.streamlit.app/) | Hosted application |
 
-### Streamlit projects — source code
+### More Streamlit projects — source code
 
-These repositories contain Streamlit applications that can be run locally. They are source-code links, not claims that the apps are currently hosted.
+The following project is available as source code; it is not listed as a hosted app.
 
-Deployment instructions and smoke checks: [Streamlit Community Cloud deployment guide](docs/STREAMLIT_DEPLOYMENT.md).
+- [Agentic AI Authority Simulator](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/feat/interactive-simulation-app/examples/constitutional-authority-simulator/app.py) — synthetic authority, delegation, and evidence-gate scenarios.
 
-- [LLM Provider Resilience Lab](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/dashboard/app.py) — offline provider-failure and recovery simulations.
-- [Research Intelligence Dashboard](https://github.com/Hrithikesh-Computer/research-intelligence/blob/main/dashboard/app.py) — explore a local research-record collection and its analysis.
-- [Agentic AI Authority Simulator](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/feat/interactive-simulation-app/examples/constitutional-authority-simulator/app.py) — synthetic authority, delegation, and evidence-gate scenarios. This link points to its implementation branch.
+Deployment notes: [Streamlit Community Cloud deployment guide](docs/STREAMLIT_DEPLOYMENT.md).
 
 
 ## Start here
