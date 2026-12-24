@@ -32,12 +32,11 @@ Correctness engineering—contracts, invariants, differential testing, and proof
 | **Possibility Explorer** | [Open app](https://possibility-explorer.streamlit.app/) | Hosted application |
 | **LLM Provider Resilience Lab** | [Open app](https://llm-provider-resilience-lab.streamlit.app/) | Hosted application |
 | **Research Intelligence Dashboard** | [Open app](https://research-intelligence-lab.streamlit.app/) | Hosted application |
+| **Agentic AI Authority Simulator** | [Open app](https://agentic-ai-simulator.streamlit.app/) | Hosted application |
 
 ### More Streamlit projects — source code
 
-The following project is available as source code; it is not listed as a hosted app.
-
-- [Agentic AI Authority Simulator](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/feat/interactive-simulation-app/examples/constitutional-authority-simulator/app.py) — synthetic authority, delegation, and evidence-gate scenarios.
+Additional Streamlit experiments are documented in their respective repositories.
 
 Deployment notes: [Streamlit Community Cloud deployment guide](docs/STREAMLIT_DEPLOYMENT.md).
 
