@@ -12,6 +12,7 @@ This ledger records public-repository claims and links to their supporting artif
 
 ## Current public project claims
 
+<!-- evidence-snapshot:start -->
 | Project | Public claim | Evidence | Maturity / boundary |
 |---|---|---|---|
 | `production-agentic-ai` | Bounded local agent-system reliability evidence: authority, approval, recovery, response delivery, and synthetic CRM workflows. | [Showcase](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/SHOWCASE.md) · [Project evidence](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/EVIDENCE.md) | L2 bounded local evidence. Not a deployed end-to-end agent or live CRM integration. |
@@ -22,6 +23,7 @@ This ledger records public-repository claims and links to their supporting artif
 | `research-prerequisites` | Domain-agnostic research practice, evidence appraisal, reproducibility, data management, and responsible research guidance. | [Research skill checklists](https://github.com/Hrithikesh-Computer/research-prerequisites/tree/main/checklists) · [Reference frameworks](https://github.com/Hrithikesh-Computer/research-prerequisites/blob/main/REFERENCES.md) | Reference guide and self-assessment resource. It is not a credential, formal protocol, or validation of another project's results. |
 | `Hrithikesh-Computer` profile | Public navigation to selected engineering projects, the research index, and portfolio evidence. | [Profile README](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/blob/main/README.md) · [Research index](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/blob/main/docs/research-index.md) | Presentation and navigation layer only; canonical implementation and verification evidence remain in each source repository. |
 
+<!-- evidence-snapshot:end -->
 
 ## Fresh default-branch verification — 2026-12-20
 
