@@ -5,7 +5,7 @@
 **Production AI Systems Engineer**  
 *Designing reliable, observable and controllable AI systems.*
 
-I work on the engineering foundations that make AI systems dependable: agentic orchestration, LLM infrastructure, explicit control and authority boundaries, observability, recovery, evaluation, and evidence-led automation. My public projects combine bounded implementations, engineering research, reproducible checks, and clear statements about what is—and is not—validated.
+I build and study the systems around AI models: agent workflows, provider boundaries, retrieval, observability, evaluation, and recovery. My focus is practical systems engineering—explicit authority, bounded behavior, inspectable failures, and evidence that makes technical claims easier to verify.
 
 **Technical pillars**
 
@@ -25,18 +25,16 @@ Correctness engineering—contracts, invariants, differential testing, and proof
 [Portfolio evidence ledger](docs/EVIDENCE.md)
 
 
-## Live applications
+## Explore the live applications
 
-| Application | Live app | Status |
+| Application | What to try | Important boundary |
 |---|---|---|
-| **Possibility Explorer** | [Open app](https://possibility-explorer.streamlit.app/) | Hosted application |
-| **LLM Provider Resilience Lab** | [Open app](https://llm-provider-resilience-lab.streamlit.app/) | Hosted application |
-| **Research Intelligence Dashboard** | [Open app](https://research-intelligence-lab.streamlit.app/) | Hosted application |
-| **Agentic AI Authority Simulator** | [Open app](https://agentic-ai-simulator.streamlit.app/) | Hosted application |
+| [**Possibility Explorer**](https://possibility-explorer.streamlit.app/) | Map a decision into distinct paths, trade-offs, assumptions, and questions worth testing. | A structured thinking aid—not an exhaustive search, fact-checker, or decision-maker. |
+| [**LLM Provider Resilience Lab**](https://llm-provider-resilience-lab.streamlit.app/) | Send one live request through the Groq adapter or run deterministic offline timeout, HTTP 503, and recovery scenarios. | A single live response is not a provider reliability benchmark. Offline scenarios do not call a provider. |
+| [**Research Intelligence Workspace**](https://research-intelligence-lab.streamlit.app/) | Explore a selected collection through explainable lexical search, topic signals, provenance, and quality diagnostics. | Findings are limited to the selected dataset; sparse coverage does not prove novelty. |
+| [**Agentic AI Authority Simulator**](https://agentic-ai-simulator.streamlit.app/) | Walk through proposal, independent review, execution-time authority checks, and conditional writes. | Browser-only synthetic CRM data; no live CRM, identity provider, database, or LLM connection. |
 
-### More Streamlit projects — source code
-
-Additional Streamlit experiments are documented in their respective repositories.
+**Suggested path:** start with Possibility Explorer for decision framing, use the LLM lab to inspect provider boundaries, then explore Research Intelligence and the agent-authority simulator for evidence and control patterns.
 
 Deployment notes: [Streamlit Community Cloud deployment guide](docs/STREAMLIT_DEPLOYMENT.md).
 
