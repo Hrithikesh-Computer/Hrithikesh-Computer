@@ -24,6 +24,22 @@ Correctness engineering—contracts, invariants, differential testing, and proof
 [Research index](docs/research-index.md) ·
 [Portfolio evidence ledger](docs/EVIDENCE.md)
 
+
+## Live applications
+
+| Application | Access | Status |
+|---|---|---|
+| **Possibility Explorer** | [Open live Streamlit app](https://possibility-explorer.streamlit.app/) | Hosted application |
+
+### Streamlit projects — source code
+
+These repositories contain Streamlit applications that can be run locally. They are source-code links, not claims that the apps are currently hosted.
+
+- [LLM Provider Resilience Lab](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/dashboard/app.py) — offline provider-failure and recovery simulations.
+- [Research Intelligence Dashboard](https://github.com/Hrithikesh-Computer/research-intelligence/blob/main/dashboard/app.py) — explore a local research-record collection and its analysis.
+- [Agentic AI Authority Simulator](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/feat/interactive-simulation-app/examples/constitutional-authority-simulator/app.py) — synthetic authority, delegation, and evidence-gate scenarios. This link points to its implementation branch.
+
+
 ## Start here
 
 | Explore | What you will find |
