@@ -5,27 +5,37 @@ on:
     - cron: "15 9 * * 2"
   workflow_dispatch:
 
-permissions:
-  contents: write
+permissions: {}
+
+concurrency:
+  group: profile-evidence-refresh
+  cancel-in-progress: false
 
 jobs:
   refresh:
+    permissions:
+      contents: write
+      pull-requests: write
+    timeout-minutes: 15
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
       - name: Refresh combined public evidence snapshot
         run: |
-          set +e
+          set -euo pipefail
           python scripts/update_portfolio_evidence.py
-          evidence_status=$?
-          set -e
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/EVIDENCE.md
-          if ! git diff --cached --quiet; then
-            git commit -m "docs: refresh portfolio evidence ledger"
-          fi
-          exit "$evidence_status"
+      - name: Open reviewed evidence refresh pull request
+        uses: peter-evans/create-pull-request@98357b18bf14b5342f975ff684046ec3b2a07725 # v8.0.0
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: automation/refresh-portfolio-evidence
+          delete-branch: false
+          draft: true
+          commit-message: "docs: refresh portfolio evidence ledger"
+          title: "docs: refresh portfolio evidence ledger"
+          body: "Automated evidence snapshot refresh. Review source links and evidence changes before merging."
