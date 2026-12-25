@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">LLM provider boundaries and resilience</title>
+<desc id="desc">An application uses a canonical contract, capability policy, adapter, and bounded transport before reaching an external provider. Failures are explicit and requests are not implicitly retried.</desc>
+<rect width="1200" height="630" rx="28" fill="#111A2E"/>
+<circle cx="1080" cy="86" r="170" fill="#3157D5" opacity=".14"/>
+<text x="72" y="86" fill="#B9F3DD" font-family="Manrope,system-ui,sans-serif" font-size="18" font-weight="700" letter-spacing="3">LLM-API-RESILIENCE</text>
+<text x="72" y="182" fill="#F7F9FC" font-family="Manrope,system-ui,sans-serif" font-size="56" font-weight="800">One contract.</text>
+<text x="72" y="248" fill="#F7F9FC" font-family="Manrope,system-ui,sans-serif" font-size="56" font-weight="800">Bounded transport.</text>
+<text x="76" y="306" fill="#C3CDE0" font-family="DM Sans,system-ui,sans-serif" font-size="24">Explicit capabilities. Normalized failures. No implicit retry.</text>
+<g font-family="DM Sans,system-ui,sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+<rect x="54" y="414" width="160" height="74" rx="11" fill="#1C2A47" stroke="#B9F3DD"/><text x="134" y="457" fill="#F7F9FC">APPLICATION</text>
+<path d="M220 451H244m-7 -7l7 7l-7 7" stroke="#B9F3DD" stroke-width="3" fill="none"/>
+<rect x="252" y="414" width="160" height="74" rx="11" fill="#1C2A47" stroke="#B9F3DD"/><text x="332" y="457" fill="#F7F9FC">CANONICAL</text>
+<path d="M418 451H442m-7 -7l7 7l-7 7" stroke="#B9F3DD" stroke-width="3" fill="none"/>
+<rect x="450" y="414" width="160" height="74" rx="11" fill="#1C2A47" stroke="#B9F3DD"/><text x="530" y="457" fill="#F7F9FC">CAPABILITY</text>
+<path d="M616 451H640m-7 -7l7 7l-7 7" stroke="#B9F3DD" stroke-width="3" fill="none"/>
+<rect x="648" y="414" width="160" height="74" rx="11" fill="#1C2A47" stroke="#B9F3DD"/><text x="728" y="457" fill="#F7F9FC">ADAPTER</text>
+<path d="M814 451H838m-7 -7l7 7l-7 7" stroke="#B9F3DD" stroke-width="3" fill="none"/>
+<rect x="846" y="414" width="160" height="74" rx="11" fill="#1C2A47" stroke="#B9F3DD"/><text x="926" y="457" fill="#F7F9FC">TRANSPORT</text>
+<path d="M1012 451H1036m-7 -7l7 7l-7 7" stroke="#B9F3DD" stroke-width="3" fill="none"/>
+<rect x="1044" y="414" width="104" height="74" rx="11" fill="#1C2A47" stroke="#B9F3DD"/><text x="1096" y="457" fill="#B9F3DD">API</text>
+</g>
+<text x="76" y="560" fill="#C3CDE0" font-family="DM Sans,system-ui,sans-serif" font-size="16">Offline fake-transport contract tests · live provider compatibility not established</text>
+</svg>
