@@ -31,7 +31,7 @@ Correctness engineering—contracts, invariants, differential tests, and counter
 A set of bounded reference implementations for approval, execution-time authority checks, recovery, response delivery, and failure semantics.
 
 - **Proof:** [Four-pillar runnable reference](https://github.com/Hrithikesh-Computer/production-agentic-ai/tree/main/examples/four-pillar-reference) · [Deterministic tests](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/examples/four-pillar-reference/test_demo.py)
-- **Start:** `python four_pillar_demo.py --matrix` (after the replay-matrix change is reviewed and merged; until then use the three commands in the reference README).
+- **Start:** `python four_pillar_demo.py --matrix` — replays pending, approved, and revoked-after-approval outcomes; see the linked CI run below.
 - **Boundary:** Synthetic in-memory action, deterministic fake provider, and local tracing. No live CRM, identity provider, or model integration.
 
 ### 02 · Provider boundaries and resilience
