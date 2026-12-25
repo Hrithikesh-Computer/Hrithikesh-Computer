@@ -6,7 +6,7 @@
 
 **Production AI Systems Engineer**
 
-I design AI systems where model output stays advisory, authority is checked at execution, failures are deliberate, and engineering claims point to inspectable evidence.
+Designing reliable, observable and controllable AI systems.
 
 [Portfolio](https://my-portfolio-a9ec7.web.app) · [LinkedIn](https://www.linkedin.com/in/nimje-ritikesh/) · [X](https://x.com/NimjeRitikesh) · [GitHub](https://github.com/Hrithikesh-Computer)
 
