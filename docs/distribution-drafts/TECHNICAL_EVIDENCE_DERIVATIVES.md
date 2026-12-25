@@ -42,7 +42,7 @@ These derivative outlines are based only on projects in the canonical public pro
 
 **Boundary:** The system does not approve its own output, publish, or schedule social content automatically.
 
-**Canonical proof:** [Evidence-governed pipeline note](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/docs/evidence-governed-pipeline-deep-dive-20261225/docs/engineering-notes/evidence-governed-pipeline.md) · [Human approval runbook](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/runbooks/human-approval.md).
+**Canonical proof:** [Evidence-governed pipeline note](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/157) · [Human approval runbook](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/runbooks/human-approval.md).
 
 ## Publication checklist
 
