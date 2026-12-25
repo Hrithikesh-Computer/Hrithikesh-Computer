@@ -139,21 +139,21 @@ Avoid “Learn more” when a more specific destination is available. Never labe
 
 ## 6. Surface drift audit
 
-This matrix separates inspected evidence from items not yet inspected. Priority is the proposed remediation priority, not a measured severity score.
+This matrix records the limits of the current inspection. A merged source change or successful workflow does not prove a live deployment or rendered accessibility.
 
-| Surface | Observed drift / current evidence | Priority |
+| Surface | Verified status | Still unverified |
 |---|---|---|
-| Portfolio React site | Initial audit found hard-coded palette values and inconsistent card/control radii. Semantic tokens and legacy aliases are now proposed in the merged portfolio theme PR; preview deployment passed, merge pending. | P1 |
-| Possibility Explorer | Initial audit found a separate blue-grey accent, gradient, dark sidebar, and pill controls. Canonical light surfaces, blue accent, 10px controls and 16px cards were merged in the merged application PR; Python CI and Security passed. | P1 |
-| Research Intelligence dashboard | Initial audit found a separate blue accent, 9px geometry and amber focus. Canonical tokens, typography, focus and geometry were merged in the merged dashboard PR; tests, dependency audit and security scan passed. | P1 |
-| GitHub profile README | Positioning and four pillars already align with canonical verbal identity. README uses its own Markdown hierarchy and social-preview asset; image typography/colors need visual inspection before declaring aligned. | P2 |
-| GitHub Pages publisher | Static dashboard styles are now inspected and aligned in [PR #146](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/146). Private Research Intelligence and operational state remain excluded from the public registry. The private-repository destination was corrected in merged [PR #28](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/pull/28); the cross-repository gate is being rerun. Generated Pages output still needs visual review. | P2 |
-| Production AI, LLM API Resilience, Research Prerequisites, Hard Problems / Pólya | Technical docs have distinct product scopes and evidence-first language. Visual theme and page-level typography not inspected across all Markdown/docs. Preserve technical diagrams and code formatting. | P2 |
-| GitHub Research Visibility | Static dashboard uses the canonical token palette and typography; deep navigation remains an intentional dark-surface variant. Content authoring guidance and generated media colors are aligned in PR #146. Approval and publishing boundaries remain unchanged. | P2 |
-| Research Intelligence application | Dashboard theme inspected; CLI/config/docs surfaces remain product-specific and should share token/copy rules, not be visually homogenized. | P2 |
-| Portfolio backend | Backend-only Firebase function repository; no user-facing visual surface. Align README headings, voice and CTA language only. | P3 |
-| LinkedIn and X | Public destinations known; current posts/profile rendering not inspected. Do not bulk-edit or publish without review. | P2 |
-| Private state and resilience repositories | Private operational/documentation surfaces; visual audit not performed. Keep private state and sensitive data out of public brand assets. | P3 |
+| Portfolio React site | Theme/token work is represented in the repository and related pull requests. | Current production asset revision, complete route coverage, and rendered contrast/focus states. |
+| Possibility Explorer | A theme-alignment change was merged with Python CI and Security checks. | Current hosted revision and rendered keyboard/mobile/reflow behavior. |
+| Research Intelligence dashboard | A theme-alignment change was merged with automated checks. | Current hosted revision and rendered WCAG AA states. |
+| GitHub profile README | Positioning and four engineering focus areas are present; the runnable reference command is corrected in [PR #39](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/pull/39). | Social-preview image rendering, crop, contrast, and account-level bio/pin presentation. |
+| GitHub Pages publisher | Dashboard style and publishing-guidance changes in [PR #146](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/146) are merged. The cross-repository quality gate passed after the claim-provenance change. | Generated Pages output, current deployed revision, and visual review. |
+| Production AI, LLM API Resilience, Research Prerequisites, Hard Problems / Pólya | Technical documentation retains product-specific scope and evidence boundaries. | Visual consistency across every Markdown page has not been audited. |
+| GitHub Research Visibility | Static dashboard styling and authoring guidance changes are merged; publishing remains review-gated. | Deployed dashboard revision and rendered accessibility states. |
+| Research Intelligence application | Dashboard theme work has automated checks. | CLI/config/docs consistency and live rendering. |
+| Portfolio backend | Backend-only repository; no user-facing visual surface is asserted. | README copy and metadata review. |
+| LinkedIn and X | Destinations are linked from the profile. | Current profile fields and post rendering have not been inspected; no publishing is implied. |
+| Private state and resilience repositories | No private operational state is included in the public profile claims. | Private-surface visual review is outside this audit. |
 
 ## 7. Safe adoption plan
 
