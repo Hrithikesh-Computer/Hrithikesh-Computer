@@ -31,7 +31,7 @@ Correctness engineering—contracts, invariants, differential tests, and counter
 A set of bounded reference implementations for approval, execution-time authority checks, recovery, response delivery, and failure semantics.
 
 - **Proof:** [Four-pillar runnable reference](https://github.com/Hrithikesh-Computer/production-agentic-ai/tree/main/examples/four-pillar-reference) · [Deterministic tests](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/examples/four-pillar-reference/test_demo.py)
-- **Start:** `python four_pillar_demo.py --matrix` (after the replay-matrix change is reviewed and merged; until then use the three commands in the reference README).
+- **Start:** `python four_pillar_demo.py --matrix` — replays pending, approved, and revoked-after-approval outcomes. The [hosted replay check](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/51796987646) passed on Python 3.11, 3.12, 3.13, and 3.14.
 - **Boundary:** Synthetic in-memory action, deterministic fake provider, and local tracing. No live CRM, identity provider, or model integration.
 
 ### 02 · Provider boundaries and resilience
@@ -52,6 +52,7 @@ A workflow that turns configured public repository activity into source-linked e
 
 ## Supporting correctness work
 
+- [research-prerequisites](https://github.com/Hrithikesh-Computer/research-prerequisites) — a research-methodology reference for evidence appraisal, reproducibility, research design, and disciplined claims; a guide, not a certification or substitute for domain expertise.
 - [hard-problems-polya](https://github.com/Hrithikesh-Computer/hard-problems-polya) — a structured problem-solving workflow built around references, invariants, correctness arguments, tests, and independent re-solving.
 - [median-two-sorted-arrays-polya](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya) — contract-specific median and order-statistic variants with differential tests and explicit input semantics.
 
