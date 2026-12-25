@@ -34,14 +34,15 @@ The SVGs in `assets/` are editable vector masters. GitHub repository social-prev
 - `social-preview-profile.svg` → profile repository social preview.
 - `social-preview-agentic-authority.svg` → `production-agentic-ai` repository social preview.
 - `social-preview-evidence-governance.svg` → `github-research-visibility` repository social preview.
+- `social-preview-llm-provider-boundaries.svg` → `llm-api-resilience` repository social preview.
 
-Keep a 72px safe margin, no small text, no badges, and no claims beyond the linked evidence. Do not upload the LLM API Resilience card as part of this pass; that repository is intentionally out of scope.
+Keep a 72px safe margin, no small text, no badges, and no claims beyond the linked evidence. The LLM card describes the canonical contract and bounded transport; it does not imply live-provider validation or automatic retry.
 
 ## Manual account steps
 
-1. After reviewing and merging the profile README PR, open GitHub → profile → Edit profile; update the bio using the exact copy above.
+1. Open GitHub → profile → Edit profile; update the bio using the exact copy above.
 2. Pin repositories in the order listed above. GitHub pin changes are account-level settings and are not changed by repository commits.
-3. Export the three SVG masters to PNG (1200×630) and upload them in each relevant repository's Settings → General → Social preview. Keep the SVG masters committed for future edits.
+3. Export the four SVG masters to PNG (1200×630) and upload them in each relevant repository's Settings → General → Social preview. Keep the SVG masters committed for future edits.
 4. Review the profile README in both GitHub light and dark themes and at a narrow mobile width. Confirm that the header image scales without horizontal scrolling and all links resolve.
 5. Open each repository social preview in GitHub after upload; verify crop, text legibility, and contrast.
 
