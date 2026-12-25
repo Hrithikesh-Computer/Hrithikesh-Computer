@@ -31,7 +31,7 @@ The portfolio website consumes the public registry as read-only data. The static
 - [End-to-end operating guide](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/END_TO_END_USER_GUIDE.md)
 - [Ecosystem integration contract](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/ECOSYSTEM_INTEGRATION.md)
 - [Cross-repository quality gate](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/CROSS_REPOSITORY_QUALITY_GATE.md)
-- [Public portfolio registry consumer](https://github.com/Hrithikesh-Computer/my-portfolio-website/blob/main/src/services/publicProjectRegistry.js)
+- Public portfolio registry integration: described above; implementation source is not publicly linked.
 - [Live portfolio](https://my-portfolio-a9ec7.web.app/)
 
 ## Trade-offs and boundaries
