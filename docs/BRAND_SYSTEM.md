@@ -139,21 +139,23 @@ Avoid “Learn more” when a more specific destination is available. Never labe
 
 ## 6. Surface drift audit
 
-This matrix separates inspected evidence from items not yet inspected. Priority is the proposed remediation priority, not a measured severity score.
+This matrix records the limits of the current inspection. A merged source change or successful workflow does not prove a live deployment or rendered accessibility.
 
-| Surface | Observed drift / current evidence | Priority |
+| Surface | Verified status | Still unverified |
 |---|---|---|
-| Portfolio React site | Initial audit found hard-coded palette values and inconsistent card/control radii. Semantic tokens and legacy aliases are now proposed in the merged portfolio theme PR; preview deployment passed, merge pending. | P1 |
-| Possibility Explorer | Initial audit found a separate blue-grey accent, gradient, dark sidebar, and pill controls. Canonical light surfaces, blue accent, 10px controls and 16px cards were merged in the merged application PR; Python CI and Security passed. | P1 |
-| Research Intelligence dashboard | Initial audit found a separate blue accent, 9px geometry and amber focus. Canonical tokens, typography, focus and geometry were merged in the merged dashboard PR; tests, dependency audit and security scan passed. | P1 |
-| GitHub profile README | Positioning and four pillars already align with canonical verbal identity. README uses its own Markdown hierarchy and social-preview asset; image typography/colors need visual inspection before declaring aligned. | P2 |
-| GitHub Pages publisher | Static dashboard styles are now inspected and aligned in [PR #146](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/146). Private Research Intelligence and operational state remain excluded from the public registry. The private-repository destination was corrected in merged [PR #28](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/pull/28); the cross-repository gate is being rerun. Generated Pages output still needs visual review. | P2 |
-| Production AI, LLM API Resilience, Research Prerequisites, Hard Problems / Pólya | Technical docs have distinct product scopes and evidence-first language. Visual theme and page-level typography not inspected across all Markdown/docs. Preserve technical diagrams and code formatting. | P2 |
-| GitHub Research Visibility | Static dashboard uses the canonical token palette and typography; deep navigation remains an intentional dark-surface variant. Content authoring guidance and generated media colors are aligned in PR #146. Approval and publishing boundaries remain unchanged. | P2 |
-| Research Intelligence application | Dashboard theme inspected; CLI/config/docs surfaces remain product-specific and should share token/copy rules, not be visually homogenized. | P2 |
-| Portfolio backend | Backend-only Firebase function repository; no user-facing visual surface. Align README headings, voice and CTA language only. | P3 |
-| LinkedIn and X | Public destinations known; current posts/profile rendering not inspected. Do not bulk-edit or publish without review. | P2 |
-| Private state and resilience repositories | Private operational/documentation surfaces; visual audit not performed. Keep private state and sensitive data out of public brand assets. | P3 |
+| Portfolio React site | The connected browser rendered the portfolio title, hero, selected work, and footer. The footer links back to GitHub, LinkedIn, and X. public/index.html declares the Firebase canonical URL, author, Open Graph/Twitter metadata, and logo.jpg social image; src/data/portfolioData.js contains the same social/profile destinations. | Browser rendering was observed, but HTTP status, deployed Git commit parity, OG image fetch/crop, route coverage, and rendered contrast/focus states are unverified. The visible hero/footer copy remains the older wording; portfolio PR #22 is closed unmerged and is not deployed evidence. |
+| Possibility Explorer | Repository README documents provider choices, authentication boundaries, quotas, and account-side setup; supplied hosted URL: https://possibility-explorer.streamlit.app/. | Live response, deployed commit parity, and rendered keyboard/mobile/reflow behavior are unverified. |
+| Research Intelligence dashboard | dashboard/app.py contains the shared semantic palette, typography, focus treatment, mobile layout, and reduced-motion rules; repository README links https://research-intelligence-lab.streamlit.app/. | Live response, deployed commit parity, and rendered WCAG AA states are unverified. |
+| Agentic AI Control Centre | Supplied hosted URL: https://agentic-ai-simulator.streamlit.app/. The accessible repository showcase describes a separate browser-only synthetic CRM simulator. | The Streamlit URL has not been mapped to a specific source entry point or release; no code-to-site parity claim is made. |
+| LLM Provider Resilience Lab | Supplied hosted URL: https://llm-provider-resilience-lab.streamlit.app/. The repository README describes offline adapters and fake-transport evaluation. | The Streamlit URL has not been mapped to a specific source entry point or release; live-provider behavior is not established. |
+| GitHub profile README | The connected browser rendered the four-pillar profile and a portfolio link; PR #39 contains the corrected runnable command and current replay reference, with CI and Security passing. | Browser-rendered profile content and the GitHub API README response differ. Account-level Bio, Website, and social-profile fields were blank in the profile editor snapshot; social-preview rendering/crop/contrast remain unverified. |
+| GitHub Pages publisher | Dashboard style and publishing-guidance changes in [PR #146](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/146) are merged. The profile page links the project path https://hrithikesh-computer.github.io/github-research-visibility/. | The root URL and project path resisted live retrieval; generated Pages output, deployed revision, and visual review remain unverified. |
+| Production AI, LLM API Resilience, Research Prerequisites, Hard Problems / Pólya | Technical documentation retains product-specific scope and evidence boundaries. | Visual consistency across every Markdown page has not been audited. |
+| GitHub Research Visibility | Static dashboard styling and authoring guidance changes are merged; publishing remains review-gated. | Deployed dashboard revision and rendered accessibility states. |
+| Research Intelligence application | Dashboard theme work has automated checks. | CLI/config/docs consistency and live rendering. |
+| Portfolio backend | Backend-only repository; no user-facing visual surface is asserted. | README copy and metadata review. |
+| LinkedIn and X | Destinations are linked from the profile. | Current profile fields and post rendering have not been inspected; no publishing is implied. |
+| Private state and resilience repositories | No private operational state is included in the public profile claims. | Private-surface visual review is outside this audit. |
 
 ## 7. Safe adoption plan
 
@@ -208,10 +210,39 @@ The canonical specification and token source were merged in [PR #29](https://git
 - Production AI documentation — merged.
 - LLM API Resilience documentation — merged.
 
-**Open follow-up PRs:**
-- Portfolio hero tokens and CI drift guard (follow-up under review).
-- [GitHub Pages dashboard, editorial voice, media palette and CI drift guard](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/146).
+**Open follow-up work (checked 2026-12-25):**
+- Firebase Hosting workflow modernization remains open in [PR #24](https://github.com/Hrithikesh-Computer/my-portfolio-website/pull/24). It pins Node-24-compatible GitHub Actions while retaining the Node 22 application runtime; preview run [#43](https://github.com/Hrithikesh-Computer/my-portfolio-website/actions/runs/51795655340) failed. The job log was unavailable from the connected GitHub API, so the failure cause is not asserted. No live deployment is established.
+- The [GitHub Pages dashboard, editorial voice, media palette and CI drift guard](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/146) change merged on 2026-12-25. Generated Pages output still needs visual review.
+- Research Intelligence code-ownership PR [#85](https://github.com/Hrithikesh-Computer/research-intelligence/pull/85) remains open. Its latest dependency-audit, Python-security, and test runs failed; readable job logs were unavailable, so the cause and fix are unverified.
+- Profile PR [#39](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/pull/39) has passing CI and Security checks. Agentic AI PR [#59](https://github.com/Hrithikesh-Computer/production-agentic-ai/pull/59) has passing replay and Security checks, with CI still running at the latest retrieval. LLM Resilience PR [#30](https://github.com/Hrithikesh-Computer/llm-api-resilience/pull/30) has a passing Security check.
 
 Merged code and successful CI do not by themselves mean that Firebase Hosting or GitHub Pages has been deployed to production. Review the generated Pages output and complete rendered WCAG AA checks before treating the visual pass as finished.
 
 The remaining account-level work (GitHub bio/pins/repository metadata, LinkedIn and X profile fields, and production deployment) requires account permissions or an explicit external publishing step not available through the current GitHub connection.
+
+
+## 9. Post-launch link and release verification snapshot
+
+Checked 2026-12-25 using the connected GitHub repository API, available browser tabs, and live URL retrieval. This is a source/evidence snapshot, not a claim that every destination is live.
+
+| Surface | Source evidence | Live status |
+|---|---|---|
+| Portfolio | Browser tab rendered the site title and page content. Firebase Console showed current Hosting release hash 84ea95 at 25/12/2026 17:39; source index.html declares canonical URL, author, OG/Twitter metadata, favicon, and OG image. | HTTP status and mapping from release hash 84ea95 to a Git commit are unknown. Firebase Console lists custom domain ritikesh-portfolio.com as Needs setup; DNS verification/configuration is an external approval gate. |
+| Research Intelligence | research-intelligence/README.md links the Streamlit workspace; dashboard/app.py contains semantic theme tokens and responsive/focus/reduced-motion rules. | Streamlit URL could not be retrieved; HTTP status and deployed commit are unknown. |
+| Agentic AI Control Centre | URL was supplied in the audit request. Repository docs/SHOWCASE.md documents local deterministic demos and a browser-only synthetic simulator. | No verified mapping from the supplied Streamlit URL to the repository entry point or commit. |
+| LLM Provider Resilience Lab | URL was supplied in the audit request. Repository README documents offline fake-transport tests and explicitly excludes live provider verification. | No verified mapping from the supplied Streamlit URL to the repository entry point or commit. |
+| Possibility Explorer | Repository README documents provider quota/auth boundaries; URL was supplied in the audit request. | Streamlit URL could not be retrieved; HTTP status and deployed commit are unknown. |
+| GitHub Pages | Profile page links the project path under github-research-visibility; PR #146 is merged. | Both root and project URL retrieval attempts were inaccessible; no HTTP status or deployment parity established. |
+| GitHub profile | Public profile page was readable and rendered the expanded four-pillar profile. | Readable. Account-level bio/pin fields and social-preview rendering remain separate checks. |
+
+The live reader could not retrieve the Firebase or Streamlit URLs, while the connected browser did render the portfolio and showed Streamlit app-management shells rather than app content. No HTTP status or redirect chain was obtained; reader inaccessibility is not a 404 determination. No URL has been called broken solely on that basis.
+
+### Next experiment backlog
+
+1. Retrieve each hosted page in a normal browser session; record final URL, HTTP response, title, canonical URL, OG image response, and visible build/revision identifier where available.
+2. Compare each hosted page against its exact source commit; capture desktop/mobile screenshots and verify keyboard focus, 200% zoom, reduced motion, and contrast in rendered states.
+3. For Streamlit apps, test cold-start behavior and provider-specific rate-limit/error states using non-sensitive test data; do not publish performance or uptime metrics without repeated measurements.
+4. For Firebase, inspect the failed preview run logs in GitHub Actions and rerun only after the root cause is understood. Do not deploy or change Firebase secrets from this documentation pass.
+5. Reconcile main with open PRs #39, #59, and #30 after human review; do not treat staged PR changes as default-branch changes.
+6. Cut releases only after source changes are merged, version policy is confirmed, changelogs are diff-grounded, and release tooling is available. The current GitHub connector exposes no create-release or create-tag action.
+7. Prune only branches proven merged, closed, and no longer needed, after explicit confirmation; do not delete branches during this pass.
