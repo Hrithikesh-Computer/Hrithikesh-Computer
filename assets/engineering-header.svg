@@ -2,30 +2,30 @@
   <title id="title">Production AI Systems Engineer</title>
   <desc id="desc">A minimal architecture motif showing model output as advisory and an execution path governed by policy, approval, and audit.</desc>
   <rect width="1200" height="300" rx="24" fill="#111A2E"/>
-  <path d="M0 248H1200" stroke="#3157D5" stroke-width="2" opacity=".75"/>
+  <path d="M0 248H1200" stroke="#B9F3DD" stroke-width="2" opacity=".75"/>
   <circle cx="1070" cy="74" r="112" fill="#3157D5" opacity=".12"/>
   <circle cx="1120" cy="210" r="66" fill="#B9F3DD" opacity=".08"/>
   <text x="64" y="64" fill="#B9F3DD" font-family="Manrope,system-ui,sans-serif" font-size="15" font-weight="700" letter-spacing="3">RITIKESH NIMJE  /  ENGINEERING</text>
   <text x="64" y="126" fill="#F7F9FC" font-family="Manrope,system-ui,sans-serif" font-size="38" font-weight="800">Production AI Systems Engineer</text>
   <text x="66" y="164" fill="#C3CDE0" font-family="DM Sans,system-ui,sans-serif" font-size="19">Authority before execution. Bounded failure. Evidence you can inspect.</text>
   <g font-family="DM Sans,system-ui,sans-serif" font-size="13" font-weight="700">
-    <rect x="64" y="204" width="158" height="34" rx="8" fill="#1C2A47" stroke="#3157D5"/>
+    <rect x="64" y="204" width="158" height="34" rx="8" fill="#1C2A47" stroke="#B9F3DD"/>
     <text x="143" y="226" text-anchor="middle" fill="#F7F9FC">MODEL → ADVISORY</text>
     <path d="M236 221H275" stroke="#B9F3DD" stroke-width="2"/>
     <path d="M269 215L276 221L269 227" fill="none" stroke="#B9F3DD" stroke-width="2"/>
-    <rect x="288" y="204" width="116" height="34" rx="8" fill="#1C2A47" stroke="#3157D5"/>
+    <rect x="288" y="204" width="116" height="34" rx="8" fill="#1C2A47" stroke="#B9F3DD"/>
     <text x="346" y="226" text-anchor="middle" fill="#F7F9FC">REQUEST</text>
     <path d="M410 221H437" stroke="#B9F3DD" stroke-width="2"/>
     <path d="M431 215L438 221L431 227" fill="none" stroke="#B9F3DD" stroke-width="2"/>
-    <rect x="450" y="204" width="106" height="34" rx="8" fill="#1C2A47" stroke="#3157D5"/>
+    <rect x="450" y="204" width="106" height="34" rx="8" fill="#1C2A47" stroke="#B9F3DD"/>
     <text x="503" y="226" text-anchor="middle" fill="#F7F9FC">POLICY</text>
     <path d="M562 221H589" stroke="#B9F3DD" stroke-width="2"/>
     <path d="M583 215L590 221L583 227" fill="none" stroke="#B9F3DD" stroke-width="2"/>
-    <rect x="602" y="204" width="116" height="34" rx="8" fill="#1C2A47" stroke="#3157D5"/>
+    <rect x="602" y="204" width="116" height="34" rx="8" fill="#1C2A47" stroke="#B9F3DD"/>
     <text x="660" y="226" text-anchor="middle" fill="#F7F9FC">APPROVAL</text>
     <path d="M724 221H751" stroke="#B9F3DD" stroke-width="2"/>
     <path d="M745 215L752 221L745 227" fill="none" stroke="#B9F3DD" stroke-width="2"/>
-    <rect x="764" y="204" width="126" height="34" rx="8" fill="#1C2A47" stroke="#3157D5"/>
+    <rect x="764" y="204" width="126" height="34" rx="8" fill="#1C2A47" stroke="#B9F3DD"/>
     <text x="827" y="226" text-anchor="middle" fill="#F7F9FC">EXECUTION</text>
     <path d="M896 221H923" stroke="#B9F3DD" stroke-width="2"/>
     <path d="M917 215L924 221L917 227" fill="none" stroke="#B9F3DD" stroke-width="2"/>
