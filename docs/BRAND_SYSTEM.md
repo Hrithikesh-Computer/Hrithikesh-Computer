@@ -205,12 +205,12 @@ The canonical specification and token source were merged in [PR #29](https://git
 - [Hard Problems / Pólya documentation](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/39).
 - [Median study documentation](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/pull/11).
 - Portfolio backend documentation — merged.
+- Production AI documentation — merged.
+- LLM API Resilience documentation — merged.
 
 **Open follow-up PRs:**
 - Portfolio hero tokens and CI drift guard (follow-up under review).
 - [GitHub Pages dashboard, editorial voice, media palette and CI drift guard](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/146).
-- [Production AI documentation](https://github.com/Hrithikesh-Computer/production-agentic-ai/pull/52).
-- [LLM API Resilience documentation](https://github.com/Hrithikesh-Computer/llm-api-resilience/pull/24).
 
 Merged code and successful CI do not by themselves mean that Firebase Hosting or GitHub Pages has been deployed to production. Review the generated Pages output and complete rendered WCAG AA checks before treating the visual pass as finished.
 
