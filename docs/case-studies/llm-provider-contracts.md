@@ -38,3 +38,8 @@ The abstraction deliberately exposes capability limits rather than pretending ev
 ## What would validate the next stage
 
 The next validation step is a repeatable compatibility matrix across supported providers and models, including contract tests against real provider endpoints, timeout and cancellation behavior, rate-limit handling, cost and latency measurement, and tracing of request outcomes. Results should be reported with the exact provider, model, date, environment, and sample size.
+
+
+## Implementation and verification note
+
+[Provider resilience field note](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/docs/provider-resilience-field-note-20261225/docs/engineering-notes/provider-resilience-field-note.md). The note is tied to inspected source and test fixtures; it distinguishes local evidence from deployment and live-provider validation.

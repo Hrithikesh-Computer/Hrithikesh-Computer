@@ -75,3 +75,8 @@ I work as a GenAI Developer at 9NEXUS. Previously, I worked on backend and integ
 ---
 
 **Working standard:** explicit contracts over implicit assumptions; failure analysis over happy-path demos; evidence over unsupported claims.
+
+
+## Verified technical note
+
+See [TECHNICAL_WRITING_INDEX.md](docs/TECHNICAL_WRITING_INDEX.md) for the inspected architecture, replay/test anchors, failure boundaries, and open measurements.

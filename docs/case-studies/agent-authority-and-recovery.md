@@ -39,3 +39,8 @@ The implementation favors explicit policy checks and a small, inspectable local 
 ## What would validate the next stage
 
 A representative non-production integration would need authenticated identity, a real authorization source, an actual CRM sandbox, durable audit storage, concurrency testing across workers, and operational telemetry. Those integrations are future validation work, not current claims.
+
+
+## Implementation and verification note
+
+[Implementation deep dive](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/docs/authority-reference-deep-dive-20261225/docs/engineering-notes/authority-reference-deep-dive.md). The note is tied to inspected source and test fixtures; it distinguishes local evidence from deployment and live-provider validation.
