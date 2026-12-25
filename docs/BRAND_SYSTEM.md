@@ -135,6 +135,7 @@ Avoid “Learn more” when a more specific destination is available. Never labe
 - Do not remove browser focus without an equivalent replacement.
 - Inputs have persistent labels; errors are associated with their fields and described in text.
 - Respect zoom/reflow and reduced-motion preferences.
+- Use the mint soft accent for focus indicators on deep/dark surfaces; the blue accent is reserved for light surfaces where it meets the 3:1 non-text contrast requirement.
 - Verify contrast on the final component state, not from palette values alone.
 
 ## 6. Surface drift audit
