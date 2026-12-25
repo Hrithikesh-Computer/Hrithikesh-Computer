@@ -14,7 +14,7 @@ These derivative outlines are based only on projects in the canonical public pro
 
 **Boundary:** This is a local reference and test contract, not a live CRM or identity-provider integration.
 
-**Canonical proof:** [Authority deep dive](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/docs/authority-reference-deep-dive-20261225/docs/engineering-notes/authority-reference-deep-dive.md) · [Replay tests](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/examples/four-pillar-reference/test_demo.py).
+**Canonical proof:** [Authority deep dive](https://github.com/Hrithikesh-Computer/production-agentic-ai/pull/64) · [Replay tests](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/examples/four-pillar-reference/test_demo.py).
 
 ## Blog draft: why a timeout is not a retry signal
 
