@@ -1,6 +1,6 @@
 # Technical distribution drafts — review only
 
-These are derivative outlines of repository evidence, not publish-ready claims. Keep them unpublished until an author reviews the exact source revision, evidence links, and platform-specific wording.
+These derivative outlines are based only on projects in the canonical public project registry. They are not publish-ready claims. Keep them unpublished until an author reviews the exact source revision, evidence links, and platform-specific wording.
 
 ## LinkedIn draft: approval is not authority
 
@@ -14,7 +14,7 @@ These are derivative outlines of repository evidence, not publish-ready claims. 
 
 **Boundary:** This is a local reference and test contract, not a live CRM or identity-provider integration.
 
-**Canonical proof:** [Authority deep dive](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/engineering-notes/authority-reference-deep-dive.md) · [Replay tests](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/examples/four-pillar-reference/test_demo.py).
+**Canonical proof:** [Authority deep dive](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/docs/authority-reference-deep-dive-20261225/docs/engineering-notes/authority-reference-deep-dive.md) · [Replay tests](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/examples/four-pillar-reference/test_demo.py).
 
 ## Blog draft: why a timeout is not a retry signal
 
@@ -30,19 +30,19 @@ These are derivative outlines of repository evidence, not publish-ready claims. 
 
 **Canonical proof:** [Provider resilience field note](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/docs/engineering-notes/provider-resilience-field-note.md).
 
-## Blog draft: evidence lineage is not scientific truth
+## Blog draft: evidence is not approval
 
-**Opening:** Two records pointing to the same DOI are linked records—not two independent confirmations.
+**Opening:** A source-linked engineering record is not automatically a public claim.
 
 **Evidence-backed points:**
-- Work identity is derived from DOI or canonicalized URL, not title similarity.
-- Topic matches preserve method/version and source metadata.
-- Retention defaults to preview; destructive rewrite requires `apply=True`.
-- Invalid timestamps are retained and counted.
+- The pipeline distinguishes observed, verified, author-confirmed, inferred, and unknown evidence.
+- Portfolio and content generators produce drafts, not publication authority.
+- Approval is bound to an exact asset revision and evidence set.
+- Stale revisions and evidence mismatches fail closed.
 
-**Boundary:** The deterministic index does not infer source independence, scientific quality, or truth.
+**Boundary:** The system does not approve its own output, publish, or schedule social content automatically.
 
-**Canonical proof:** [Provenance and retention note](https://github.com/Hrithikesh-Computer/research-intelligence/blob/main/docs/engineering-notes/evidence-provenance-and-retention.md).
+**Canonical proof:** [Evidence-governed pipeline note](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/docs/evidence-governed-pipeline-deep-dive-20261225/docs/engineering-notes/evidence-governed-pipeline.md) · [Human approval runbook](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/runbooks/human-approval.md).
 
 ## Publication checklist
 
