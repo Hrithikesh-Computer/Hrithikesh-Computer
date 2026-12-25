@@ -199,8 +199,8 @@ The canonical specification and token source were merged in [PR #29](https://git
 
 **Merged theme-alignment PRs:**
 - React portfolio base theme (merged).
-- [Possibility Explorer](https://github.com/Hrithikesh-Computer/possibility-explorer/pull/12).
-- [Research Intelligence dashboard](https://github.com/Hrithikesh-Computer/research-intelligence/pull/84).
+- Possibility Explorer (merged).
+- Research Intelligence dashboard (merged).
 - [Research Prerequisites documentation](https://github.com/Hrithikesh-Computer/research-prerequisites/pull/8).
 - [Hard Problems / Pólya documentation](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/39).
 - [Median study documentation](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/pull/11).
