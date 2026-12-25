@@ -7,7 +7,7 @@ This file keeps the suggested LinkedIn and X copy aligned with the GitHub profil
 
 ## Shared positioning
 
-**GenAI Developer | Agentic AI Systems | LLM Infrastructure | Systems Reliability**
+**Production AI Systems Engineer | Agentic Systems · LLM Infrastructure · Reliability & Governance**
 
 Professional work: enterprise GenAI capabilities and agentic workflows at 9NEXUS; earlier backend and integration engineering at Zinnia.
 
@@ -17,7 +17,7 @@ Public work: independent, bounded research and reference implementations. They a
 
 ### Headline
 
-`GenAI Developer | Enterprise Agentic AI Systems | LangGraph, RAG & LLM Infrastructure | Observability & Reliability`
+`Production AI Systems Engineer | Agentic Systems · LLM Infrastructure · Reliability & Governance`
 
 ### About
 
@@ -43,7 +43,7 @@ Use the employer's approved public title and dates in Experience. Do not add cus
 
 ### Bio
 
-`GenAI Developer building enterprise agentic AI. Researching LLM infrastructure, observability, reliability & correctness. Public experiments ↓`
+`Production AI Systems Engineer. Building reliable, observable and controllable AI systems. Agent authority, provider resilience & evidence-led engineering ↓`
 
 ### Suggested pinned post
 

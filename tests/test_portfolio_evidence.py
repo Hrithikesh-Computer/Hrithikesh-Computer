@@ -54,6 +54,20 @@ class SourceLedgerTests(unittest.TestCase):
 
 
 class FetchRetryTests(unittest.TestCase):
+    def test_fetch_authenticates_github_api_requests_when_token_is_available(self) -> None:
+        with (
+            patch.dict("os.environ", {"GITHUB_TOKEN": "test-token"}),
+            patch(
+                "scripts.update_portfolio_evidence.urlopen",
+                return_value=io.BytesIO(b"{}"),
+            ) as urlopen,
+        ):
+            update_portfolio_evidence.fetch("https://api.github.com/repos/example")
+
+        request = urlopen.call_args.args[0]
+        self.assertEqual(request.get_header("Authorization"), "Bearer test-token")
+        self.assertEqual(request.get_header("Accept"), "application/vnd.github+json")
+
     def test_fetch_retries_transient_503_responses_before_succeeding(self) -> None:
         failures = [
             HTTPError(

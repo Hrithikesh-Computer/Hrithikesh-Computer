@@ -9,8 +9,8 @@ Use the same order in the profile README, GitHub pins, portfolio website, and re
 1. `production-agentic-ai` — agent authority, recovery, and reliability engineering.
 2. `github-research-visibility` — evidence-led engineering intelligence and human-reviewed publishing.
 3. `llm-api-resilience` — provider-independent LLM API boundary proof of concept.
-4. `median-two-sorted-arrays-polya` — algorithm contracts and differential validation.
-5. `hard-problems-polya` — structured problem-solving methodology.
+4. `hard-problems-polya` — structured problem-solving methodology.
+5. `median-two-sorted-arrays-polya` — algorithm contracts and differential validation.
 
 The `Hrithikesh-Computer` profile repository is the landing page rather than one of the five featured project pins. Keep private prototypes and private operational state out of the public showcase.
 
@@ -45,7 +45,7 @@ https://www.linkedin.com/in/nimje-ritikesh/
 
 Suggested account bio:
 
-`GenAI Developer | Agentic AI Systems | LLM Infrastructure | Systems Reliability`
+`Production AI Systems Engineer | Agent authority, provider resilience & evidence-governed automation`
 
 Portfolio website:
 
