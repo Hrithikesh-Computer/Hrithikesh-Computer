@@ -143,11 +143,13 @@ This matrix records the limits of the current inspection. A merged source change
 
 | Surface | Verified status | Still unverified |
 |---|---|---|
-| Portfolio React site | Theme/token work is represented in the repository and related pull requests. | Current production asset revision, complete route coverage, and rendered contrast/focus states. |
-| Possibility Explorer | A theme-alignment change was merged with Python CI and Security checks. | Current hosted revision and rendered keyboard/mobile/reflow behavior. |
-| Research Intelligence dashboard | A theme-alignment change was merged with automated checks. | Current hosted revision and rendered WCAG AA states. |
+| Portfolio React site | public/index.html declares the Firebase canonical URL, author, Open Graph/Twitter metadata, and logo.jpg social image; src/data/portfolioData.js links back to GitHub, LinkedIn, and X. The source README also links the public GitHub profile and portfolio. | Live Firebase response, deployed commit parity, image fetch/crop, route coverage, and rendered contrast/focus states are unverified. |
+| Possibility Explorer | Repository README documents provider choices, authentication boundaries, quotas, and account-side setup; supplied hosted URL: https://possibility-explorer.streamlit.app/. | Live response, deployed commit parity, and rendered keyboard/mobile/reflow behavior are unverified. |
+| Research Intelligence dashboard | dashboard/app.py contains the shared semantic palette, typography, focus treatment, mobile layout, and reduced-motion rules; repository README links https://research-intelligence-lab.streamlit.app/. | Live response, deployed commit parity, and rendered WCAG AA states are unverified. |
+| Agentic AI Control Centre | Supplied hosted URL: https://agentic-ai-simulator.streamlit.app/. The accessible repository showcase describes a separate browser-only synthetic CRM simulator. | The Streamlit URL has not been mapped to a specific source entry point or release; no code-to-site parity claim is made. |
+| LLM Provider Resilience Lab | Supplied hosted URL: https://llm-provider-resilience-lab.streamlit.app/. The repository README describes offline adapters and fake-transport evaluation. | The Streamlit URL has not been mapped to a specific source entry point or release; live-provider behavior is not established. |
 | GitHub profile README | Positioning and four engineering focus areas are present; the runnable reference command is corrected in [PR #39](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/pull/39). | Social-preview image rendering, crop, contrast, and account-level bio/pin presentation. |
-| GitHub Pages publisher | Dashboard style and publishing-guidance changes in [PR #146](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/146) are merged. The cross-repository quality gate passed after the claim-provenance change. | Generated Pages output, current deployed revision, and visual review. |
+| GitHub Pages publisher | Dashboard style and publishing-guidance changes in [PR #146](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/146) are merged. The profile page links the project path https://hrithikesh-computer.github.io/github-research-visibility/. | The root URL https://hrithikesh-computer.github.io/ and project path both resisted live retrieval; generated Pages output, deployed revision, and visual review remain unverified. |
 | Production AI, LLM API Resilience, Research Prerequisites, Hard Problems / Pólya | Technical documentation retains product-specific scope and evidence boundaries. | Visual consistency across every Markdown page has not been audited. |
 | GitHub Research Visibility | Static dashboard styling and authoring guidance changes are merged; publishing remains review-gated. | Deployed dashboard revision and rendered accessibility states. |
 | Research Intelligence application | Dashboard theme work has automated checks. | CLI/config/docs consistency and live rendering. |
@@ -209,9 +211,38 @@ The canonical specification and token source were merged in [PR #29](https://git
 - LLM API Resilience documentation — merged.
 
 **Open follow-up work (checked 2026-12-25):**
-- Firebase Hosting workflow modernization is under review in [PR #24](https://github.com/Hrithikesh-Computer/my-portfolio-website/pull/24). It pins Node-24-compatible GitHub Actions while retaining the Node 22 application runtime; it does not establish a live deployment.
+- Firebase Hosting workflow modernization remains open in [PR #24](https://github.com/Hrithikesh-Computer/my-portfolio-website/pull/24). It pins Node-24-compatible GitHub Actions while retaining the Node 22 application runtime; preview run [#43](https://github.com/Hrithikesh-Computer/my-portfolio-website/actions/runs/51795655340) failed. The job log was unavailable from the connected GitHub API, so the failure cause is not asserted. No live deployment is established.
 - The [GitHub Pages dashboard, editorial voice, media palette and CI drift guard](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/146) change merged on 2026-12-25. Generated Pages output still needs visual review.
+- Research Intelligence code-ownership PR [#85](https://github.com/Hrithikesh-Computer/research-intelligence/pull/85) remains open. Its latest dependency-audit, Python-security, and test runs failed; readable job logs were unavailable, so the cause and fix are unverified.
+- Profile PR [#39](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/pull/39) has passing CI and Security checks. Agentic AI PR [#59](https://github.com/Hrithikesh-Computer/production-agentic-ai/pull/59) has passing replay and Security checks, with CI still running at the latest retrieval. LLM Resilience PR [#30](https://github.com/Hrithikesh-Computer/llm-api-resilience/pull/30) has a passing Security check.
 
 Merged code and successful CI do not by themselves mean that Firebase Hosting or GitHub Pages has been deployed to production. Review the generated Pages output and complete rendered WCAG AA checks before treating the visual pass as finished.
 
 The remaining account-level work (GitHub bio/pins/repository metadata, LinkedIn and X profile fields, and production deployment) requires account permissions or an explicit external publishing step not available through the current GitHub connection.
+
+
+## 9. Post-launch link and release verification snapshot
+
+Checked 2026-12-25 using the connected GitHub repository API, available browser tabs, and live URL retrieval. This is a source/evidence snapshot, not a claim that every destination is live.
+
+| Surface | Source evidence | Live status |
+|---|---|---|
+| Portfolio | my-portfolio-website/public/index.html declares canonical URL, author, OG/Twitter titles/descriptions, favicon, and OG image; src/data/portfolioData.js links GitHub, LinkedIn, X, and the canonical portfolio. | Firebase URL could not be retrieved by the available live reader; HTTP status and deployed commit are unknown. |
+| Research Intelligence | research-intelligence/README.md links the Streamlit workspace; dashboard/app.py contains semantic theme tokens and responsive/focus/reduced-motion rules. | Streamlit URL could not be retrieved; HTTP status and deployed commit are unknown. |
+| Agentic AI Control Centre | URL was supplied in the audit request. Repository docs/SHOWCASE.md documents local deterministic demos and a browser-only synthetic simulator. | No verified mapping from the supplied Streamlit URL to the repository entry point or commit. |
+| LLM Provider Resilience Lab | URL was supplied in the audit request. Repository README documents offline fake-transport tests and explicitly excludes live provider verification. | No verified mapping from the supplied Streamlit URL to the repository entry point or commit. |
+| Possibility Explorer | Repository README documents provider quota/auth boundaries; URL was supplied in the audit request. | Streamlit URL could not be retrieved; HTTP status and deployed commit are unknown. |
+| GitHub Pages | Profile page links the project path under github-research-visibility; PR #146 is merged. | Both root and project URL retrieval attempts were inaccessible; no HTTP status or deployment parity established. |
+| GitHub profile | Public profile page was readable and rendered the expanded four-pillar profile. | Readable. Account-level bio/pin fields and social-preview rendering remain separate checks. |
+
+The live reader reported the Firebase and Streamlit URLs as inaccessible to that reader. This is not a 404 determination. No link has been called broken solely on that basis.
+
+### Next experiment backlog
+
+1. Retrieve each hosted page in a normal browser session; record final URL, HTTP response, title, canonical URL, OG image response, and visible build/revision identifier where available.
+2. Compare each hosted page against its exact source commit; capture desktop/mobile screenshots and verify keyboard focus, 200% zoom, reduced motion, and contrast in rendered states.
+3. For Streamlit apps, test cold-start behavior and provider-specific rate-limit/error states using non-sensitive test data; do not publish performance or uptime metrics without repeated measurements.
+4. For Firebase, inspect the failed preview run logs in GitHub Actions and rerun only after the root cause is understood. Do not deploy or change Firebase secrets from this documentation pass.
+5. Reconcile main with open PRs #39, #59, and #30 after human review; do not treat staged PR changes as default-branch changes.
+6. Cut releases only after source changes are merged, version policy is confirmed, changelogs are diff-grounded, and release tooling is available. The current GitHub connector exposes no create-release or create-tag action.
+7. Prune only branches proven merged, closed, and no longer needed, after explicit confirmation; do not delete branches during this pass.
