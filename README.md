@@ -29,12 +29,12 @@ Correctness engineering—contracts, invariants, differential testing, and proof
 
 | Application | What to try | Important boundary |
 |---|---|---|
-| [**Possibility Explorer**](https://possibility-explorer.streamlit.app/) | Map a decision into distinct paths, trade-offs, assumptions, and questions worth testing. | A structured thinking aid—not an exhaustive search, fact-checker, or decision-maker. |
+| [**Possibility Explorer**](https://possibility-explorer.streamlit.app/) | Map a decision into distinct paths, trade-offs, assumptions, and questions worth testing. | Sign-in required. A structured thinking aid—not an exhaustive search, fact-checker, or decision-maker. |
 | [**LLM Provider Resilience Lab**](https://llm-provider-resilience-lab.streamlit.app/) | Send one live request through the Groq adapter or run deterministic offline timeout, HTTP 503, and recovery scenarios. | A single live response is not a provider reliability benchmark. Offline scenarios do not call a provider. |
 | [**Research Intelligence Workspace**](https://research-intelligence-lab.streamlit.app/) | Explore a selected collection through explainable lexical search, topic signals, provenance, and quality diagnostics. | Findings are limited to the selected dataset; sparse coverage does not prove novelty. The hosted URL currently needs its Streamlit public-access setting or deployment restored; see the [deployment recovery guide](https://github.com/Hrithikesh-Computer/research-intelligence#streamlit-community-cloud-deployment). |
 | [**Agentic AI Authority Simulator**](https://agentic-ai-simulator.streamlit.app/) | Walk through proposal, independent review, execution-time authority checks, and conditional writes. | Browser-only synthetic CRM data; no live CRM, identity provider, database, or LLM connection. |
 
-**Suggested path:** start with Possibility Explorer for decision framing, use the LLM lab to inspect provider boundaries, then explore Research Intelligence and the agent-authority simulator for evidence and control patterns.
+**Suggested path:** start with the LLM lab for a public offline simulation. After signing in, use Possibility Explorer for decision framing, then explore the Research Intelligence workspace and agent-authority simulator for evidence and control patterns.
 
 Deployment notes: [Streamlit Community Cloud deployment guide](docs/STREAMLIT_DEPLOYMENT.md).
 
