@@ -30,4 +30,6 @@ jobs:
       - name: Compile Python sources
         run: python -m compileall -q scripts tests
       - name: Validate portfolio evidence snapshot generator
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/update_portfolio_evidence.py
