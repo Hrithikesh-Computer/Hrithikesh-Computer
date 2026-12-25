@@ -80,6 +80,14 @@ A local integration exercise composes the provider adapter, synthetic authority 
 
 **Evidence boundary:** the provider is a deterministic fake; the mutation is in-memory; telemetry uses a recording tracer. No live model, CRM, identity provider, OTLP collector, or production system is contacted. The integration demonstrates local composability, not a deployed platform.
 
+## Detailed case studies
+
+These case studies are written from repository evidence and preserve the distinction between local demonstrations, proof-of-concept work, and production validation.
+
+- [Agent authority and recovery](case-studies/agent-authority-and-recovery.md) — execution-time authority checks, approval boundaries, stale state, and recovery.
+- [LLM provider contracts](case-studies/llm-provider-contracts.md) — canonical interfaces, capability policy, bounded transport, and offline verification.
+- [Research intelligence and evidence](case-studies/research-intelligence-and-evidence.md) — source-linked engineering knowledge, public registry, review gates, and human-controlled publication.
+
 ## How to evaluate this portfolio
 
 1. Start with the linked showcase or README for each project.
