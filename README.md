@@ -52,6 +52,7 @@ A workflow that turns configured public repository activity into source-linked e
 
 ## Supporting correctness work
 
+- [research-prerequisites](https://github.com/Hrithikesh-Computer/research-prerequisites) — a research-methodology reference for evidence appraisal, reproducibility, research design, and disciplined claims; a guide, not a certification or substitute for domain expertise.
 - [hard-problems-polya](https://github.com/Hrithikesh-Computer/hard-problems-polya) — a structured problem-solving workflow built around references, invariants, correctness arguments, tests, and independent re-solving.
 - [median-two-sorted-arrays-polya](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya) — contract-specific median and order-statistic variants with differential tests and explicit input semantics.
 
