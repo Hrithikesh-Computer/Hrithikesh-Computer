@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 from datetime import date, datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -58,7 +59,12 @@ def retry_delay(headers, attempt: int) -> float:
 
 def fetch(url: str) -> str:
     """Fetch a public evidence file with bounded retries for transient failures."""
-    request = Request(url, headers={"User-Agent": "portfolio-evidence-refresh"})
+    headers = {"User-Agent": "portfolio-evidence-refresh"}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token and url.startswith("https://api.github.com/"):
+        headers["Authorization"] = f"Bearer {token}"
+        headers["Accept"] = "application/vnd.github+json"
+    request = Request(url, headers=headers)
     max_attempts = 5
     for attempt in range(max_attempts):
         try:
