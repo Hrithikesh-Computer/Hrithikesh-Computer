@@ -12,6 +12,10 @@ I design AI systems where model output stays advisory, authority is checked at e
 
 ---
 
+## Repository governance
+
+See [the branch-protection baseline](docs/BRANCH_PROTECTION.md) for the recommended `main` ruleset and repository rollout checklist. The document describes required configuration; it does not claim that settings have already been enabled.
+
 ## The engineering focus
 
 | Problem space | Architectural point of view |
