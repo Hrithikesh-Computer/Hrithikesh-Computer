@@ -43,4 +43,4 @@ A representative non-production integration would need authenticated identity, a
 
 ## Implementation and verification note
 
-[Implementation deep dive](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/docs/authority-reference-deep-dive-20261225/docs/engineering-notes/authority-reference-deep-dive.md). The note is tied to inspected source and test fixtures; it distinguishes local evidence from deployment and live-provider validation.
+[Implementation deep dive](https://github.com/Hrithikesh-Computer/production-agentic-ai/pull/64). The note is tied to inspected source and test fixtures; it distinguishes local evidence from deployment and live-provider validation.
