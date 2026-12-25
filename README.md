@@ -1,6 +1,6 @@
 # Ritikesh Nimje
 
-![Investigating Systems. Engineering Answers.](assets/portfolio-social-preview.png)
+![Production AI Systems Engineering — reliable, observable and controllable AI systems](assets/portfolio-social-preview.png)
 
 **Production AI Systems Engineer**  
 *Designing reliable, observable and controllable AI systems.*
@@ -22,7 +22,8 @@ Correctness engineering—contracts, invariants, differential testing, and proof
 [LinkedIn](https://www.linkedin.com/in/nimje-ritikesh/) ·
 [X](https://x.com/NimjeRitikesh) ·
 [Research index](docs/research-index.md) ·
-[Portfolio evidence ledger](docs/EVIDENCE.md)
+[Portfolio evidence ledger](docs/EVIDENCE.md) ·
+[Canonical brand system](docs/BRAND_SYSTEM.md)
 
 
 ## Explore the live applications

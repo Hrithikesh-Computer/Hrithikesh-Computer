@@ -4,7 +4,9 @@ import json
 import re
 from datetime import date
 from pathlib import Path
+import time
 from urllib.parse import quote
+from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 LEDGER = "docs/EVIDENCE.md"
@@ -37,8 +39,21 @@ PROJECTS = (
 
 def fetch(url: str) -> str:
     request = Request(url, headers={"User-Agent": "portfolio-evidence-refresh"})
-    with urlopen(request, timeout=30) as response:
-        return response.read().decode("utf-8")
+    for attempt in range(4):
+        try:
+            with urlopen(request, timeout=30) as response:
+                return response.read().decode("utf-8")
+        except HTTPError as error:
+            if error.code not in {429, 500, 502, 503, 504} or attempt == 3:
+                raise
+            retry_after = error.headers.get("Retry-After")
+            delay = int(retry_after) if retry_after and retry_after.isdigit() else 2**attempt
+        except URLError:
+            if attempt == 3:
+                raise
+            delay = 2**attempt
+        time.sleep(min(delay, 30))
+    raise RuntimeError("Unreachable retry state")
 
 
 def latest_default_branch(repo: str) -> str:
