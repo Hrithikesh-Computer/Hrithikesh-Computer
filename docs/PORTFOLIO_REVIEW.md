@@ -6,7 +6,7 @@
 
 ## Executive assessment
 
-The public engineering identity is coherent: **GenAI Developer | Agentic AI Systems | LLM Infrastructure | Systems Reliability**. The strongest differentiator is evidence-led systems engineering: bounded implementations, explicit contracts, reproducible checks, and clear limits on what has and has not been validated.
+The public engineering identity is **Production AI Systems Engineer**, with the positioning **Designing reliable, observable and controllable AI systems.** The strongest differentiator is evidence-led systems engineering: bounded implementations, explicit contracts, reproducible checks, and clear limits on what has and has not been validated.
 
 Keep the surfaces complementary rather than identical:
 
@@ -97,7 +97,7 @@ For public dependency PRs, do not merge solely because an automated update is av
 
 ## Recommended public-facing headline
 
-`GenAI Developer | Agentic AI Systems | LLM Infrastructure | Systems Reliability`
+`Production AI Systems Engineer | Agentic Systems · LLM Infrastructure · Reliability & Governance`
 
 Keep this consistent across GitHub and the portfolio. A LinkedIn variant may add enterprise context, but should not imply capabilities or outcomes that the public evidence cannot support.
 
