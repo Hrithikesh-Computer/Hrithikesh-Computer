@@ -45,4 +45,4 @@ Useful next evidence includes a current end-to-end run from ingestion through dr
 
 ## Implementation and verification note
 
-[Evidence provenance and retention note](https://github.com/Hrithikesh-Computer/research-intelligence/blob/docs/evidence-provenance-case-study-20261225/docs/engineering-notes/evidence-provenance-and-retention.md). The note is tied to inspected source and test fixtures; it distinguishes local evidence from deployment and live-provider validation.
+[Evidence-governed pipeline note](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/docs/evidence-governed-pipeline-deep-dive-20261225/docs/engineering-notes/evidence-governed-pipeline.md). The note is tied to inspected architecture and test fixtures; it distinguishes workflow evidence from publication authority and production validation.
