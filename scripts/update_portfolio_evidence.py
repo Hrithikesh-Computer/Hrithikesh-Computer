@@ -2,7 +2,8 @@ from __future__ import annotations
 
 import json
 import re
-from datetime import date
+from datetime import date, datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 import time
 from urllib.parse import quote
@@ -37,22 +38,42 @@ PROJECTS = (
 )
 
 
+def retry_delay(headers, attempt: int) -> float:
+    """Return a bounded Retry-After or exponential-backoff delay."""
+    retry_after = (headers or {}).get("Retry-After")
+    if retry_after:
+        try:
+            return min(30.0, max(0.0, float(retry_after)))
+        except (TypeError, ValueError):
+            try:
+                retry_at = parsedate_to_datetime(retry_after)
+                if retry_at.tzinfo is None:
+                    retry_at = retry_at.replace(tzinfo=timezone.utc)
+                delay = (retry_at - datetime.now(timezone.utc)).total_seconds()
+                return min(30.0, max(0.0, delay))
+            except (TypeError, ValueError, OverflowError):
+                pass
+    return min(float(2**attempt), 30.0)
+
+
 def fetch(url: str) -> str:
+    """Fetch a public evidence file with bounded retries for transient failures."""
     request = Request(url, headers={"User-Agent": "portfolio-evidence-refresh"})
-    for attempt in range(4):
+    max_attempts = 5
+    for attempt in range(max_attempts):
         try:
             with urlopen(request, timeout=30) as response:
                 return response.read().decode("utf-8")
         except HTTPError as error:
-            if error.code not in {429, 500, 502, 503, 504} or attempt == 3:
+            if error.code not in {429, 500, 502, 503, 504} or attempt == max_attempts - 1:
                 raise
-            retry_after = error.headers.get("Retry-After")
-            delay = int(retry_after) if retry_after and retry_after.isdigit() else 2**attempt
+            delay = retry_delay(error.headers, attempt)
+            error.close()
         except URLError:
-            if attempt == 3:
+            if attempt == max_attempts - 1:
                 raise
-            delay = 2**attempt
-        time.sleep(min(delay, 30))
+            delay = min(float(2**attempt), 30.0)
+        time.sleep(delay)
     raise RuntimeError("Unreachable retry state")
 
 
