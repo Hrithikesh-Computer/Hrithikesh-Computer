@@ -66,3 +66,10 @@ No social post, article, release, or portfolio deployment is published by this i
 - [ ] Verify hosted app revision and rendered UI independently; source commits do not prove deployment.
 - [ ] Keep live-provider latency, reliability, usage, and ROI as `PENDING_MEASUREMENT` until measured.
 - [ ] Keep distribution derivatives in review state until exact-revision human approval.
+
+
+---
+
+## Editorial provenance
+
+This note is part of the Ritikesh Nimje engineering portfolio. It documents inspected repository artifacts; implementation authorship and third-party attribution remain governed by Git history and the repository's `LICENSE`/`NOTICE` files. The writing convention is consistent across projects: shipped behavior, failure boundary, verification, and open evidence.
