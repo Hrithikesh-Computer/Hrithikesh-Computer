@@ -41,3 +41,8 @@ The workflow optimizes for traceability and reviewability rather than autonomous
 ## What would validate the next stage
 
 Useful next evidence includes a current end-to-end run from ingestion through draft review, registry schema validation on the exact published revision, recovery behavior when upstream GitHub or registry access is unavailable, and a browser-level check of the live portfolio's ecosystem section. Public distribution should remain review-gated.
+
+
+## Implementation and verification note
+
+[Evidence provenance and retention note](https://github.com/Hrithikesh-Computer/research-intelligence/blob/main/docs/engineering-notes/evidence-provenance-and-retention.md). The note is tied to inspected source and test fixtures; it distinguishes local evidence from deployment and live-provider validation.
