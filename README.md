@@ -31,10 +31,10 @@ Correctness engineering—contracts, invariants, differential testing, and proof
 |---|---|---|
 | [**Possibility Explorer**](https://possibility-explorer.streamlit.app/) | Map a decision into distinct paths, trade-offs, assumptions, and questions worth testing. | Sign-in required. A structured thinking aid—not an exhaustive search, fact-checker, or decision-maker. |
 | [**LLM Provider Resilience Lab**](https://llm-provider-resilience-lab.streamlit.app/) | Send one live request through the Groq adapter or run deterministic offline timeout, HTTP 503, and recovery scenarios. | A single live response is not a provider reliability benchmark. Offline scenarios do not call a provider. |
-| [**Research Intelligence**](https://github.com/Hrithikesh-Computer/research-intelligence) | Inspect source connectors, provenance handling, topic-matching evaluation, and reproducible local workflows. | Repository evidence and local fixtures; hosted deployment is not currently verified. |
+| [**GitHub Research Visibility**](https://github.com/Hrithikesh-Computer/github-research-visibility) | Inspect public-repository ingestion, source-linked engineering records, and human-reviewed portfolio/content drafts. | Public repository activity is not proof of correctness or business impact; publication remains approval-gated. |
 | [**Agentic AI Authority Simulator**](https://agentic-ai-simulator.streamlit.app/) | Walk through proposal, independent review, execution-time authority checks, and conditional writes. | Browser-only synthetic CRM data; no live CRM, identity provider, database, or LLM connection. |
 
-**Suggested path:** start with the LLM lab for a public offline simulation. After signing in, use Possibility Explorer for decision framing, then inspect Research Intelligence's source and evaluation artifacts, followed by the agent-authority simulator for control patterns.
+**Suggested path:** start with the LLM lab for a public offline simulation. After signing in, use Possibility Explorer for decision framing, then inspect the public GitHub Research Visibility workflow and the agent-authority simulator for control patterns.
 
 Deployment notes: [Streamlit Community Cloud deployment guide](docs/STREAMLIT_DEPLOYMENT.md).
 
