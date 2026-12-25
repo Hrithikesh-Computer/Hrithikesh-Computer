@@ -42,4 +42,4 @@ The next validation step is a repeatable compatibility matrix across supported p
 
 ## Implementation and verification note
 
-[Provider resilience field note](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/docs/engineering-notes/provider-resilience-field-note.md). The note is tied to inspected source and test fixtures; it distinguishes local evidence from deployment and live-provider validation.
+[Provider resilience field note](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/docs/provider-resilience-field-note-20261225/docs/engineering-notes/provider-resilience-field-note.md). The note is tied to inspected source and test fixtures; it distinguishes local evidence from deployment and live-provider validation.
