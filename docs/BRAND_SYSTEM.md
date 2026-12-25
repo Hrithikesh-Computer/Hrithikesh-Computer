@@ -143,13 +143,13 @@ This matrix separates inspected evidence from items not yet inspected. Priority 
 
 | Surface | Observed drift / current evidence | Priority |
 |---|---|---|
-| Portfolio React site | Uses Manrope + DM Sans and the right blue/navy/mint family, but mixes hard-coded colors, 22px cards, 28px portrait radius, pill tags, and multiple spacing values. Good base; semantic token adoption is the main gap. | P1 |
-| Possibility Explorer | Streamlit theme primary `#315E75`; app CSS adds a blue-grey gradient, deep navy sidebar, `#2458c5` actions, 16px metric cards and pill buttons. Accent, surfaces, sidebar and radii diverge from portfolio. | P1 |
-| Research Intelligence dashboard | Uses `#2458a6` accent, neutral grey canvas, white sidebar, 9px cards/controls, smaller type scale and amber focus. More utilitarian and flatter than other surfaces; accent and component geometry diverge. | P1 |
+| Portfolio React site | Initial audit found hard-coded palette values and inconsistent card/control radii. Semantic tokens and legacy aliases are now proposed in [PR #19](https://github.com/Hrithikesh-Computer/my-portfolio-website/pull/19); preview deployment passed, merge pending. | P1 |
+| Possibility Explorer | Initial audit found a separate blue-grey accent, gradient, dark sidebar, and pill controls. Canonical light surfaces, blue accent, 10px controls and 16px cards are proposed in [PR #12](https://github.com/Hrithikesh-Computer/possibility-explorer/pull/12); Python CI passed, security check pending. | P1 |
+| Research Intelligence dashboard | Initial audit found a separate blue accent, 9px geometry and amber focus. Canonical tokens, typography, focus and geometry are proposed in [PR #84](https://github.com/Hrithikesh-Computer/research-intelligence/pull/84); tests, dependency audit and security scan passed, merge pending. | P1 |
 | GitHub profile README | Positioning and four pillars already align with canonical verbal identity. README uses its own Markdown hierarchy and social-preview asset; image typography/colors need visual inspection before declaring aligned. | P2 |
-| GitHub Pages publisher | Known public-assets-only publishing boundary; current rendered theme and page structure not inspected in this pass. | P2 |
+| GitHub Pages publisher | Static dashboard styles are now inspected and aligned in [PR #146](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/146). Registry metadata also includes the existing public Research Intelligence prototype with explicit limitations. Cross-repository gate rerun is pending; generated Pages output still needs visual review. | P2 |
 | Production AI, LLM API Resilience, Research Prerequisites, Hard Problems / Pólya | Technical docs have distinct product scopes and evidence-first language. Visual theme and page-level typography not inspected across all Markdown/docs. Preserve technical diagrams and code formatting. | P2 |
-| GitHub Research Visibility | Product workflow and review/approval boundary are known; dashboard entrypoint/theme not located in this pass. | P2 |
+| GitHub Research Visibility | Static dashboard uses the canonical token palette and typography; deep navigation remains an intentional dark-surface variant. Content authoring guidance and generated media colors are aligned in PR #146. Approval and publishing boundaries remain unchanged. | P2 |
 | Research Intelligence application | Dashboard theme inspected; CLI/config/docs surfaces remain product-specific and should share token/copy rules, not be visually homogenized. | P2 |
 | Portfolio backend | Backend-only Firebase function repository; no user-facing visual surface. Align README headings, voice and CTA language only. | P3 |
 | LinkedIn and X | Public destinations known; current posts/profile rendering not inspected. Do not bulk-edit or publish without review. | P2 |
@@ -191,3 +191,17 @@ This matrix separates inspected evidence from items not yet inspected. Priority 
 - [ ] Screenshots reviewed at desktop and mobile widths.
 - [ ] Tests/build/lint pass; CI result is tied to the proposed commit.
 - [ ] Any structural UI rewrite is separated into its own PR and called out as a behavior-risk review.
+
+
+## Current implementation status
+
+The following changes are proposed in separate, reviewable PRs; none is considered deployed or merged until GitHub confirms it:
+
+- [Canonical specification and tokens](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/pull/29).
+- [React portfolio theme](https://github.com/Hrithikesh-Computer/my-portfolio-website/pull/19).
+- [Possibility Explorer theme](https://github.com/Hrithikesh-Computer/possibility-explorer/pull/12).
+- [Research Intelligence dashboard theme](https://github.com/Hrithikesh-Computer/research-intelligence/pull/84).
+- [GitHub Pages dashboard, public registry and content voice](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/146).
+- Documentation presentation links: [production-agentic-ai](https://github.com/Hrithikesh-Computer/production-agentic-ai/pull/52), [llm-api-resilience](https://github.com/Hrithikesh-Computer/llm-api-resilience/pull/24), [research-prerequisites](https://github.com/Hrithikesh-Computer/research-prerequisites/pull/8), [hard-problems-polya](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/39), [median-two-sorted-arrays-polya](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/pull/11), [portfolio backend](https://github.com/Hrithikesh-Computer/my-portfolio-website-backend/pull/25).
+
+The remaining account-level work (GitHub bio/pins/repository metadata, LinkedIn and X profile fields, and production deployment) requires account permissions or an explicit external publishing step not available through the current GitHub connection.
