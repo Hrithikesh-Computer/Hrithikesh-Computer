@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Ritikesh Nimje — Production AI Systems Engineer</title>
+<desc id="desc">Editorial profile card with four engineering focus areas and an authority-to-audit architecture motif.</desc>
+<rect width="1200" height="630" rx="28" fill="#111A2E"/>
+<circle cx="1080" cy="90" r="190" fill="#3157D5" opacity=".16"/>
+<text x="76" y="88" fill="#B9F3DD" font-family="Manrope,system-ui,sans-serif" font-size="18" font-weight="700" letter-spacing="4">RITIKESH NIMJE</text>
+<text x="76" y="190" fill="#F7F9FC" font-family="Manrope,system-ui,sans-serif" font-size="58" font-weight="800">Production AI</text>
+<text x="76" y="258" fill="#F7F9FC" font-family="Manrope,system-ui,sans-serif" font-size="58" font-weight="800">Systems Engineer</text>
+<text x="80" y="318" fill="#C3CDE0" font-family="DM Sans,system-ui,sans-serif" font-size="25">Authority before execution. Bounded failure.</text>
+<text x="80" y="356" fill="#C3CDE0" font-family="DM Sans,system-ui,sans-serif" font-size="25">Evidence you can inspect.</text>
+<g fill="#F7F9FC" font-family="DM Sans,system-ui,sans-serif" font-size="18" font-weight="600">
+<text x="80" y="450">AGENTIC SYSTEMS</text><text x="350" y="450">LLM INFRASTRUCTURE</text>
+<text x="690" y="450">RELIABILITY</text><text x="900" y="450">RESEARCH INTELLIGENCE</text>
+</g>
+<path d="M80 480H1120" stroke="#3157D5" stroke-width="2"/>
+<g font-family="DM Sans,system-ui,sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+<rect x="80" y="520" width="175" height="44" rx="9" fill="#1C2A47" stroke="#3157D5"/><text x="167" y="548" fill="#F7F9FC">REQUEST</text>
+<rect x="290" y="520" width="175" height="44" rx="9" fill="#1C2A47" stroke="#3157D5"/><text x="377" y="548" fill="#F7F9FC">POLICY</text>
+<rect x="500" y="520" width="175" height="44" rx="9" fill="#1C2A47" stroke="#3157D5"/><text x="587" y="548" fill="#F7F9FC">APPROVAL</text>
+<rect x="710" y="520" width="175" height="44" rx="9" fill="#1C2A47" stroke="#3157D5"/><text x="797" y="548" fill="#F7F9FC">EXECUTION</text>
+<rect x="920" y="520" width="175" height="44" rx="9" fill="#1C2A47" stroke="#B9F3DD"/><text x="1007" y="548" fill="#B9F3DD">AUDIT</text>
+</g>
+</svg>
