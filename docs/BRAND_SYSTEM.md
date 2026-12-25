@@ -143,9 +143,9 @@ This matrix separates inspected evidence from items not yet inspected. Priority 
 
 | Surface | Observed drift / current evidence | Priority |
 |---|---|---|
-| Portfolio React site | Initial audit found hard-coded palette values and inconsistent card/control radii. Semantic tokens and legacy aliases are now proposed in [PR #19](https://github.com/Hrithikesh-Computer/my-portfolio-website/pull/19); preview deployment passed, merge pending. | P1 |
-| Possibility Explorer | Initial audit found a separate blue-grey accent, gradient, dark sidebar, and pill controls. Canonical light surfaces, blue accent, 10px controls and 16px cards were merged in [PR #12](https://github.com/Hrithikesh-Computer/possibility-explorer/pull/12); Python CI and Security passed. | P1 |
-| Research Intelligence dashboard | Initial audit found a separate blue accent, 9px geometry and amber focus. Canonical tokens, typography, focus and geometry were merged in [PR #84](https://github.com/Hrithikesh-Computer/research-intelligence/pull/84); tests, dependency audit and security scan passed. | P1 |
+| Portfolio React site | Initial audit found hard-coded palette values and inconsistent card/control radii. Semantic tokens and legacy aliases are now proposed in the merged portfolio theme PR; preview deployment passed, merge pending. | P1 |
+| Possibility Explorer | Initial audit found a separate blue-grey accent, gradient, dark sidebar, and pill controls. Canonical light surfaces, blue accent, 10px controls and 16px cards were merged in the merged application PR; Python CI and Security passed. | P1 |
+| Research Intelligence dashboard | Initial audit found a separate blue accent, 9px geometry and amber focus. Canonical tokens, typography, focus and geometry were merged in the merged dashboard PR; tests, dependency audit and security scan passed. | P1 |
 | GitHub profile README | Positioning and four pillars already align with canonical verbal identity. README uses its own Markdown hierarchy and social-preview asset; image typography/colors need visual inspection before declaring aligned. | P2 |
 | GitHub Pages publisher | Static dashboard styles are now inspected and aligned in [PR #146](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/146). Private Research Intelligence and operational state remain excluded from the public registry. The private-repository destination was corrected in merged [PR #28](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/pull/28); the cross-repository gate is being rerun. Generated Pages output still needs visual review. | P2 |
 | Production AI, LLM API Resilience, Research Prerequisites, Hard Problems / Pólya | Technical docs have distinct product scopes and evidence-first language. Visual theme and page-level typography not inspected across all Markdown/docs. Preserve technical diagrams and code formatting. | P2 |
@@ -198,16 +198,16 @@ This matrix separates inspected evidence from items not yet inspected. Priority 
 The canonical specification and token source were merged in [PR #29](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/pull/29). The private-repository profile link was corrected in [PR #28](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/pull/28).
 
 **Merged theme-alignment PRs:**
-- [React portfolio base theme](https://github.com/Hrithikesh-Computer/my-portfolio-website/pull/19).
+- React portfolio base theme (merged).
 - [Possibility Explorer](https://github.com/Hrithikesh-Computer/possibility-explorer/pull/12).
 - [Research Intelligence dashboard](https://github.com/Hrithikesh-Computer/research-intelligence/pull/84).
 - [Research Prerequisites documentation](https://github.com/Hrithikesh-Computer/research-prerequisites/pull/8).
 - [Hard Problems / Pólya documentation](https://github.com/Hrithikesh-Computer/hard-problems-polya/pull/39).
 - [Median study documentation](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/pull/11).
-- [Portfolio backend documentation](https://github.com/Hrithikesh-Computer/my-portfolio-website-backend/pull/25).
+- Portfolio backend documentation — merged.
 
 **Open follow-up PRs:**
-- [Portfolio hero tokens and CI drift guard](https://github.com/Hrithikesh-Computer/my-portfolio-website/pull/20).
+- Portfolio hero tokens and CI drift guard (follow-up under review).
 - [GitHub Pages dashboard, editorial voice, media palette and CI drift guard](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/146).
 - [Production AI documentation](https://github.com/Hrithikesh-Computer/production-agentic-ai/pull/52).
 - [LLM API Resilience documentation](https://github.com/Hrithikesh-Computer/llm-api-resilience/pull/24).
