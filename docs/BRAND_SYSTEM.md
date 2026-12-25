@@ -208,9 +208,9 @@ The canonical specification and token source were merged in [PR #29](https://git
 - Production AI documentation — merged.
 - LLM API Resilience documentation — merged.
 
-**Open follow-up PRs:**
-- Portfolio hero tokens and CI drift guard (follow-up under review).
-- [GitHub Pages dashboard, editorial voice, media palette and CI drift guard](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/146).
+**Open follow-up work (checked 2026-12-25):**
+- Firebase Hosting workflow modernization is under review in [PR #24](https://github.com/Hrithikesh-Computer/my-portfolio-website/pull/24). It pins Node-24-compatible GitHub Actions while retaining the Node 22 application runtime; it does not establish a live deployment.
+- The [GitHub Pages dashboard, editorial voice, media palette and CI drift guard](https://github.com/Hrithikesh-Computer/github-research-visibility/pull/146) change merged on 2026-12-25. Generated Pages output still needs visual review.
 
 Merged code and successful CI do not by themselves mean that Firebase Hosting or GitHub Pages has been deployed to production. Review the generated Pages output and complete rendered WCAG AA checks before treating the visual pass as finished.
 
