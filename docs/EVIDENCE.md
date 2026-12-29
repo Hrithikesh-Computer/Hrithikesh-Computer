@@ -13,16 +13,25 @@ This ledger records public-repository claims and links to their supporting artif
 ## Current public project claims
 
 <!-- evidence-snapshot:start -->
-| Project | Public claim | Evidence | Maturity / boundary |
-|---|---|---|---|
-| `production-agentic-ai` | Bounded local agent-system reliability evidence: authority, approval, recovery, response delivery, and synthetic CRM workflows. | [Showcase](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/SHOWCASE.md) · [Project evidence](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/EVIDENCE.md) | L2 bounded local evidence. Not a deployed end-to-end agent or live CRM integration. |
-| `github-research-visibility` | Public-source ingestion, evidence analysis, knowledge graph, review-only content drafts, and an explicit publishing gate. | [End-to-end guide](https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/END_TO_END_USER_GUIDE.md) · [Configuration](https://github.com/Hrithikesh-Computer/github-research-visibility/tree/main/config) | Workflow and configuration evidence. Generated content is not approved merely because it exists. |
-| `llm-api-resilience` | Proof of concept for provider-independent request/response contracts, bounded transport, normalized failures, and offline tests. | [Architecture](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/docs/architecture.mmd) · [Project evidence](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/docs/EVIDENCE.md) | L1/L2 local evidence. Offline tests do not establish live provider compatibility or production reliability. |
-| `median-two-sorted-arrays-polya` | Contract-focused algorithm variants with differential testing. | [Repository](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya) · [Tests workflow](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/actions/workflows/tests.yml) | CI test evidence on the run's recorded commit; do not transfer counts to a different commit. |
-| `hard-problems-polya` | Structured problem-solving using invariants, proof arguments, differential tests, and independent re-solving. | [Repository](https://github.com/Hrithikesh-Computer/hard-problems-polya) · [Python Tests workflow](https://github.com/Hrithikesh-Computer/hard-problems-polya/actions/workflows/python-tests.yml) | CI test evidence on the run's recorded commit; do not transfer counts to a different commit. |
-| `research-prerequisites` | Domain-agnostic research practice, evidence appraisal, reproducibility, data management, and responsible research guidance. | [Research skill checklists](https://github.com/Hrithikesh-Computer/research-prerequisites/tree/main/checklists) · [Reference frameworks](https://github.com/Hrithikesh-Computer/research-prerequisites/blob/main/REFERENCES.md) | Reference guide and self-assessment resource. It is not a credential, formal protocol, or validation of another project's results. |
-| `Hrithikesh-Computer` profile | Public navigation to selected engineering projects, the research index, and portfolio evidence. | [Profile README](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/blob/main/README.md) · [Research index](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/blob/main/docs/research-index.md) | Presentation and navigation layer only; canonical implementation and verification evidence remain in each source repository. |
+| Project | Portfolio claim | Evidence | Maturity | Last verified |
+|---|---|---|---:|---|
+| hard-problems-polya | Structured problem-solving and automated repository checks | [ledger](https://github.com/Hrithikesh-Computer/hard-problems-polya/blob/main/docs/EVIDENCE.md) | L1 | 2026-12-17 |
+| median-two-sorted-arrays-polya | Contract-focused algorithm variants and differential tests | [ledger](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/blob/main/docs/EVIDENCE.md) | L1 | 2026-12-17 |
+| llm-api-resilience | Public repository with bounded local LLM API boundary evidence | [ledger](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/docs/EVIDENCE.md) | L1 | 2026-12-17 |
+| production-agentic-ai | Bounded local agent-system reliability evidence; no deployed system claimed | [ledger](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/EVIDENCE.md) | L2 | 2026-12-17 |
 
+## Source-ledger check snapshots
+
+The following results are copied from each repository's evidence ledger on its current default branch. Those ledger rows do not include the exact command, runtime, or source commit SHA, so they are recorded as published local snapshots, not independently reproducible results or proof of a remote CI run. See the dated verification record below for SHA-pinned CI status and local reruns.
+
+| Project | Source branch | Ledger-reported tests | Ledger-reported coverage | Ruff | Dependency audit | Ledger date |
+|---|---|---|---|---|---|---|
+| hard-problems-polya | main | 230 passed in 11.30s | 83.89% statement coverage | PASS | not configured (pip-audit unavailable) | 2026-12-17 |
+| median-two-sorted-arrays-polya | main | 86 passed in 0.98s, exit 0 | 94.53% statement coverage | PASS | PASS | 2026-12-17 |
+| llm-api-resilience | main | 234 passed in 0.76s | not run | PASS (lint and format for affected source and tests) | not configured (pip-audit unavailable) | 2026-12-17 |
+| production-agentic-ai | main | 352 passed, 1 xfailed in 57.19s | 80.32% statement coverage from the 347-test historical run; separate scope and run | PASS | PASS (Python 3.14) | 2026-12-17 |
+
+Public ledger aggregation refreshed: 2026-12-29.
 <!-- evidence-snapshot:end -->
 
 ## Fresh default-branch verification — 2026-12-20
