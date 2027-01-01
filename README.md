@@ -80,8 +80,6 @@ These projects expose different parts of the engineering and research programme.
 
 - **[Possibility Explorer](https://possibility-explorer.streamlit.app/)** — structures open-ended decisions into options, assumptions, risks, dependencies and challenge questions. Model-generated options require independent verification.
 - **[Research Intelligence Lab](https://research-intelligence-lab.streamlit.app/)** — explores source-linked research discovery, provenance, topic matching and evaluation. A discovery signal is not proof of novelty or consensus.
-- **[Client-side Interview Assistant](https://github.com/Hrithikesh-Computer/Client_Side_Interview_Assistant)** — explores browser-local inference and speech interaction. Outputs are practice aids, not objective candidate assessments.
-- **[Sanskrit Document RAG](https://github.com/Hrithikesh-Computer/RAG_Sanskrit_Ritikesh_Nimje)** — an experimental retrieval notebook; Sanskrit-specific retrieval and answer quality remain unbenchmarked.
 
 ## How I work
 
