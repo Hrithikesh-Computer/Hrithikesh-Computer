@@ -4,7 +4,7 @@
   <img src="assets/engineering-header.svg" alt="AI systems engineering — reliable, observable and governable agentic systems" width="100%">
 </p>
 
-**GenAI Engineer | Researching Reliable and Governable AI Systems**
+**GenAI Developer | Production AI Systems Engineering | Independent AI Research**
 
 Building AI systems while developing research on delegated authority, reliability, evaluation and accountable agent behaviour.
 
@@ -73,6 +73,16 @@ A workflow that turns configured public repository activity into source-linked e
 - [research-prerequisites](https://github.com/Hrithikesh-Computer/research-prerequisites) — a research-methodology reference for evidence appraisal, reproducibility, research design, and disciplined claims.
 - [hard-problems-polya](https://github.com/Hrithikesh-Computer/hard-problems-polya) — a structured problem-solving workflow built around references, invariants, correctness arguments, tests, and independent re-solving.
 - [median-two-sorted-arrays-polya](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya) — contract-specific median and order-statistic variants with differential tests and explicit input semantics.
+
+## Interactive applications and research experiments
+
+These projects expose different parts of the engineering and research programme. They are prototypes and learning artefacts, not validated products or professional decision authorities.
+
+- **[Possibility Explorer](https://possibility-explorer.streamlit.app/)** — structures open-ended decisions into options, assumptions, risks, dependencies and challenge questions. Model-generated options require independent verification.
+- **[Research Intelligence Lab](https://research-intelligence-lab.streamlit.app/)** — explores source-linked research discovery, provenance, topic matching and evaluation. A discovery signal is not proof of novelty or consensus.
+- **[Fall-event Screening Prototype](https://github.com/Hrithikesh-Computer/fall_incident_analyser)** — experiments with local pose heuristics and optional user-consented external video review. It is not a medical device, diagnosis, or emergency alert.
+- **[Client-side Interview Assistant](https://github.com/Hrithikesh-Computer/Client_Side_Interview_Assistant)** — explores browser-local inference and speech interaction. Outputs are practice aids, not objective candidate assessments.
+- **[Sanskrit Document RAG](https://github.com/Hrithikesh-Computer/RAG_Sanskrit_Ritikesh_Nimje)** — an experimental retrieval notebook; Sanskrit-specific retrieval and answer quality remain unbenchmarked.
 
 ## How I work
 
