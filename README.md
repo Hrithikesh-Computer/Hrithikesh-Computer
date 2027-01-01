@@ -1,22 +1,36 @@
 # Ritikesh Nimje
 
 <p align="center">
-  <img src="assets/engineering-header.svg" alt="Production AI Systems Engineer — authority before execution, bounded failure, evidence you can inspect" width="100%">
+  <img src="assets/engineering-header.svg" alt="AI systems engineering — reliable, observable and governable agentic systems" width="100%">
 </p>
 
-**Production AI Systems Engineer**
+**GenAI Engineer | Researching Reliable and Governable AI Systems**
 
-Designing reliable, observable and controllable AI systems.
+Building AI systems while developing research on delegated authority, reliability, evaluation and accountable agent behaviour.
 
 [Portfolio](https://my-portfolio-a9ec7.web.app) · [LinkedIn](https://www.linkedin.com/in/nimje-ritikesh/) · [X](https://x.com/NimjeRitikesh) · [GitHub](https://github.com/Hrithikesh-Computer)
 
 ---
 
-## Repository governance
+## Research direction
 
-See [the branch-protection baseline](docs/BRANCH_PROTECTION.md) for the recommended `main` ruleset and repository rollout checklist. The document describes required configuration; it does not claim that settings have already been enabled.
+My long-term direction is AI research, with an engineering foundation. I am interested in how increasingly autonomous AI systems can be made reliable, evidence-aware and governable.
 
-## The engineering focus
+**Current research programme — Governed Delegated Intelligence (GDI)**
+
+GDI investigates how authority should be granted, delegated, constrained, challenged and reviewed when AI systems act through or intervene in other AI systems.
+
+The research separates five questions:
+
+1. **Capability:** Can an actor perform an intervention?
+2. **Authority:** Has the actor been granted permission?
+3. **Epistemic warrant:** What evidence supports the stated rationale?
+4. **Normative justification:** Is the intervention necessary and proportionate?
+5. **Accountability:** Who can challenge, review, reverse or answer for the decision?
+
+This is an early research programme, not a validated governance standard. Its novelty, comparative value and normative assumptions remain open to literature review and external criticism. It does not assume current AI systems are conscious or moral patients. Public research artefacts will be linked when they are ready for review.
+
+## Engineering focus
 
 | Problem space | Architectural point of view |
 |---|---|
@@ -27,7 +41,7 @@ See [the branch-protection baseline](docs/BRANCH_PROTECTION.md) for the recommen
 
 Correctness engineering—contracts, invariants, differential tests, and counterexamples—supports the work across these areas.
 
-## Selected work
+## Selected engineering work
 
 ### 01 · Agent authority and execution control
 **[production-agentic-ai](https://github.com/Hrithikesh-Computer/production-agentic-ai)**
@@ -35,7 +49,7 @@ Correctness engineering—contracts, invariants, differential tests, and counter
 A set of bounded reference implementations for approval, execution-time authority checks, recovery, response delivery, and failure semantics.
 
 - **Proof:** [Four-pillar runnable reference](https://github.com/Hrithikesh-Computer/production-agentic-ai/tree/main/examples/four-pillar-reference) · [Deterministic tests](https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/examples/four-pillar-reference/test_demo.py)
-- **Start:** From the `production-agentic-ai` repository root, install the example requirements with `python -m pip install -r examples/four-pillar-reference/requirements.txt`, then run `python examples/four-pillar-reference/four_pillar_demo.py --matrix`. This replays pending, approved, and revoked-after-approval outcomes. The [merged implementation's hosted replay check](https://github.com/Hrithikesh-Computer/production-agentic-ai/actions/runs/51798240162) passed.
+- **Start:** From the repository root, install the example requirements with `python -m pip install -r examples/four-pillar-reference/requirements.txt`, then run `python examples/four-pillar-reference/four_pillar_demo.py --matrix`.
 - **Boundary:** Synthetic in-memory action, deterministic fake provider, and local tracing. No live CRM, identity provider, or model integration.
 
 ### 02 · Provider boundaries and resilience
@@ -44,7 +58,7 @@ A set of bounded reference implementations for approval, execution-time authorit
 A proof of concept for canonical request/response contracts, provider capabilities, bounded transport, and normalized failures.
 
 - **Proof:** [Architecture](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/docs/architecture.mmd) · [Evidence ledger](https://github.com/Hrithikesh-Computer/llm-api-resilience/blob/main/docs/EVIDENCE.md)
-- **Boundary:** Offline adapter tests do not establish live provider compatibility or production reliability. This repository is linked as existing work; it is not part of this creative implementation change.
+- **Boundary:** Offline adapter tests do not establish live provider compatibility or production reliability.
 
 ### 03 · Evidence-governed engineering automation
 **[github-research-visibility](https://github.com/Hrithikesh-Computer/github-research-visibility)**
@@ -56,7 +70,7 @@ A workflow that turns configured public repository activity into source-linked e
 
 ## Supporting correctness work
 
-- [research-prerequisites](https://github.com/Hrithikesh-Computer/research-prerequisites) — a research-methodology reference for evidence appraisal, reproducibility, research design, and disciplined claims; a guide, not a certification or substitute for domain expertise.
+- [research-prerequisites](https://github.com/Hrithikesh-Computer/research-prerequisites) — a research-methodology reference for evidence appraisal, reproducibility, research design, and disciplined claims.
 - [hard-problems-polya](https://github.com/Hrithikesh-Computer/hard-problems-polya) — a structured problem-solving workflow built around references, invariants, correctness arguments, tests, and independent re-solving.
 - [median-two-sorted-arrays-polya](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya) — contract-specific median and order-statistic variants with differential tests and explicit input semantics.
 
@@ -76,7 +90,4 @@ I work as a GenAI Developer at 9NEXUS. Previously, I worked on backend and integ
 
 **Working standard:** explicit contracts over implicit assumptions; failure analysis over happy-path demos; evidence over unsupported claims.
 
-
-## Verified technical note
-
-See [TECHNICAL_WRITING_INDEX.md](docs/TECHNICAL_WRITING_INDEX.md) for the inspected architecture, replay/test anchors, failure boundaries, and open measurements.
+See [TECHNICAL_WRITING_INDEX.md](docs/TECHNICAL_WRITING_INDEX.md) for inspected architecture, replay/test anchors, failure boundaries, and open measurements.
