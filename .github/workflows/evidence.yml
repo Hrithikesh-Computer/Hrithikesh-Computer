@@ -1,6 +1,10 @@
 name: Portfolio Evidence Ledger
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/evidence.yml"
   schedule:
     - cron: "15 9 * * 2"
   workflow_dispatch:
@@ -14,8 +18,7 @@ concurrency:
 jobs:
   refresh:
     permissions:
-      contents: write
-      pull-requests: write
+      contents: read
     timeout-minutes: 15
     runs-on: ubuntu-latest
     steps:
@@ -29,13 +32,14 @@ jobs:
         run: |
           set -euo pipefail
           python scripts/update_portfolio_evidence.py
-      - name: Open reviewed evidence refresh pull request
-        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+      - name: Summarize refreshed evidence
+        run: |
+          echo "The combined public evidence snapshot was generated in docs/EVIDENCE.md." >> "$GITHUB_STEP_SUMMARY"
+          echo "Review the artifact before copying or merging its contents into the profile repository." >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload reviewed evidence snapshot
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          branch: automation/refresh-portfolio-evidence
-          delete-branch: false
-          draft: true
-          commit-message: "docs: refresh portfolio evidence ledger"
-          title: "docs: refresh portfolio evidence ledger"
-          body: "Automated evidence snapshot refresh. Review source links and evidence changes before merging."
+          name: portfolio-evidence-snapshot-${{ github.run_id }}
+          path: docs/EVIDENCE.md
+          if-no-files-found: error
+          retention-days: 30
