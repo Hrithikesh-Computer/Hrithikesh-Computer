@@ -1,6 +1,10 @@
 name: Repository Health
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/repository-health.yml"
   schedule:
     - cron: "15 9 * * 1"
   workflow_dispatch:
@@ -14,6 +18,7 @@ concurrency:
 jobs:
   health:
     permissions:
+      actions: read
       contents: read
     timeout-minutes: 15
     runs-on: ubuntu-latest
@@ -26,6 +31,63 @@ jobs:
           python-version: "3.12"
       - name: Test health-check logic
         run: python -m unittest discover -s tests -p "test_*.py"
+      - name: Wait for profile CI and Security on this commit
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import time
+          from urllib.request import Request, urlopen
+
+          repository = os.environ["GITHUB_REPOSITORY"]
+          sha = os.environ["GITHUB_SHA"]
+          token = os.environ["GITHUB_TOKEN"]
+          required = {"CI", "Security"}
+          deadline = time.monotonic() + 600
+
+          while time.monotonic() < deadline:
+              request = Request(
+                  f"https://api.github.com/repos/{repository}/actions/runs?branch=main&per_page=100",
+                  headers={
+                      "Accept": "application/vnd.github+json",
+                      "Authorization": f"Bearer {token}",
+                      "X-GitHub-Api-Version": "2022-11-28",
+                  },
+              )
+              with urlopen(request, timeout=20) as response:
+                  runs = json.load(response).get("workflow_runs", [])
+
+              current = {}
+              for run in runs:
+                  if run.get("head_sha") == sha and run.get("name") in required:
+                      current.setdefault(run["name"], run)
+
+              if required.issubset(current) and all(
+                  current[name].get("status") == "completed" for name in required
+              ):
+                  failures = [
+                      f"{name}: {current[name].get('conclusion')}"
+                      for name in required
+                      if current[name].get("conclusion") != "success"
+                  ]
+                  if failures:
+                      raise SystemExit(
+                          "Profile CI/Security did not pass on this commit: "
+                          + ", ".join(failures)
+                      )
+                  print("Profile CI and Security both passed on this commit.")
+                  break
+
+              time.sleep(10)
+          else:
+              raise SystemExit(
+                  "Timed out waiting for profile CI and Security on this commit."
+              )
+          PY
       - name: Check all portfolio repositories
         run: >-
           python scripts/check_repository_health.py
