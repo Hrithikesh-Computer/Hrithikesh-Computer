@@ -74,12 +74,18 @@ A workflow that turns configured public repository activity into source-linked e
 - [hard-problems-polya](https://github.com/Hrithikesh-Computer/hard-problems-polya) — a structured problem-solving workflow built around references, invariants, correctness arguments, tests, and independent re-solving.
 - [median-two-sorted-arrays-polya](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya) — contract-specific median and order-statistic variants with differential tests and explicit input semantics.
 
-## Interactive applications and research experiments
+## Hosted applications and research experiments
 
-These projects expose different parts of the engineering and research programme. They are prototypes and learning artefacts, not validated products or professional decision authorities.
+These are interactive prototypes supporting the wider engineering and research programme. They are not validated products or professional decision authorities. Streamlit Community Cloud may take time to wake an app after inactivity; hosted availability and provider quotas are separate from the source repository.
 
-- **[Possibility Explorer](https://possibility-explorer.streamlit.app/)** — structures open-ended decisions into options, assumptions, risks, dependencies and challenge questions. Model-generated options require independent verification.
-- **[Research Intelligence Lab](https://research-intelligence-lab.streamlit.app/)** — explores source-linked research discovery, provenance, topic matching and evaluation. A discovery signal is not proof of novelty or consensus.
+| Application | What it demonstrates | Source |
+|---|---|---|
+| **[Possibility Explorer](https://possibility-explorer.streamlit.app/)** | Structured exploration of options, assumptions, risks, dependencies and challenge questions. Model-generated options require independent verification. | [possibility-explorer](https://github.com/Hrithikesh-Computer/possibility-explorer) |
+| **[Research Intelligence Lab](https://research-intelligence-lab.streamlit.app/)** | Source-linked research discovery, provenance, topic matching and evaluation. Discovery signals are not proof of novelty or consensus. | [research-intelligence](https://github.com/Hrithikesh-Computer/research-intelligence) |
+| **[LLM Provider Resilience Lab](https://llm-provider-resilience-lab.streamlit.app/)** | Offline provider-failure simulations and a guarded optional live-provider path. Offline simulation does not establish production reliability. | [llm-api-resilience](https://github.com/Hrithikesh-Computer/llm-api-resilience) |
+| **[Agentic AI Authority Simulator](https://agentic-ai-simulator.streamlit.app/)** | Synthetic delegation, approval, execution-time authority rechecks and audit outcomes. It is a deterministic local reference, not a deployed authorization service. | [production-agentic-ai](https://github.com/Hrithikesh-Computer/production-agentic-ai) |
+
+The hosted URLs are documented project endpoints; their live availability should be checked independently before relying on them.
 
 ## How I work
 
