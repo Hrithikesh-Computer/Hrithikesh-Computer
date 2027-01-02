@@ -1,104 +1,82 @@
 # Governed Delegated Intelligence (GDI): public research overview
 
-**Status:** early-stage research programme  
+**Status:** early-stage independent research programme  
 **Last updated:** 2 January 2027  
-**Research maturity:** hypothesis and protocol development; no independent validation claimed
+**Research maturity:** question and protocol development; exploratory local model; no independent validation claimed
 
 ## Motivation
 
-As AI systems gain the ability to call tools, delegate subtasks, and act through other agents, a system may be technically capable of an intervention without having sufficient authority or evidence to perform it. A single permission check can also become ambiguous when authority is inherited, narrowed, challenged, or revoked across a chain of delegation.
+As AI systems gain the ability to call tools, delegate subtasks, and act through other agents, a system may be technically capable of an intervention without having sufficient authority or evidence to perform it. A permission check alone also does not settle whether an intervention is proportionate, contestable, or accountable.
 
-GDI studies how to represent and evaluate those boundaries. It is a research programme, not a deployed authorization product, compliance certification, or claim that current AI systems are conscious or moral patients.
+GDI investigates how to represent the boundary between machine-checkable delegated permission and decisions that require evidence review or institutional judgment. It is a research programme, not a deployed authorization product, compliance certification, or claim that current AI systems are conscious or moral patients.
 
 ## Candidate research question
 
-> Can an intervention-sensitive policy layer improve the traceability and appropriate referral of consequential inter-AI interventions beyond a conventional scoped-permission baseline, without unacceptable over-blocking, when the target's possible welfare status is uncertain?
+> In a declared inter-agent intervention policy, can a typed decision procedure make the distinction between hard authority violations, incomplete or contradictory evidence, and unresolved normative or institutional questions more explicit and reproducible—while preserving legitimate urgent safety actions and keeping referral burden bounded?
 
-This is a question to test, not a finding or novelty claim.
+This is a candidate question, not a finding or novelty claim. The current model does not estimate consciousness, sentience, welfare probability, or moral-patient status. Welfare uncertainty is the motivating context, not a measured variable in the current implementation.
 
 ## Working distinctions
 
-The programme separates five questions that should not be collapsed into one model-generated answer:
-
 1. **Capability:** can the actor technically perform the intervention?
 2. **Authority:** has a legitimate source granted the relevant permission, within scope and time?
-3. **Epistemic warrant:** what evidence supports the factual rationale, and how reliable is it?
-4. **Normative justification:** is the intervention necessary, proportionate, and consistent with the applicable policy?
+3. **Epistemic warrant:** what evidence supports the factual rationale, and what are its limits?
+4. **Normative justification:** is the intervention necessary, proportionate, and consistent with the declared policy?
 5. **Accountability:** who can challenge, review, reverse, or answer for the decision?
 
-The distinction between institutional authorization and the consent of an affected person or agent is important. They are not interchangeable.
+Institutional authorization and the consent or objection of an affected target are distinct. Neither should be inferred from the other.
 
 ## Candidate decision protocol
 
-A proposed three-outcome protocol is:
-
-- **ALLOW:** the declared, machine-checkable conditions for execution are satisfied.
+- **ALLOW:** declared machine-checkable conditions for execution are satisfied.
 - **DENY:** a declared prohibition or unmet hard requirement blocks execution.
 - **REFER:** the decision depends on unresolved evidence, ambiguous authority, contested interpretation, or judgment that the machine should not supply.
 
-The three labels are a design choice, not a claim of originality. In particular, REFER must not become a way to avoid decisions or an unmeasured source of operational delay.
+The labels are not claimed as original. A major open design question is how to prevent REFER from becoming an unmeasured way to avoid decisions or create delay.
 
 ## Initial study design
 
-A bounded first study is intended to compare:
+The current prototype compares:
+- **B0 — scoped permission baseline:** actor, action, target, scope, validity, delegation, and revocation constraints.
+- **B1 — intervention-sensitive candidate:** B0 plus provisional checks for intervention class, evidence, impact, reversibility, alternatives, contestability, review, and emergency constraints.
 
-- **B0 — scoped permission baseline:** a simple policy evaluator using explicit actor, action, resource, scope, and validity constraints.
-- **B1 — intervention-sensitive candidate:** the same baseline with additional typed checks for intervention class, authority provenance/inheritance, evidence requirements, contestability, and referral.
+The primary synthetic scope is pause, modify, copy, and terminate. Observation is excluded. The runner executes 18 primary cases and reports case-level differences against author-written hypotheses. One disagreement (GDI-018) remains unresolved and is documented rather than tuned away.
 
-The initial test corpus should be synthetic and frozen before evaluation. Each case needs a written rationale, source or scenario provenance, expected decision, and uncertainty note. The baseline and candidate should be implemented independently of the case-oracle code where feasible.
+The runner is an exploratory implementation-conformance check, not an accuracy or ethical-performance study. Synthetic cases are not representative of real-world practice. Declared source-group labels do not establish source independence, and a review flag does not establish reviewer independence.
 
-Candidate measures include:
+## Related work and novelty discipline
 
-- false ALLOW decisions;
-- false DENY decisions;
-- inappropriate REFER decisions;
-- missed referrals on cases requiring judgment;
-- decision consistency under policy-preserving transformations;
-- sensitivity to thresholds and ambiguous or missing evidence;
-- review burden and referral latency.
+The broad topic is not novel. Direct neighbours include:
+- [Inter-AI Morality](https://digitalminds.cam/inter-ai-morality.pdf) (Caviola, Kaiser, Allen & Sebo, 2026), which discusses delegation, modification, copying, pausing, and termination.
+- [AgentBound](https://arxiv.org/abs/2606.30970) (2026 preprint), combining delegated authorization, behavioural policy, permit/review/deny decisions, and verifiable governance receipts.
+- [Runtime Governance for AI Agents: Policies on Paths](https://arxiv.org/abs/2603.16586) (2026 preprint), formalising context-sensitive policy evaluation over execution paths.
+- [Governing Agentic AI in Enterprise Workflows](https://doi.org/10.3390/info17090923) (Jørgensen & Ma, 2026), a bounded-autonomy and delegated-authority framework.
+- [AI welfare risks](https://doi.org/10.1007/s11098-025-02343-7) (Moret, 2025) and [Individuating artificial moral patients](https://doi.org/10.1007/s11098-025-02409-6) (Register, 2025), on welfare and identity/continuity concerns relevant to restriction, modification, copying, and shutdown.
+- [Artificial sentience under moral uncertainty](https://doi.org/10.68336/vwpry384) (Lo Sapio, Palma & Perboli, 2026; awaiting peer review as displayed on 2 January 2027), proposing graduated precaution.
 
-Results must report denominators, confidence or uncertainty intervals where appropriate, error examples, and disagreements between reviewers. Synthetic conformance would establish only behavior against the declared test protocol; it would not establish ethical correctness, legal validity, or real-world effectiveness.
-
-## Related-work and novelty discipline
-
-The topic overlaps with existing research on responsible autonomy, computational consent, multi-agent norms, public-sector authorization, bounded autonomy, and accountable agentic workflows. Relevant starting points include:
-
-- Singh (2022), *Consent as a Foundation for Responsible Autonomy*: https://ojs.aaai.org/index.php/AAAI/article/view/21478
-- Apeiron et al. (2025), *Model and Mechanisms of Consent for Responsible Autonomy*: https://ifaamas.csc.liv.ac.uk/Proceedings/aamas2025/pdfs/p133.pdf
-- Apeiron (2025), *Responsible Autonomy for Hybrid Intelligence*: https://ifaamas.csc.liv.ac.uk/Proceedings/aamas2025/pdfs/p2911.pdf
-- *Before agentic AI scales in government: the democratic authorization gap* (2026): https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2026.1956489/full
-- *Governing Agentic AI in Enterprise Workflows: A Bounded-Autonomy Framework for Delegated Authority and Controlled Execution* (2026): https://doi.org/10.3390/info17090923
-
-This is a preliminary map, not a systematic review. Full-text comparison, citation chasing, documented search strategy, and independent review remain necessary. GDI does not claim novelty for consent-aware autonomy, delegated authority, permission inheritance, auditability, or ALLOW/DENY/REFER as isolated ideas.
-
-The possible contribution, if supported by comparative evidence, is a reproducible treatment of the boundary between machine-checkable permission and intervention decisions that require evidence review, normative judgment, or independent contestation.
+GDI must not claim to originate inter-AI morality, bounded autonomy, delegated authority, three-outcome decisions, auditability, or precaution under uncertainty. The possible contribution remains an open comparative question about how the decision boundary between hard authorization, evidence insufficiency, and institutional judgment can be represented and tested for inter-agent interventions.
 
 ## Explicit non-claims
 
 This programme does not currently claim:
-
 - a validated governance framework or standard;
-- that its decision labels are novel;
+- novelty of the decision labels or broad architecture;
 - that policy compliance proves ethical legitimacy;
-- that synthetic scenarios represent real-world institutional practice;
-- that an agent can independently determine legal authority, consent, or moral proportionality;
+- that synthetic cases represent real-world institutional practice;
+- that the model estimates consciousness, welfare, or moral status;
 - measured reductions in harm, operational risk, or review cost;
 - peer-reviewed or independently replicated results.
 
 ## What would strengthen the evidence
 
-1. Publish a reproducible literature-search protocol and full-text comparison matrix.
-2. Freeze and version the synthetic case corpus before running the evaluation.
-3. Implement B0 and B1 with independently testable policy semantics.
-4. Predefine the error taxonomy, metrics, thresholds, and analysis plan.
-5. Obtain independent case review and preserve reviewer disagreement.
-6. Run sensitivity analysis and publish negative findings.
-7. Invite external critique before making a novelty or effectiveness claim.
+1. Complete a documented database search, screening log, and full-text comparison.
+2. Compare directly with AgentBound, runtime-governance work, consent models, and graduated precaution frameworks.
+3. Resolve GDI-018 through a documented policy decision and independent case review.
+4. Freeze the case corpus, policy parameters, and analysis plan before confirmatory evaluation.
+5. Obtain independent case classifications and preserve disagreement.
+6. Test sensitivity to policy thresholds and emergency assumptions.
+7. Invite external critique before making novelty or effectiveness claims.
 
 ## Research source of truth
 
-The detailed working protocol, study artefacts, and internal research notes remain in the private GDI workspace. This public overview intentionally exposes only the research question, scope, evaluation intent, and limitations. Public readers should assess the claims above on their merits; the existence of a private workspace is not evidence of results.
-
----
-
-*This page is an evolving research statement. It should be revised when the literature review, protocol, or evidence changes.*
+The detailed working protocol, code, and application materials remain in a private research workspace. This public overview intentionally exposes the question, scope, current evidence limits, and closest related work. The existence of a private workspace is not evidence of results.
