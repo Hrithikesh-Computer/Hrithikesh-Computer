@@ -1,6 +1,7 @@
 # Verified technical writing index
 
-**Baseline inspected:** [`main` at `896cdf4b69346935e0ab201cabbb56576c573b5a`](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/commit/896cdf4b69346935e0ab201cabbb56576c573b5a).
+**Last reconciled:** 2 January 2027  
+**Verification note:** linked pull requests below are closed and merged as of this review; this index is navigation, not a live workflow-status feed. Repository default branches remain the canonical source of current implementation state.
 
 This index links to repository-local technical notes. It is a navigation and claim-boundary document, not a substitute for the canonical implementation or a claim that every project is production deployed.
 
