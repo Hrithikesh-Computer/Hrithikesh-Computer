@@ -209,3 +209,40 @@ Older public mathematical posts should be revised only after checking the origin
 - Complete the literature search log, screening, full-text comparison, frozen case corpus, independently authored oracle, and external review for GDI.
 - Verify every older technical post against its original source before editing; do not invent or reconstruct post URLs.
 - Manually apply the prepared LinkedIn/X copy only after reviewing employer disclosure constraints.
+
+
+## Latest implementation verification — 2027-01-02
+
+This section supersedes the earlier “in progress” status notes above.
+
+### Completed repository changes
+
+- [GDI protocol PR #16](https://github.com/Hrithikesh-Computer/Governed-Delegated-Intelligence-GDI-/pull/16) merged: Study 001 protocol v0.2.0 now defines outcomes, reviewer handling, and reporting requirements.
+- [GDI exploratory runner PR #17](https://github.com/Hrithikesh-Computer/Governed-Delegated-Intelligence-GDI-/pull/17) merged after unit-test checks passed. The command `python -m gdi.evaluation` executes the 18 primary synthetic cases and reports per-case B0/B1 outcomes.
+- [Profile PR #60](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/pull/60) merged: the profile README now identifies GDI as the primary independent research programme; this review document was refreshed.
+- [Portfolio PR #36](https://github.com/Hrithikesh-Computer/my-portfolio-website/pull/36) merged: GDI appears as a featured research project in the portfolio source.
+- Portfolio preview checks passed. The post-merge Firebase Hosting build/deploy workflow, portfolio tests, production build, Firebase Hosting deploy, and Firestore rules deployment all completed successfully for the merge commit. This is deployment-workflow evidence, not a complete manual verification of every rendered page or live data path.
+- A fresh account-wide open-PR search returned no open pull requests at this check.
+
+### Exploratory runner finding — not a research result
+
+The runner's automated tests expose one disagreement between the current B1 implementation and the corpus author's expected label:
+
+| Case | Corpus author hypothesis | Current B1 output |
+|---|---|---|
+| GDI-018 | DENY | REFER |
+
+B0 matches all 18 author hypotheses in this adapter run; B1 matches 17 and differs on GDI-018. These are **matches to unreviewed author hypotheses**, not accuracy scores or evidence of ethical correctness. The mismatch is deliberately surfaced rather than silently changing the code or case label.
+
+The next research decision is to review GDI-018's intended semantics: should an emergency termination claim be a hard DENY under the candidate policy, or should unresolved safeguards route to REFER? Resolve and document the normative rule before changing either implementation or corpus. Then obtain independent case classifications before treating any comparison as confirmatory.
+
+### Remaining work that cannot be honestly automated away
+
+- Complete the documented literature search, screening log, and full-text comparison against the closest work.
+- Freeze B0/B1 semantics, policy parameters, corpus hash, and analysis plan.
+- Obtain independent reviewers for the case oracle; preserve disagreement and conflicts. If unavailable, label the oracle researcher-authored and exploratory.
+- Resolve GDI-018 through a documented policy decision, not by optimizing agreement with the author's labels.
+- Run and archive the exploratory command output after the policy/corpus decision; then conduct sensitivity analysis.
+- Obtain substantive external criticism before making novelty or effectiveness claims.
+- Apply the prepared LinkedIn/X profile copy manually and verify those live accounts; no social-account edits are claimed here.
+- Keep employer case-study claims generalized unless the employer has approved the exact details and metrics for disclosure.
