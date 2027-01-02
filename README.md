@@ -83,7 +83,7 @@ These are interactive prototypes supporting the wider engineering and research p
 | Application | What it demonstrates | Source |
 |---|---|---|
 | **[Possibility Explorer](https://possibility-explorer.streamlit.app/)** | Structured exploration of options, assumptions, risks, dependencies and challenge questions. Model-generated options require independent verification. | [possibility-explorer](https://github.com/Hrithikesh-Computer/possibility-explorer) |
-| **[Research Intelligence Lab](https://research-intelligence-lab.streamlit.app/)** | Source-linked research discovery, provenance, topic matching and evaluation. Discovery signals are not proof of novelty or consensus. | [research-intelligence](https://github.com/Hrithikesh-Computer/research-intelligence) |
+| **[Research Intelligence Lab](https://research-intelligence-lab.streamlit.app/)** | Source-linked research discovery, provenance, topic matching and evaluation. Discovery signals are not proof of novelty or consensus. | Private prototype; source is not public. |
 | **[LLM Provider Resilience Lab](https://llm-provider-resilience-lab.streamlit.app/)** | Offline provider-failure simulations and a guarded optional live-provider path. Offline simulation does not establish production reliability. | [llm-api-resilience](https://github.com/Hrithikesh-Computer/llm-api-resilience) |
 | **[Agentic AI Authority Simulator](https://agentic-ai-simulator.streamlit.app/)** | Synthetic delegation, approval, execution-time authority rechecks and audit outcomes. It is a deterministic local reference, not a deployed authorization service. | [production-agentic-ai](https://github.com/Hrithikesh-Computer/production-agentic-ai) |
 
