@@ -255,3 +255,32 @@ The GDI working repository is currently private. Public profile and portfolio li
 The public overview now states that the broad research area is not novel and has close neighbours including AgentBound, runtime governance, bounded autonomy, inter-AI morality, AI welfare, and individuation; the current model does not represent or estimate welfare uncertainty; the current runner is exploratory; GDI-018 remains unresolved; and independent review and full literature review are outstanding.
 
 Do not make the private GDI repository public until its complete contents, branches, commit history, and application materials have been audited for intended disclosure. The public summary is an intentional disclosure boundary, not a substitute for a public code release. The rapid literature discovery is not a systematic review.
+
+
+## Final implementation status — 2 January 2027
+
+### Merged changes
+
+- GDI [PR #18](https://github.com/Hrithikesh-Computer/Governed-Delegated-Intelligence-GDI-/pull/18): rapid critical literature review, GDI-018 decision memo, construct-validity and adapter limitations, and updated fellowship working draft.
+- GDI [PR #19](https://github.com/Hrithikesh-Computer/Governed-Delegated-Intelligence-GDI-/pull/19): selected full-text comparisons with AgentBound, Inter-AI Morality, and Jørgensen & Ma. Unit-test checks passed.
+- GDI [PR #20](https://github.com/Hrithikesh-Computer/Governed-Delegated-Intelligence-GDI-/pull/20): aligned protocol, evaluation design, and proposal with the actual modelled constructs and shared B0/B1 authority-validation path. Unit-test checks passed.
+- Profile [PR #62](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/pull/62): removed public README links to the private GDI repository and routed visitors to this public overview. CI, secrets scan, and CodeQL completed successfully.
+- Portfolio [PR #37](https://github.com/Hrithikesh-Computer/my-portfolio-website/pull/37): changed the GDI card to link only to the public overview, removed private repository metadata lookup, and corrected the evidence wording. Preview tests, production build, Firebase Hosting deployment, and Firestore rules deployment passed in [workflow run #53279889760](https://github.com/Hrithikesh-Computer/my-portfolio-website/actions/runs/53279889760).
+
+### Verified disclosure boundary
+
+The GDI working repository remains private. The public profile and portfolio now link to the public research overview rather than private source files. Repository visibility was not changed. Do not expose the full repository until its history, branches, application materials, and configuration have been audited for intended disclosure.
+
+### Research status after the review
+
+- The literature work is a targeted discovery and selected-source review, not a systematic review.
+- The broad GDI framing is not novel; AgentBound and other runtime-governance/bounded-autonomy work are close neighbours.
+- The current GDI model does not represent welfare uncertainty; it is contextual motivation only.
+- B0 and B1 share the same grant-validation implementation; the comparison isolates additional B1 predicates rather than independent baseline implementations.
+- The case corpus and review flags are author-written synthetic inputs, not independent ground truth or verified reviewer independence.
+- GDI-018 remains unresolved and its mismatch remains visible.
+- No independent case adjudication or external research review has been obtained.
+- No LinkedIn or X account changes have been published. Prepared copy remains in [SOCIAL-PROFILE-COPY.md](SOCIAL-PROFILE-COPY.md).
+- Live visual inspection of the deployed portfolio was not completed in this review; successful build and deployment workflows are not a substitute for checking every rendered page.
+
+A fresh GitHub open-PR search after these merges returned no open pull requests at the time of the check.
