@@ -246,3 +246,12 @@ The next research decision is to review GDI-018's intended semantics: should an 
 - Obtain substantive external criticism before making novelty or effectiveness claims.
 - Apply the prepared LinkedIn/X profile copy manually and verify those live accounts; no social-account edits are claimed here.
 - Keep employer case-study claims generalized unless the employer has approved the exact details and metrics for disclosure.
+
+
+## GDI public-link and research-status audit — 2027-01-02
+
+The GDI working repository is currently private. Public profile and portfolio links must not point visitors directly to its README, protocol, or case files. The public-facing destination is docs/GDI_RESEARCH_OVERVIEW.md in this public profile repository. The portfolio card should use that overview as its sole link and should not request live repository metadata for the private repository.
+
+The public overview now states that the broad research area is not novel and has close neighbours including AgentBound, runtime governance, bounded autonomy, inter-AI morality, AI welfare, and individuation; the current model does not represent or estimate welfare uncertainty; the current runner is exploratory; GDI-018 remains unresolved; and independent review and full literature review are outstanding.
+
+Do not make the private GDI repository public until its complete contents, branches, commit history, and application materials have been audited for intended disclosure. The public summary is an intentional disclosure boundary, not a substitute for a public code release. The rapid literature discovery is not a systematic review.
