@@ -2,7 +2,7 @@
 
 **Status:** early-stage independent research programme  
 **Last updated:** 2 January 2027  
-**Research maturity:** question and protocol development; exploratory local model; no independent validation claimed
+**Research maturity:** exploratory policy-comparison implementation; preregistration-ready draft; independent validation not yet obtained
 
 ## Motivation
 
@@ -44,6 +44,19 @@ The primary synthetic scope is pause, modify, copy, and terminate. Observation i
 
 The runner is an exploratory implementation-conformance check, not an accuracy or ethical-performance study. Synthetic cases are not representative of real-world practice. Declared source-group labels do not establish source independence, and a review flag does not establish reviewer independence.
 
+### GDI-018: emergency termination policy comparison
+
+GDI-018 is now preserved as an unresolved case rather than forced into a single normative label. A separate four-case design set compares two explicit policy assumptions:
+
+- **P-A:** categorical prohibition of emergency termination.
+- **P-B:** conditional exception requiring stipulated evidence, necessity, alternatives assessment, impact assessment, designated institutional authority, independent review, an audit record, and a time-bounded post-action review.
+
+The separate design-set outputs are P-A: 1 ALLOW / 3 DENY / 0 REFER; P-B: 2 ALLOW / 0 DENY / 2 REFER. Three of four cases differ. Both policies preserve a bounded reversible emergency-pause route under the declared fixture conditions.
+
+These are deterministic outputs on four author-designed synthetic scenarios. They are not accuracy rates, ethical judgments, empirical performance, or validation. The original 18-case primary corpus remains separate. The implementation passed 45 standard-library tests, but those tests verify code behaviour against authored fixtures, not the truth or legitimacy of the assumptions.
+
+A preregistration-ready protocol draft and reviewer recruitment plan have been prepared. The protocol has not been publicly registered, no independent reviewers have yet completed assessments, and no real-world pilot or confirmatory evaluation has been conducted.
+
 ## Related work and novelty discipline
 
 The broad topic is not novel. Direct neighbours include:
@@ -71,11 +84,11 @@ This programme does not currently claim:
 
 1. Complete a documented database search, screening log, and full-text comparison.
 2. Compare directly with AgentBound, runtime-governance work, consent models, and graduated precaution frameworks.
-3. Resolve GDI-018 through a documented policy decision and independent case review.
-4. Freeze the case corpus, policy parameters, and analysis plan before confirmatory evaluation.
-5. Obtain independent case classifications and preserve disagreement.
-6. Test sensitivity to policy thresholds and emergency assumptions.
-7. Invite external critique before making novelty or effectiveness claims.
+3. Obtain independent factual and normative critique of the P-A/P-B assumptions; preserve disagreement rather than force a policy winner.
+4. Revise and freeze the case corpus, policy parameters, and analysis plan after critique.
+5. Publicly preregister the frozen protocol before any new confirmatory data collection.
+6. Extend evaluation only if independent review identifies a defensible next empirical question.
+7. Do not make novelty or effectiveness claims without comparative evidence and external critique.
 
 ## Research source of truth
 
