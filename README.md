@@ -20,6 +20,8 @@ My long-term direction is AI research, with an engineering foundation. I am inte
 
 GDI investigates how authority should be granted, delegated, constrained, challenged and reviewed when AI systems act through or intervene in other AI systems.
 
+**Public research overview:** [GDI research question, scope, evaluation plan and limitations](docs/GDI_RESEARCH_OVERVIEW.md).
+
 The research separates five questions:
 
 1. **Capability:** Can an actor perform an intervention?
