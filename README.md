@@ -4,9 +4,9 @@
   <img src="assets/engineering-header.svg" alt="AI systems engineering — reliable, observable and governable agentic systems" width="100%">
 </p>
 
-**GenAI Developer | Production AI Systems Engineering | Independent AI Research**
+**GenAI Developer | AI Systems Engineering | Research Focus: Governed Agentic Systems**
 
-Building AI systems while developing research on delegated authority, reliability, evaluation and accountable agent behaviour.
+Building AI systems while investigating delegated authority, reliability, evaluation and accountable agent behaviour. My research programme is early-stage and its claims remain open to comparative review and external criticism.
 
 [Portfolio](https://my-portfolio-a9ec7.web.app) · [LinkedIn](https://www.linkedin.com/in/nimje-ritikesh/) · [X](https://x.com/NimjeRitikesh) · [GitHub](https://github.com/Hrithikesh-Computer)
 
