@@ -32,6 +32,12 @@ The research separates five questions:
 
 This is an early research programme, not a validated governance standard. Its novelty, comparative value and normative assumptions remain open to literature review and external criticism. It does not assume current AI systems are conscious or moral patients. Public research artefacts will be linked when they are ready for review.
 
+## Primary research programme
+
+**[Governed Delegated Intelligence (GDI)](https://github.com/Hrithikesh-Computer/Governed-Delegated-Intelligence-GDI-)** is my independent, early-stage research programme on delegated authority and accountable inter-agent intervention.
+
+Study 001 asks whether an intervention-sensitive policy layer can improve traceability and appropriate referral beyond a conventional scoped-permission baseline, without unacceptable over-blocking. The current protocol defines a synthetic comparative evaluation; it does not claim novelty, ethical correctness, real-world effectiveness, or independent validation. [Read the research protocol](https://github.com/Hrithikesh-Computer/Governed-Delegated-Intelligence-GDI-/blob/main/research/protocol.md).
+
 ## Engineering focus
 
 | Problem space | Architectural point of view |
