@@ -154,3 +154,13 @@ Review these PRs against their current head commits and complete checks before m
 - [ ] Inspect X profile presentation directly before claiming cross-platform consistency.
 - [ ] Keep private repositories and operational state excluded from public metadata and ingestion.
 
+
+
+## Verified identity and employment facts — 2027-01-02
+
+The profile owner confirmed the following details for cross-surface consistency:
+
+- **Education:** Bachelor of Engineering (BE) in Computer Science.
+- **9NEXUS start date:** 5 March 2026.
+
+The portfolio source update is proposed separately through the portfolio repository. The LinkedIn and X copy in this repository remains a draft; no external social account edit is claimed. Historical review snapshots above are retained as dated records and should not be read as current account state.

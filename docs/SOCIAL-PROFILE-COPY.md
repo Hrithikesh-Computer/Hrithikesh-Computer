@@ -88,4 +88,4 @@ Keep these distinctions when revisiting older mathematical or architecture posts
 
 The connected GitHub workflow can update this document and repository content. It cannot edit LinkedIn or X account fields. Apply the copy above in the respective profile settings and verify the live result manually.
 
-Before changing Experience dates or employer names, verify them against the actual employment record and use only the employer-approved public name. The portfolio currently records the 9NEXUS start as March 2026; an earlier indexed LinkedIn snapshot showed April 2026. Resolve that discrepancy before copying dates across platforms.
+Verified profile facts (confirmed 2 January 2027): the 9NEXUS role began on **5 March 2026**; the degree is **Bachelor of Engineering (BE) in Computer Science**. Use these exact facts in the portfolio and any manually edited LinkedIn Experience/Education entries, subject to the employer-approved public name. This document is prepared copy; it does not indicate that LinkedIn or X has been edited.
