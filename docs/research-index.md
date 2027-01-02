@@ -37,6 +37,10 @@ classification implies external acceptance, production use, or generalization.
 | **RN-006** | [Median and order-statistic contract variants](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/blob/main/README.md) | Implemented reference project | Partition and variant implementations, differential tests, and contract documentation are available on `main`. The [base contract](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/blob/main/README.md#base-contract), [transfer map](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/blob/main/docs/transfer-map.md), and [evidence ledger](https://github.com/Hrithikesh-Computer/median-two-sorted-arrays-polya/blob/main/docs/EVIDENCE.md) define the verification boundary. |
 
 
+## Governed Delegated Intelligence (GDI)
+
+[GDI public research overview](GDI_RESEARCH_OVERVIEW.md) describes the early-stage research question, conceptual distinctions, candidate ALLOW / DENY / REFER protocol, proposed comparative study, related-work overlap, and explicit non-claims. It is a research statement, not a validated framework or independent evaluation.
+
 ## Portfolio and Evidence Infrastructure
 
 These projects support navigation and evidence curation across the research
