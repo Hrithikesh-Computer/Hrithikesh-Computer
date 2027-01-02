@@ -12,7 +12,7 @@ GDI studies how to represent and evaluate those boundaries. It is a research pro
 
 ## Candidate research question
 
-> Under a declared institutional policy, can a typed decision protocol distinguish machine-checkable delegated permission from decisions that require evidence review, normative judgment, or independent contestation for consequential inter-agent interventions?
+> Can an intervention-sensitive policy layer improve the traceability and appropriate referral of consequential inter-AI interventions beyond a conventional scoped-permission baseline, without unacceptable over-blocking, when the target's possible welfare status is uncertain?
 
 This is a question to test, not a finding or novelty claim.
 
