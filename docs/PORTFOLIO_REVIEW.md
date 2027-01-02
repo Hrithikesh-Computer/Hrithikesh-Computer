@@ -1,6 +1,6 @@
 # Public Engineering Portfolio — Content and Evidence Review
 
-**Review date:** 2026-12-20  
+**Review date:** 2027-01-02  
 **Account:** [Hrithikesh-Computer](https://github.com/Hrithikesh-Computer)  
 **Scope:** Public repository content, profile README, portfolio source content, LinkedIn public profile/activity, and cross-surface consistency.
 
@@ -164,3 +164,48 @@ The profile owner confirmed the following details for cross-surface consistency:
 - **9NEXUS start date:** 5 March 2026.
 
 The portfolio source update is proposed separately through the portfolio repository. The LinkedIn and X copy in this repository remains a draft; no external social account edit is claimed. Historical review snapshots above are retained as dated records and should not be read as current account state.
+
+
+## Fresh critical review and implementation update — 2027-01-02
+
+This section supersedes earlier workflow snapshots where they differ. Historical dated observations remain for audit history; they are not current status claims.
+
+### Positioning and evidence hierarchy
+
+The clearest defensible positioning is **GenAI Developer | AI Systems Engineering**, with a research direction in governed delegated systems. “Production AI Systems Engineer” may remain an aspirational portfolio headline, but should not be used to imply that the independent public prototypes are deployed production systems.
+
+Use this evidence hierarchy in public descriptions:
+
+1. **Professional experience:** describe only work personally performed and details approved for disclosure by the employer.
+2. **Runnable independent engineering references:** state the exact local behavior and test evidence; do not imply external deployment or production readiness.
+3. **Research programme:** distinguish research question, protocol, implementation, results, and independent review. A repository or proposal is not a research finding.
+4. **Conceptual writing:** label analogies and hypotheses; do not present them as formal results without definitions and evidence.
+
+### GDI visibility and protocol
+
+- [GDI repository](https://github.com/Hrithikesh-Computer/Governed-Delegated-Intelligence-GDI-) is the primary independent research programme.
+- [Study 001 protocol](https://github.com/Hrithikesh-Computer/Governed-Delegated-Intelligence-GDI-/blob/main/research/protocol.md) now defines traceability, appropriate/inappropriate referral, missed referral, false ALLOW, false DENY/over-blocking, decision consistency, review burden, and referral latency.
+- The protocol requires an oracle written before model runs, preserves reviewer disagreement, and forbids describing researcher self-review as independent.
+- [GDI protocol update PR #16](https://github.com/Hrithikesh-Computer/Governed-Delegated-Intelligence-GDI-/pull/16) was merged after its unit-test checks passed. This validates repository tests only; it does not validate the research claims or the normative oracle.
+
+### Public surface changes in progress
+
+- [Portfolio PR #36](https://github.com/Hrithikesh-Computer/my-portfolio-website/pull/36) adds GDI as a featured research card. Portfolio preview checks were still running at the time of this update.
+- [Profile PR #60](https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/pull/60) adds GDI as the primary research programme. Secrets and test checks passed; CodeQL was still running at the time of this update.
+- LinkedIn and X copy remains prepared in [SOCIAL-PROFILE-COPY.md](SOCIAL-PROFILE-COPY.md). No live LinkedIn or X account edit is claimed.
+
+### Technical writing correction standard
+
+Older public mathematical posts should be revised only after checking the original text and definitions. In particular:
+- (0.95^4) is an illustrative product only under independence or equivalent conditional stage-probability assumptions; it is not a measured end-to-end reliability figure.
+- A self-verification equation must define the validation-failure event precisely. A zero probability of a validator missing a generation failure would imply perfect detection under that model, not a general property of LLM self-review.
+- Search expansion, memory decay, Bayesian routing, filtration, and Gödel analogies must not be described as formal models unless their mathematical objects and assumptions are specified.
+
+### Remaining work
+
+- Complete the portfolio preview build and confirm no deployment or billing issue blocks the preview.
+- Complete profile CodeQL and merge the profile/portfolio PRs only after all required checks pass.
+- Verify the live rendered portfolio after merge; a successful build is not proof that all hosted content and routes render correctly.
+- Complete the literature search log, screening, full-text comparison, frozen case corpus, independently authored oracle, and external review for GDI.
+- Verify every older technical post against its original source before editing; do not invent or reconstruct post URLs.
+- Manually apply the prepared LinkedIn/X copy only after reviewing employer disclosure constraints.
