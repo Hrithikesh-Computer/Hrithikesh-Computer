@@ -1,13 +1,13 @@
 # Social Profile Copy and Editorial Standards
 
-**Reviewed:** 2026-12-19  
+**Reviewed:** 2027-01-02  
 **Canonical profile:** https://github.com/Hrithikesh-Computer
 
 This file keeps the suggested LinkedIn and X copy aligned with the GitHub profile and portfolio. It is a content source, not proof that the live social profiles have been edited.
 
 ## Shared positioning
 
-**Production AI Systems Engineer | Agentic Systems · LLM Infrastructure · Reliability & Governance**
+**GenAI Developer | AI Systems Engineering · Agentic Workflows · LLM Infrastructure · Reliability**
 
 Professional work: enterprise GenAI capabilities and agentic workflows at 9NEXUS; earlier backend and integration engineering at Zinnia.
 
@@ -17,7 +17,7 @@ Public work: independent, bounded research and reference implementations. They a
 
 ### Headline
 
-`Production AI Systems Engineer | Agentic Systems · LLM Infrastructure · Reliability & Governance`
+`GenAI Developer | AI Systems Engineering · Agentic Workflows · LLM Infrastructure · Reliability`
 
 ### About
 
@@ -27,7 +27,7 @@ I approach agentic AI as a systems-engineering problem. State and authority shou
 
 I currently work as a GenAI Developer at 9NEXUS. Previously, I built and supported backend and integration systems in life-insurance and financial-services technology at Zinnia.
 
-Alongside professional work, I publish independent engineering research on agent reliability, LLM infrastructure, response delivery, correctness, and evidence-led automation. These public repositories contain bounded implementations and experiments, not employer code or a single deployed agent platform.
+Alongside professional work, I am developing an early-stage research programme, Governed Delegated Intelligence (GDI), on how authority is granted, delegated, constrained, challenged, and reviewed for consequential inter-agent interventions. Its novelty and effectiveness are not established; the public overview states the candidate question, evaluation intent, related-work overlap, and limitations. I also maintain bounded engineering references and experiments. These are not employer code or a single deployed agent platform.
 
 ### Featured items — recommended order
 
@@ -35,7 +35,8 @@ Alongside professional work, I publish independent engineering research on agent
 2. GitHub profile: https://github.com/Hrithikesh-Computer
 3. Production Agentic AI showcase: https://github.com/Hrithikesh-Computer/production-agentic-ai/blob/main/docs/SHOWCASE.md
 4. GitHub Research Visibility operating guide: https://github.com/Hrithikesh-Computer/github-research-visibility/blob/main/docs/END_TO_END_USER_GUIDE.md
-5. LLM API Resilience: https://github.com/Hrithikesh-Computer/llm-api-resilience
+5. GDI public research overview: https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/blob/main/docs/GDI_RESEARCH_OVERVIEW.md
+6. LLM API Resilience: https://github.com/Hrithikesh-Computer/llm-api-resilience
 
 Use the employer's approved public title and dates in Experience. Do not add customer names, internal architecture diagrams, prompts, or scope metrics unless disclosure is approved.
 
@@ -43,7 +44,7 @@ Use the employer's approved public title and dates in Experience. Do not add cus
 
 ### Bio
 
-`Production AI Systems Engineer. Building reliable, observable and controllable AI systems. Agent authority, provider resilience & evidence-led engineering ↓`
+`GenAI Developer | AI systems, agent reliability, provider resilience & governed delegation. Evidence-led engineering ↓`
 
 ### Suggested pinned post
 
@@ -51,7 +52,8 @@ I work on enterprise GenAI and the engineering around it: stateful orchestration
 
 Here I share bounded experiments, implementation notes, and evidence—while being explicit about what is tested, conceptual, or still unverified.
 
-Research: https://github.com/Hrithikesh-Computer
+Research overview: https://github.com/Hrithikesh-Computer/Hrithikesh-Computer/blob/main/docs/GDI_RESEARCH_OVERVIEW.md
+Engineering: https://github.com/Hrithikesh-Computer
 
 ### Link priority
 
@@ -85,3 +87,5 @@ Keep these distinctions when revisiting older mathematical or architecture posts
 ## Manual account actions
 
 The connected GitHub workflow can update this document and repository content. It cannot edit LinkedIn or X account fields. Apply the copy above in the respective profile settings and verify the live result manually.
+
+Before changing Experience dates or employer names, verify them against the actual employment record and use only the employer-approved public name. The portfolio currently records the 9NEXUS start as March 2026; an earlier indexed LinkedIn snapshot showed April 2026. Resolve that discrepancy before copying dates across platforms.
